@@ -1,4 +1,4 @@
-These are functions for working with SPSS data, mainly using the `labelled` package. Functions for working specifically with SAS and Stata (such as tagged NAs are not covered here). However, detailed information on using the `labelled` package specifically for working with SPSS, SAS or Stata can be found [here](https://larmarange.github.io/labelled/).
+These are functions for working with labelled data, usually imported or exported using the `haven` package. These example can apply to SPSS, SAS or Stata data, however the NA functions covered, mainly using the `labelled` package, are SPSS specific.Functions for working with SAS and Stata (such as tagged NAs are not covered here), using the `labelled` package, can be found [here](https://larmarange.github.io/labelled/).
 
 ## Adding value labels
 
