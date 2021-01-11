@@ -1,3 +1,5 @@
+These are functions for working with SPSS data, mainly using the `labelled` package. Functions for working specifically with SAS and Stata (such as tagged NAs are not covered here). However, detailed information on using the `labelled` package specifically for working with SPSS, SAS or Stata can be found [here](https://larmarange.github.io/labelled/)
+
 ## Adding value labels
 
 * [Add value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-value-labels.R)
