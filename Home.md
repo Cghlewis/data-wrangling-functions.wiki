@@ -1,6 +1,6 @@
-## This is a reference guide for commonly used functions in education research data wrangling. 
+### This is a reference guide for commonly used functions in education research data wrangling.
 
-### How this Wiki is organized:
+How this Wiki is organized:
 
 Level 1 (Page): Overarching theme (ex: Labeling Data)  
 Level 2: Task you want to accomplish (ex: Add value labels)  
