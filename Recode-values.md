@@ -1,4 +1,4 @@
-
+These are functions used for recoding values. This happens often with research scales that need to be reverse coded.
 
 ## Recode values
 
