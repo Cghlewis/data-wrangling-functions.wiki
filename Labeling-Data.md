@@ -1,4 +1,4 @@
-These are functions for adding metadata, such as variable and value labels, to your data. This is helpful when working with (importing/exporting) SPSS, SAS or Stata datasets that allow for this kind of embedded metadata.
+These are functions for adding metadata, such as variable and value labels, to your data. This is helpful when working with (importing/exporting) SPSS, SAS, or Stata datasets that allow for this kind of embedded metadata.
 
 All functions I cover here come from the `labelled` package. It works best for my work, where I typically import/export data using the `haven` package and it works well with the `tidyverse` pipe as well. 
 
