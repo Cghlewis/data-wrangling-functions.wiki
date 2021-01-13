@@ -27,3 +27,4 @@ Note: When you import data from SPSS, SAS, or Stata with value labels, or you ad
 
 https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
 
+https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
