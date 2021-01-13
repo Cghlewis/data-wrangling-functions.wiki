@@ -6,16 +6,16 @@ The examples below can apply to SPSS, SAS, or Stata datasets. However the missin
 
 Note: When you import data from SPSS, SAS, or Stata with value labels, or you add value labels using the `labelled` package, the class for those variables will be *haven_labelled*. When you add missing value labels to a variable, the class for that variable will become *haven_labelled_spss*. There is another package `sjlabelled` that has similar label adding functions but do not update the variable class. The `sjlabelled` package can be a great one for adding labels for the purposes of plotting, when you don't necessarily want to change your variable classes. More information on `sjlabelled` can be found [here](https://rdrr.io/cran/sjlabelled/f/vignettes/intro_sjlabelled.Rmd).
 
-### Adding value labels
+## Adding value labels
 
 * [Add value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-value-labels.R)
 
 * [Add missing value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-na-value-labels.R)
 
-### Adding variable labels
+## Adding variable labels
 
 * [Add variable labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-variable-labels.R)
 
-### Review labelled data
+## Review labelled data
 
 * [Review labeled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/reviewing-labelled-data.R)
