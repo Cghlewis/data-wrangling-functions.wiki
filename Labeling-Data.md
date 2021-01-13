@@ -17,6 +17,6 @@ Note: When you add missing value labels to a variable, the class for that variab
 
 * [Add variable labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-variable-labels.R)
 
-## Review labelled data
+### Review labelled data
 
 * [Review labeled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/reviewing-labelled-data.R)
