@@ -19,3 +19,11 @@ Note: When you import data from SPSS, SAS, or Stata with value labels, or you ad
 ## Review labelled data
 
 * [Review labeled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/reviewing-labelled-data.R)
+
+## Importing/Exporting labelled data
+
+
+## Resources for working with labelled data
+
+https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
+
