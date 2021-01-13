@@ -28,4 +28,4 @@ Note: When you add missing value labels to a variable, the class for that variab
 
 ***
 
-If you use labeling functions from `sjlabelled` just know that you will not want to export data with `haven`, you may lose some of your metadata. You will want to export with `sjlabelled::write_spss`. Another option is to use `sjlabelled` functions and then convert your labels to as_labelled data.
+If you use labeling functions from `sjlabelled` just know that you will not want to export data with `haven`, you may lose some of your metadata. You will want to export with `sjlabelled::write_spss`. Another option is to use `sjlabelled` functions and then convert your labels to labelled data using `labelled::to_labelled`.
