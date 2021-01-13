@@ -1,12 +1,19 @@
-These are functions for working with labelled data, usually imported or exported using the `haven` package. These example can apply to SPSS, SAS, or Stata datasets. However the NA functions covered, mainly using the `labelled` package, are SPSS specific.Functions for working with SAS and Stata (such as tagged NAs are not covered here), using the `labelled` package, can be found [here](https://larmarange.github.io/labelled/).
+These are functions for adding metadata, such as variable and value labels, to your data. This is helpful when working with (importing/exporting) SPSS, SAS or Stata datasets that allow for this kind of embedded metadata.
 
-## Adding value labels
+## Labeling data using the `labelled` package
+I prefer to use the `labelled` package as it's best for working with data imported or exported using the `haven` package. The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
+
+Note: When you import data from SPSS, SAS, or Stata with value labels, the class for those variables will be *haven_labelled*
+Note: When you add value labels to a variable, the class for that variable will become *haven_labelled*
+Note: When you add missing value labels to a variable, the class for that variable will become *haven_labelled_spss*
+
+### Adding value labels
 
 * [Add value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-value-labels.R)
 
-* [Add NA value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-na-value-labels.R)
+* [Add missing value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-na-value-labels.R)
 
-## Adding variable labels
+### Adding variable labels
 
 * [Add variable labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-variable-labels.R)
 
