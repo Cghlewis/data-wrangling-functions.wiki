@@ -4,7 +4,7 @@ These are functions for adding metadata, such as variable and value labels, to y
 
 ***
 
-I prefer to use the `labelled` package as it's best for working with data imported or exported using the `haven` package. The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
+I prefer to use the `labelled` package as it's best for working with data imported or exported using the `haven` package and it works well with the `tidyverse` pipe. The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
 
 Note: When you import data from SPSS, SAS, or Stata with value labels, the class for those variables will be *haven_labelled*
 Note: When you add value labels to a variable, the class for that variable will become *haven_labelled*
@@ -27,3 +27,5 @@ Note: When you add missing value labels to a variable, the class for that variab
 ## Labeling data using the `sjlabelled` package
 
 ***
+
+If you use labeling functions from `sjlabelled` just know that you will not want to export data with `haven`, you may lose some of your metadata. You will want to export with `sjlabelled::write_spss`. Another option is to use `sjlabelled` functions and then convert your labels to as_labelled data.
