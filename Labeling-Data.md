@@ -1,12 +1,12 @@
 These are functions for adding metadata, such as variable and value labels, to your data. This is helpful when working with (importing/exporting) SPSS, SAS, or Stata datasets that allow for this kind of embedded metadata.
 
-All functions I cover here come from the `haven` and/or `labelled` package. It works best for my work, where I typically import/export data using the `haven` package and it works well with the `tidyverse` pipe as well. 
+All functions I cover here come from the `labelled` package. It works best for my work, where I typically import/export data using the `haven` package and it works well with the `tidyverse` pipe as well. 
 
 The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
 
 Several Notes: 
 
-1. When you import data from SPSS, SAS, or Stata with value labels using `haven`, the class for those variables will become *haven_labelled*. 
+1. When you import data from SPSS, SAS, or Stata with value labels using `haven`, the class for those variables will become *haven_labelled*. However, if you import with haven using the *user_na=TRUE* option and use have missing value labels in your data, then the class for those variables will be *haven_labelled_spss*. 
 2. When you or you add value labels using the `labelled` package, the class for those variables will become *haven_labelled*. 
 3. When you add missing value labels to a variable using `labelled`, the class for that variable will become *haven_labelled_spss*. 
 4. When you add value labels or missing value labels to a variable using `haven`, the class for that variable will become *haven_labelled_spss*.
