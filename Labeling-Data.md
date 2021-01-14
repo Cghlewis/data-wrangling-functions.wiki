@@ -6,7 +6,7 @@ The examples below can apply to SPSS, SAS, or Stata datasets. However the missin
 
 Several Notes: 
 
-1. When you import data from SPSS, SAS, or Stata with value labels using `haven`, the class for those variables will become *haven_labelled*. However, if you import with haven using the *user_na=TRUE* option and use have missing value labels in your data, then the class for those variables will be *haven_labelled_spss*. 
+1. When you import data from SPSS, SAS, or Stata with value labels using `haven`, the class for those variables will become *haven_labelled*. However, if you import an SPSS file with `haven` using the *user_na=TRUE* option and you have missing value labels in your data, then the class for those variables will be *haven_labelled_spss*. 
 2. When you or you add value labels using the `labelled` package, the class for those variables will become *haven_labelled*. 
 3. When you add missing value labels to a variable using `labelled`, the class for that variable will become *haven_labelled_spss*. 
 4. When you add value labels or missing value labels to a variable using `haven`, the class for that variable will become *haven_labelled_spss*.
