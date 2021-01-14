@@ -4,7 +4,14 @@ All functions I cover here come from the `haven` and/or `labelled` package. It w
 
 The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
 
-Note: When you import data from SPSS, SAS, or Stata with value labels, or you add value labels using the `labelled` package, the class for those variables will become *haven_labelled*. When you add missing value labels to a variable, the class for that variable will become *haven_labelled_spss*. There is another package `sjlabelled` that has similar label adding functions but do not update the variable class. The `sjlabelled` package can be a great one for adding labels for the purposes of plotting, when you don't necessarily want to change your variable classes. More information on `sjlabelled` can be found [here](https://www.rdocumentation.org/packages/sjlabelled/versions/1.1.7).
+Several Notes: 
+
+1. When you import data from SPSS, SAS, or Stata with value labels using `haven`, the class for those variables will become *haven_labelled*. 
+2. When you or you add value labels using the `labelled` package, the class for those variables will become *haven_labelled*. 
+3. When you add missing value labels to a variable using `labelled`, the class for that variable will become *haven_labelled_spss*. 
+4. When you add value labels or missing value labels to a variable using `haven`, the class for that variable will become *haven_labelled_spss*.
+
+There is another package `sjlabelled` that has similar label adding functions but do not update the variable class. The `sjlabelled` package can be a great one for adding labels for the purposes of plotting, when you don't necessarily want to change your variable classes. More information on `sjlabelled` can be found [here](https://www.rdocumentation.org/packages/sjlabelled/versions/1.1.7).
 
 ## Adding value labels
 
