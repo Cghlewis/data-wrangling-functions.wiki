@@ -10,7 +10,7 @@ Note: When you import data from SPSS, SAS, or Stata with value labels, or you ad
 
 * [Add value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-value-labels.R)
 
-* [Add missing value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-na-value-labels.R)
+* [Add NA value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-na-value-labels.R)
 
 ## Adding variable labels
 
