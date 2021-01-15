@@ -28,6 +28,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 ## Importing/Exporting labelled data
 
+* [Import/export labelled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/import-export-labelled-data.R)
 
 ## Resources for working with labelled data
 
