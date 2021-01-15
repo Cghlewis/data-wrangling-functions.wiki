@@ -34,3 +34,5 @@ There is another package `sjlabelled` that has similar label adding functions bu
 https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
 
 https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
+
+https://haven.tidyverse.org/
