@@ -32,8 +32,18 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 ## Resources for working with labelled data
 
-https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
-
 https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
 
+https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
+
+https://cran.r-project.org/web/packages/labelled/labelled.pdf
+
+https://larmarange.github.io/labelled/
+
 https://haven.tidyverse.org/
+
+https://cran.r-project.org/web/packages/sjlabelled/vignettes/intro_sjlabelled.html
+
+https://strengejacke.github.io/sjlabelled/articles/intro_sjlabelled.html
+
+
