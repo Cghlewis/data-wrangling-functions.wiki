@@ -14,9 +14,9 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 ## Adding value labels
 
-* [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-na-value-labels.html)
+* [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
 
-* [Add NA value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
+* [Add NA value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-na-value-labels.html)
 
 ## Adding variable labels
 
