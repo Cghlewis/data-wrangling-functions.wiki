@@ -1,4 +1,4 @@
-These are functions used for recoding values. This happens often with research scales that need to be reverse coded, but also with recoding NA values.
+These are functions used for recoding values. This happens often with research scales that need to be reverse coded, but also with recoding NA values. The packages `dplyr` and `tidyr` from `tidyverse` are used in these examples.
 
 ## Recode values
 
