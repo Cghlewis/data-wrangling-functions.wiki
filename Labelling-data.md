@@ -14,21 +14,25 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 ## Adding value labels
 
-* [Add value labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-value-labels.R)
+* [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-na-value-labels.html)
 
-* [Add NA value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-na-value-labels.html)
+* [Add NA value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
 
 ## Adding variable labels
 
-* [Add variable labels](https://github.com/Cghlewis/data-wrangling-functions/blob/main/add-variable-labels.R)
+* [Add variable labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-variable-labels.html)
 
 ## Review labelled data
 
-* [Review labelled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/reviewing-labelled-data.R)
+* [Review labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/reviewing-labelled-data.html)
+
+## Convert values to labels
+
+* [Convert values to labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/convert-values-to-labels.html)
 
 ## Importing/Exporting labelled data
 
-* [Import/export labelled data](https://github.com/Cghlewis/data-wrangling-functions/blob/main/import-export-labelled-data.R)
+* [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
 ## Resources for working with labelled data
 
