@@ -42,8 +42,4 @@ https://larmarange.github.io/labelled/
 
 https://haven.tidyverse.org/
 
-https://cran.r-project.org/web/packages/sjlabelled/vignettes/intro_sjlabelled.html
-
-https://strengejacke.github.io/sjlabelled/articles/intro_sjlabelled.html
-
 
