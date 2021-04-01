@@ -40,6 +40,8 @@ https://cran.r-project.org/web/packages/labelled/labelled.pdf
 
 https://larmarange.github.io/labelled/
 
+https://www.rdocumentation.org/packages/labelled/versions/2.7.0
+
 https://haven.tidyverse.org/
 
 
