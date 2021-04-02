@@ -15,6 +15,10 @@ For the most part, the packages `dplyr` and `tidyr` from `tidyverse` are used in
 * [Reverse code values](https://cghlewis.github.io/data-wrangling-functions/recode-values/reverse-code-values.html)
 * [Recode NA](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html)
 
+## Collapse categories
+
+* [Collapse categories]
+
 ## Resources
 
 https://dplyr.tidyverse.org/reference/recode.html
