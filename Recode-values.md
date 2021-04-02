@@ -11,8 +11,9 @@ For the most part, the packages `dplyr` and `tidyr` from `tidyverse` are used in
 
 ## Recode values
 
-* [Reverse code values](https://github.com/Cghlewis/data-wrangling-functions/blob/main/reverse-code-values.R)
-* [Recode NA](https://github.com/Cghlewis/data-wrangling-functions/blob/main/recode-na.R)
+* [Recode values](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)
+* [Reverse code values](https://cghlewis.github.io/data-wrangling-functions/recode-values/reverse-code-values.html)
+* [Recode NA](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html)
 
 ## Resources
 
