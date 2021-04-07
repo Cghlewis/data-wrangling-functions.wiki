@@ -5,7 +5,7 @@ Some of the most common variable classes you will encounter include:
 * Integer
 * Factor (double, integer, character, etc.)
 * Date
-* POSIXct
+* POSIXt
 * Logical
 
 https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/
