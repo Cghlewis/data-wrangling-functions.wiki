@@ -11,3 +11,5 @@ Some of the most common variable classes you will encounter include:
 https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/
 
 https://resbaz.github.io/2014-r-materials/lessons/01-intro_r/data-structures.html
+
+https://mgimond.github.io/ES218/Week02a.html
