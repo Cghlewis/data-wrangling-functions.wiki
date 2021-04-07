@@ -4,7 +4,7 @@ How this Wiki is organized:
 
 |Level         |  Content                                       | Example                 |
 |--------------|------------------------------------------------|-------------------------|
-|1: Page        | Overarching theme                              | Labelling data          |
+|1: Page       | Overarching theme                              | Labelling data          |
 |2             | Task you want to accomplish                    | Add value labels        |
 |3             | Level 2 further refined and a link to a page that provides one or more packages::functions() you may use to solve that problem along with example code  | Add NA value labels  |  
 
