@@ -2,6 +2,11 @@
 
 How this Wiki is organized:
 
+|Level    |  Content                                       | Example                 |
+|---------|------------------------------------------------|-------------------------|
+|1 (Page) | Overarching theme                              | Labelling data          |
+|2        | Task you want to accomplish                    | Add value labels        |
+
 Level 1 (Page): Overarching theme (ex: Labelling Data)  
 Level 2: Task you want to accomplish (ex: Add value labels)  
 Level 3: That task further refined (ex: Add NA value labels) and a link to a page that provides one or more packages::functions() you may use to solve that problem along with example code.    
