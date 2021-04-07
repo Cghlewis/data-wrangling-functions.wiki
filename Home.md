@@ -6,6 +6,7 @@ How this Wiki is organized:
 |---------|------------------------------------------------|-------------------------|
 |1 (Page) | Overarching theme                              | Labelling data          |
 |2        | Task you want to accomplish                    | Add value labels        |
+|3        | Level 2 further refined and a link to a page that provides 1 or more packages::functions() you may use to solve that problem along with example code  | Add NA value labels  |
 
 Level 1 (Page): Overarching theme (ex: Labelling Data)  
 Level 2: Task you want to accomplish (ex: Add value labels)  
