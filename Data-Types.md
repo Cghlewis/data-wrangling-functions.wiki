@@ -8,6 +8,13 @@ Some of the most common variable classes you will encounter include:
 * POSIXt
 * Logical
 
+And common data types include:
+
+* Character
+* Numeric
+* Integer
+* Logical
+
 
 https://tibble.tidyverse.org/articles/types.html
 
