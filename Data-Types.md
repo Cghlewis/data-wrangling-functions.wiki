@@ -1,3 +1,13 @@
-Functions for converting from one variable class to another.
+Some of the most common variable classes you will encounter include:
 
-mutate_if is_labelled to factor
+* Character
+* Numeric (double)
+* Integer
+* Factor (double, integer, character, etc.)
+* Date
+* POSIXct
+* Logical
+
+https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/
+
+https://resbaz.github.io/2014-r-materials/lessons/01-intro_r/data-structures.html
