@@ -1,7 +1,7 @@
 Some of the most common variable classes you will encounter include:
 
 * Character
-* Numeric
+* Numeric (double)
 * Integer
 * Factor
 * Date
