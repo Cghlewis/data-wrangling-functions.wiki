@@ -17,11 +17,11 @@ And common data types include:
 
 ## Review variable data type
 
-* Review data types
+* [Review data types](https://cghlewis.github.io/data-wrangling-functions/data-type/review-data-type.html)
 
 ## Convert variable class
 
-* Convert variable class
+* [Convert variable class](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class.html)
 
 ## Resources for understanding class and data types
 
