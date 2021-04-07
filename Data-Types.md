@@ -15,6 +15,15 @@ And common data types include:
 * Integer
 * Logical
 
+## Review variable data type
+
+* Review data types
+
+## Convert variable class
+
+* Convert variable class
+
+## Resources for understanding class and data types
 
 https://tibble.tidyverse.org/articles/types.html
 
