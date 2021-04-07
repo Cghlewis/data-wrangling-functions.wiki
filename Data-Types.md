@@ -1,9 +1,9 @@
 Some of the most common variable classes you will encounter include:
 
 * Character
-* Numeric (double)
+* Numeric
 * Integer
-* Factor (double, integer, character, etc.)
+* Factor
 * Date
 * POSIXt
 * Logical
