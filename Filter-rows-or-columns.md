@@ -1,6 +1,8 @@
 Filtering rows or columns is typically done using the `dplyr` package. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
 
-While filtering columns is generally straightforward, filtering rows can be more complex. There is some terminology/functions to understand first.
+Filtering columns is generally straightforward using the `dplyr::select()` function. 
+
+However, filtering rows can be more complex. There is some terminology/functions to understand first.
 
 The and/or operator:
 
