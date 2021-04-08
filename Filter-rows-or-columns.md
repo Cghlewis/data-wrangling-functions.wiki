@@ -6,7 +6,7 @@ The and/or operator:
 
 |Operator|Meaning|
 |-------|--------|
-| "|"   | OR     |
+| "\|"   | OR     |
 |  &    | AND    |
 | ,     | AND    |
 
