@@ -9,7 +9,7 @@ The and/or operator:
 | \|    | OR     |
 |  &    | AND    |
 | ,     | AND    |
-
+| xor   |        |
 
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
