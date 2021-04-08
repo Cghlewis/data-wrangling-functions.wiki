@@ -13,7 +13,7 @@ The and/or operator:
 | ,     | AND    |
 | xor   |        |
 
-And last the 4 versions of filter (`filter`, `filter_if`, `filter_at`, `filter_all`)
+The 4 versions of filter (`filter`, `filter_if`, `filter_at`, `filter_all`)
 
 As well as `if_any` and `if_all` from the `dplyr` package to apply a function across multiple columns.
 
