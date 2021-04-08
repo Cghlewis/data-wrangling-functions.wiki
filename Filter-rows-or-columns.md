@@ -11,5 +11,8 @@ The and/or operator:
 | ,     | AND    |
 | xor   |        |
 
+As well as `if_any` and `if_all` from the `dplyr` package.
+
+And last the 4 versions of filter (`filter`, `filter_if`, `filter_at`, `filter_all`)
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
