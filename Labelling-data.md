@@ -34,10 +34,12 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
+<br>
+
 ## Packages used in examples
 
-[haven](https://haven.tidyverse.org/)
-[labelled](http://larmarange.github.io/labelled/)
+`[haven](https://haven.tidyverse.org/)`
+`[labelled](http://larmarange.github.io/labelled/)`
 
 ## Resources for working with labelled data
 
