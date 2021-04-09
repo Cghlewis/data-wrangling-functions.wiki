@@ -1,22 +1,41 @@
-Filtering rows or columns is typically done using the `dplyr` package. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
+Filtering rows (subsetting data) and filtering columns (selecting variables) is typically done using the `dplyr` package. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
 
 Filtering columns is generally straightforward using the `dplyr::select()` function. 
 
 However, filtering rows can be more complex. There is some terminology/functions to understand first.
 
-The and/or operator:
+Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`
 
-|Operator|Meaning|
-|-------|--------|
-| \|    | OR     |
-|  &    | AND    |
-| ,     | AND    |
-| xor   |        |
+Operators used to filter multiple columns:
 
-The 4 versions of filter (`filter`, `filter_if`, `filter_at`, `filter_all`)
+|Operator|Meaning         |
+|-------|-----------------|
+| \|    | And/OR          |
+|  &    | AND             |
+| ,     | AND             |
+| xor   | OR (not both)   |
 
-As well as `if_any` and `if_all` from the `dplyr` package to apply a function across multiple columns.
+It's also good to know the 4 versions of `dplyr::filter()` (`filter`, `filter_if`, `filter_at`, `filter_all`) in conjunction with `all_vars` (keeps the rows where the predicate is true for at least one selected column, equivalent to the AND operator) or `any_vars` (keeps the rows where the predicate is true for all selected columns, equivalent to the OR operator).
+
+|Function    |Use    |
+|------------|------------------------------------------------------------------|
+| filter     | Generally used to subset a dataframe                             |
+| filter_if  | Filter variables that share a common characteristic              |
+| filter_at  | Filter using certain variables                                   |
+| filter_all | Filter across all variables                                      |
+
+One of the best blogs that exist about filtering data is is by [Suzan Baert](https://suzan.rbind.io/2018/02/dplyr-tutorial-3/#filter-all).
+
+Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
+
+Resources:
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
 
 https://suzan.rbind.io/2018/02/dplyr-tutorial-3/#filtering-rows-based-on-a-numeric-variable
+
+https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
+
+https://dplyr.tidyverse.org/reference/across.html
+
+https://dplyr.tidyverse.org/reference/filter.html
