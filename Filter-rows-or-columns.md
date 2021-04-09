@@ -8,12 +8,12 @@ Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`
 
 Operators used to filter multiple columns:
 
-|Operator|Meaning         |
-|-------|-----------------|
-| \|    | AND/OR          |
-|  &    | AND             |
-| ,     | AND             |
-| xor   | OR (not both)   |
+|Operator|Meaning          |
+|--------|-----------------|
+| \|     | AND/OR          |
+|  &     | AND             |
+| ,      | AND             |
+| xor    | OR (not both)   |
 
 It's also good to know the 4 versions of `dplyr::filter()` (`filter`, `filter_if`, `filter_at`, `filter_all`) in conjunction with `all_vars` (keeps the rows where the predicate is true for at least one selected column, equivalent to the AND operator) or `any_vars` (keeps the rows where the predicate is true for all selected columns, equivalent to the OR operator).
 
