@@ -32,8 +32,8 @@ Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now
 
 ## Packages used in examples
 
-* [dplyr](https://www.rdocumentation.org/packages/base/versions/3.6.2)
-* [expss](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
+* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
+* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
 * [janitor](https://lubridate.tidyverse.org/)
 
 Resources:
