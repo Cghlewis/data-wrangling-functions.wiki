@@ -27,7 +27,7 @@ And common data types include:
 
 ## Packages used in these examples
 * base
-* utils
+* [utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
 * [lubridate](https://lubridate.tidyverse.org/)
 
 ## Resources for understanding class and data types
