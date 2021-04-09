@@ -17,6 +17,8 @@ These are functions used for recoding values. Recoding often happens in these ty
 
 * [Collapse categories](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html)
 
+<br>
+
 ## Packages used in examples
 
 [dplyr](https://dplyr.tidyverse.org/reference/recode.html)
