@@ -28,6 +28,16 @@ One of the best blogs that exist about filtering data is is by [Suzan Baert](htt
 
 Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
 
+## Filter columns
+
+* [Filter columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns.html)
+* [Filter empty columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-columns.html)
+
+## Filter rows
+
+* [Filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows.html)
+* [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
+
 <br>
 
 ## Packages used in examples
