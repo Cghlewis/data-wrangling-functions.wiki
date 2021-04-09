@@ -34,6 +34,11 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
+## Packages used in examples
+
+[haven](https://haven.tidyverse.org/)
+[labelled](http://larmarange.github.io/labelled/)
+
 ## Resources for working with labelled data
 
 https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
@@ -42,10 +47,6 @@ https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
 
 https://cran.r-project.org/web/packages/labelled/labelled.pdf
 
-https://larmarange.github.io/labelled/
-
 https://www.rdocumentation.org/packages/labelled/versions/2.7.0
-
-https://haven.tidyverse.org/
 
 
