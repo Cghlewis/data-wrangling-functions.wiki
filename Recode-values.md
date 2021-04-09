@@ -7,8 +7,6 @@ These are functions used for recoding values. Recoding often happens in these ty
 * Survey participants were allowed to write in responses to a question and similar responses need to be collapsed into the same categories
 * Several response categories need to be collapsed into a smaller number of categories
 
-For the most part, the packages `dplyr` and `tidyr` from `tidyverse` are used in these examples.
-
 ## Recode values
 
 * [Recode values](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)
