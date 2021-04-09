@@ -23,6 +23,13 @@ And common data types include:
 
 * [Convert variable class](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class.html)
 
+<br>
+
+## Packages used in these examples
+* base
+* utils
+* [lubridate](https://lubridate.tidyverse.org/)
+
 ## Resources for understanding class and data types
 
 https://tibble.tidyverse.org/articles/types.html
