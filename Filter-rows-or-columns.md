@@ -15,7 +15,7 @@ Operators used to filter multiple columns:
 | ,      | AND             |
 | xor    | OR (not both)   |
 
-It's also good to know the 4 versions of `dplyr::filter()` (`filter`, `filter_if`, `filter_at`, `filter_all`) in conjunction with `all_vars` (keeps the rows where the predicate is true for at least one selected column, equivalent to the AND operator) or `any_vars` (keeps the rows where the predicate is true for all selected columns, equivalent to the OR operator).
+It's also good to know the 4 variants of `dplyr::filter()` (`filter_if`, `filter_at`, `filter_all`) in conjunction with `all_vars` (keeps the rows where the predicate is true for at least one selected column, equivalent to the AND operator) or `any_vars` (keeps the rows where the predicate is true for all selected columns, equivalent to the OR operator).
 
 |Function    |Use    |
 |------------|------------------------------------------------------------------|
