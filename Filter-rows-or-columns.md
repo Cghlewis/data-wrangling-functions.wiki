@@ -28,6 +28,14 @@ One of the best blogs that exist about filtering data is is by [Suzan Baert](htt
 
 Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
 
+<br>
+
+## Packages used in examples
+
+* [dplyr](https://www.rdocumentation.org/packages/base/versions/3.6.2)
+* [expss](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
+* [janitor](https://lubridate.tidyverse.org/)
+
 Resources:
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
