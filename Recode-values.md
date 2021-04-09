@@ -19,10 +19,12 @@ For the most part, the packages `dplyr` and `tidyr` from `tidyverse` are used in
 
 * [Collapse categories](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html)
 
-## Resources
+## Packages used in examples
 
-https://dplyr.tidyverse.org/reference/recode.html
+[dplyr](https://dplyr.tidyverse.org/reference/recode.html)
+[tidyr](https://tidyr.tidyverse.org/index.html)
+
+## Resources
 
 https://datascienceineducation.com/c07.html
 
-https://tidyr.tidyverse.org/index.html
