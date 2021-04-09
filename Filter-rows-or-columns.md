@@ -10,7 +10,7 @@ Operators used to filter multiple columns:
 
 |Operator|Meaning         |
 |-------|-----------------|
-| \|    | And/OR          |
+| \|    | AND/OR          |
 |  &    | AND             |
 | ,     | AND             |
 | xor   | OR (not both)   |
