@@ -46,7 +46,7 @@ Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now
 * [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
 * [janitor](https://lubridate.tidyverse.org/)
 
-Resources:
+## Resources:
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
 
