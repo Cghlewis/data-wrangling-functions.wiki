@@ -12,13 +12,13 @@ Several Notes:
 
 There is another package `sjlabelled` that has similar label adding functions but do not update the variable class. The `sjlabelled` package can be a great one for adding labels for the purposes of plotting, when you don't necessarily want to change your variable classes. More information on `sjlabelled` can be found [here](https://www.rdocumentation.org/packages/sjlabelled/versions/1.1.7).
 
-## Adding value labels
+## Add value labels
 
 * [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
 
 * [Add NA value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-na-value-labels.html)
 
-## Adding variable labels
+## Add variable labels
 
 * [Add variable labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-variable-labels.html)
 
@@ -30,7 +30,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Convert values to labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/convert-values-to-labels.html)
 
-## Importing/Exporting labelled data
+## Import/Export labelled data
 
 * [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
