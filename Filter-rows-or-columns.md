@@ -26,7 +26,7 @@ It's also good to know the 4 versions of `dplyr::filter()` (`filter`, `filter_if
 
 One of the best blogs that exist about filtering data is is by [Suzan Baert](https://suzan.rbind.io/2018/02/dplyr-tutorial-3/#filter-all).
 
-Note: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
+**Note**: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
 
 ## Filter columns
 
