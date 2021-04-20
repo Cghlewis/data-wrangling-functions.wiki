@@ -10,7 +10,7 @@ The examples cover how to import individual files as well as all files within a 
 
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 * [haven](https://haven.tidyverse.org/)
-* [readxl] (https://readxl.tidyverse.org/)
-* [readr] (https://readr.tidyverse.org/)
-* [purrr] (https://purrr.tidyverse.org/)
+* [readxl](https://readxl.tidyverse.org/)
+* [readr](https://readr.tidyverse.org/)
+* [purrr](https://purrr.tidyverse.org/)
 * [here](https://github.com/jennybc/here_here)
