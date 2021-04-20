@@ -4,11 +4,11 @@ The examples cover how to import individual files as well as all files within a 
 
 ## Import a single file
 
-* [Import a single file](https://cghlewis.github.io/data-wrangling-functions/data-import/import-single-file.html)
+* [Import a single file](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
 
 ## Import multiple files
 
-* [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/data-import/import-multiple-files.html)
+* [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
 
 
 ## Packages used in examples
