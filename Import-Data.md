@@ -2,6 +2,15 @@ These examples cover basic file imports for the most classic types of files you 
 
 The examples cover how to import individual files as well as all files within a directory. When importing all files within a directory you can either read each file into it's own separate data frame or bind them all together to make one large data frame.
 
-Packages used in examples:
+## Import a single file
 
-https://github.com/jennybc/here_here
+## Import multiple files
+
+## Packages used in examples
+
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
+* [haven](https://haven.tidyverse.org/)
+* [readxl] (https://readxl.tidyverse.org/)
+* [readr] (https://readr.tidyverse.org/)
+* [purrr] (https://purrr.tidyverse.org/)
+* [here](https://github.com/jennybc/here_here)
