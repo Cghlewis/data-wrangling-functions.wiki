@@ -10,6 +10,7 @@ The examples cover how to import individual files as well as all files within a 
 
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/data-import/import-multiple-files.html)
 
+
 ## Packages used in examples
 
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
