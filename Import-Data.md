@@ -2,6 +2,8 @@ These examples cover basic file imports for the most classic types of files you 
 
 The examples cover how to import individual files as well as all files within a directory. When importing all files within a directory you can either read each file into it's own separate data frame or bind them all together to make one large data frame.
 
+Note: There are *many* other packages that can be used to import data. For these examples I stuck with packages that fall within the `tidyverse` as they have always worked well for me.
+
 ## Import a single file
 
 * [Import a single file](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
