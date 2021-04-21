@@ -14,14 +14,14 @@ Common variable naming styles:
 
 ## Name variables
 
-* [Set all variable names]
-* [Rename select variables]
+* [Set all variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/set-variable-names.html)
+* [Rename select variables](https://cghlewis.github.io/data-wrangling-functions/name-variables/rename-variables.html)
 
 ## Modify existing variable names
 
-* [Modify existing variable names]
-* [Concatenate to existing variable names]
-* [Clean existing variable names]
+* [Modify existing variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/modify-names.html)
+* [Concatenate to existing variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/concatenate-names.html)
+* [Clean existing variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/clean-names.html)
 
 <br>
 
