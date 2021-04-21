@@ -5,10 +5,36 @@ Some variable naming best practices are to make variable names:
 2. No spaces between words
 3. No special characters included
 
-Common variable naming 
-![](https://twitter.com/allison_horst/status/1205702878544875521/photo/1)
+Common variable naming styles:
+* snake_case
+* SCREAMING_SNAKE_CASE
+* UpperCamelCase or PascalCase
+* camelCase
+* kebab-case
 
-janitor::clean_names  
-stringr  
-rename  
-setNames  
+## Name variables
+
+* [Set all variable names]
+* [Rename select variables]
+
+## Modify existing variable names
+
+* [Modify existing variable names]
+* [Concatenate to existing variable names]
+* [Clean existing variable names]
+
+## Packages used in examples
+
+[purrr](https://purrr.tidyverse.org/)
+[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
+[janitor](https://lubridate.tidyverse.org/)
+[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
+[stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0)
+
+## File naming resources
+
+http://kbroman.org/dataorg/pages/names.html
+
+https://twitter.com/allison_horst/status/1205702878544875521/photo/1
+
+https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-data.frame-names-with-clean_names
