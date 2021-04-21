@@ -6,7 +6,7 @@ Some variable naming best practices are to make variable names:
 3. No special characters included
 
 Common variable naming 
-![https://twitter.com/allison_horst/status/1205702878544875521/photo/1]
+![](https://twitter.com/allison_horst/status/1205702878544875521/photo/1)
 
 janitor::clean_names  
 stringr  
