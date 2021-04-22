@@ -2,9 +2,13 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 ## Reorder variables
 
+* [Reorder variables](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-variables.html)
+
 ## Reorder values
 
+* [Reorder values](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-values.html)
 
+<br>
 
 ## Packages used in examples
 
