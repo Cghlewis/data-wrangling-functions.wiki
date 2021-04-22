@@ -8,8 +8,8 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 ## Packages used in examples
 
-dplyr
-forcats
-labelled
+[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
+[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)  
+[labelled](http://larmarange.github.io/labelled/)
 
 
