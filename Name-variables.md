@@ -32,7 +32,7 @@ Common variable naming styles:
 [janitor](https://lubridate.tidyverse.org/)  
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
 [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0)  
-[tidyselect](https://tidyselect.r-lib.org/reference/starts_with.html)
+[tidyselect](https://tidyselect.r-lib.org/reference/language.html)
 
 ## File naming resources
 
