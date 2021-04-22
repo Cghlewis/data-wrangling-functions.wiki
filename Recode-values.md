@@ -21,7 +21,7 @@ These are functions used for recoding values. Recoding often happens in these ty
 
 ## Packages used in examples
 
-[dplyr](https://dplyr.tidyverse.org/reference/recode.html)
+[dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
 [tidyr](https://tidyr.tidyverse.org/index.html)
 
 ## Resources
