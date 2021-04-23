@@ -21,3 +21,7 @@ Note: There are *many* other packages that can be used to import data. For these
 * [readr](https://readr.tidyverse.org/)
 * [purrr](https://purrr.tidyverse.org/)
 * [here](https://github.com/jennybc/here_here)
+
+## Resources for importing data
+
+https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
