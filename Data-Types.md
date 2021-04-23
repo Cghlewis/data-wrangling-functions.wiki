@@ -29,7 +29,8 @@ And common data types include:
 
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 * [utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
-* [lubridate](https://lubridate.tidyverse.org/)
+* [lubridate](https://lubridate.tidyverse.org/)  
+* [tidyr](https://tidyr.tidyverse.org/index.html)
 
 ## Resources for understanding class and data types
 
