@@ -39,7 +39,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 ## Packages used in examples
 
 [haven](https://haven.tidyverse.org/)  
-[labelled](http://larmarange.github.io/labelled/)
+[labelled](http://larmarange.github.io/labelled/)  
+[dplyr](https://dplyr.tidyverse.org/)  
 
 ## Resources for working with labelled data
 
