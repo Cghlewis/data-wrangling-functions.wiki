@@ -50,7 +50,7 @@ One of the best blogs that exist about filtering data is by [Suzan Baert](https:
 
 https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
 
-https://suzan.rbind.io/2018/02/dplyr-tutorial-3/#filtering-rows-based-on-a-numeric-variable
+https://suzan.rbind.io/2018/02/dplyr-tutorial-3/
 
 https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
 
