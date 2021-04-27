@@ -1,6 +1,6 @@
 These are functions for adding metadata, such as variable and value labels, to your data. This is helpful when working with (importing/exporting) SPSS, SAS, or Stata datasets that allow for this kind of embedded metadata.
 
-All functions I cover here come from the `haven` or `labelled` package (with the exception of a brief dip into the `rio` package). I use `labelled` mainly because it works best for my workflow, where I typically import/export data using the `haven` package and it works well with the `tidyverse` %>% as well. 
+Almost all functions I cover here come from the `haven` or `labelled` package (with the exception of a brief dip into the `rio` package). I use `labelled` mainly because it works best for my workflow, where I typically import/export data using the `haven` package and it works well with the `tidyverse` %>% as well. 
 
 The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
 
@@ -40,7 +40,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 [haven](https://haven.tidyverse.org/)  
 [labelled](http://larmarange.github.io/labelled/)  
-[dplyr](https://dplyr.tidyverse.org/)  
+[dplyr](https://dplyr.tidyverse.org/) 
+[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26) 
 
 ## Resources for working with labelled data
 
