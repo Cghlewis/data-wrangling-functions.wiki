@@ -40,7 +40,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 [haven](https://haven.tidyverse.org/)  
 [labelled](http://larmarange.github.io/labelled/)  
-[dplyr](https://dplyr.tidyverse.org/) 
+[dplyr](https://dplyr.tidyverse.org/)   
 [rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26) 
 
 ## Resources for working with labelled data
