@@ -42,6 +42,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 [labelled](http://larmarange.github.io/labelled/)  
 [dplyr](https://dplyr.tidyverse.org/)   
 [rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26) 
+[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)
 
 ## Resources for working with labelled data
 
