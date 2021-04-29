@@ -24,7 +24,7 @@ These are functions used for recoding values. Recoding often happens in these ty
 [dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
 [tidyr](https://tidyr.tidyverse.org/index.html)
 
-## Other packages referred to
+## Other packages utilized
 
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
