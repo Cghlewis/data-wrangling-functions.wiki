@@ -26,7 +26,7 @@ These are functions used for recoding values. Recoding often happens in these ty
 
 ## Other packages referred to
 
-[base](https://www.rdocumentation.org/packages/base/versions/3.6.2) 
+[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
 
 ## Resources
