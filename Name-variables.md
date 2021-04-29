@@ -41,3 +41,5 @@ http://kbroman.org/dataorg/pages/names.html
 https://twitter.com/allison_horst/status/1205702878544875521/photo/1
 
 https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-data.frame-names-with-clean_names
+
+https://dplyr.tidyverse.org/reference/select.html
