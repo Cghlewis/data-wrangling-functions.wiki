@@ -8,4 +8,4 @@ How this Wiki is organized:
 |2             | Task you want to accomplish                    | Add value labels        |
 |3             | Task further refined and a link to a document that provides one or more packages::functions() you may use to solve that problem along with example code  | Add NA value labels  |  
 
-*Note: There are almost endless ways to achieve these transformations. This Wiki just provides a few ideas of common ways I might solve a problem.*
+**Note: There are almost endless ways to achieve these transformations. This Wiki just provides a few ideas of common ways I might solve a problem.**
