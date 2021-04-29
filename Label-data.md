@@ -45,7 +45,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 [dplyr](https://dplyr.tidyverse.org/)   
 [snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)  
 [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
-[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html)   
+[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 
 ## Resources for working with labelled data
