@@ -29,7 +29,7 @@ Common variable naming styles:
 
 [purrr](https://purrr.tidyverse.org/)  
 [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
-[janitor](https://lubridate.tidyverse.org/)  
+[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
 [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0)  
 [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
