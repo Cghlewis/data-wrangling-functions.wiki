@@ -19,10 +19,14 @@ These are functions used for recoding values. Recoding often happens in these ty
 
 <br>
 
-## Packages used in examples
+## Main packages used in examples
 
 [dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
 [tidyr](https://tidyr.tidyverse.org/index.html)
+
+## Other packages referred to
+
+[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
 
 ## Resources
 
