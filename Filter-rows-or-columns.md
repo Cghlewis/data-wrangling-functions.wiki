@@ -40,11 +40,15 @@ One of the best blogs that exist about filtering data is by [Suzan Baert](https:
 
 <br>
 
-## Packages used in examples
+## Main packages used in examples
 
 * [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
 * [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
 * [janitor](https://lubridate.tidyverse.org/)
+
+## Other packages referred to
+
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
 
 ## Resources:
 
