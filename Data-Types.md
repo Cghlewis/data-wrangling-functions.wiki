@@ -34,7 +34,6 @@ And common data types include:
 
 ## Other packages utilized
 
-* [tidyselect](https://tidyselect.r-lib.org/reference/language.html) 
 * [dplyr](https://dplyr.tidyverse.org/)  
 
 ## Resources for understanding class and data types
