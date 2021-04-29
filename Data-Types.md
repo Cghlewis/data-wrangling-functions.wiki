@@ -25,13 +25,16 @@ And common data types include:
 
 <br>
 
-## Packages used in examples
+## Main packages used in examples
 
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 * [utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
 * [lubridate](https://lubridate.tidyverse.org/)  
-* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)   
 * [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)
+
+## Other packages utilized
+
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)   
 
 ## Resources for understanding class and data types
 
