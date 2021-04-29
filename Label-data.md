@@ -41,8 +41,9 @@ There is another package `sjlabelled` that has similar label adding functions bu
 [haven](https://haven.tidyverse.org/)  
 [labelled](http://larmarange.github.io/labelled/)  
 [dplyr](https://dplyr.tidyverse.org/)   
-[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26) 
-[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)
+[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26)   
+[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)  
+[tidyselect](https://tidyselect.r-lib.org/reference/language.html)  
 
 ## Resources for working with labelled data
 
