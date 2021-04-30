@@ -15,18 +15,7 @@ Operators used to filter multiple columns:
 | ,      | AND             |
 | xor    | OR (not both)   |
 
-It's also good to know the 4 variants of `dplyr::filter()` (`filter_if`, `filter_at`, `filter_all`) in conjunction with `all_vars` (keeps the rows where the predicate is true for at least one selected column, equivalent to the AND operator) or `any_vars` (keeps the rows where the predicate is true for all selected columns, equivalent to the OR operator).
-
-|Function    |Use    |
-|------------|------------------------------------------------------------------|
-| filter     | Generally used to subset a dataframe                             |
-| filter_if  | Filter variables that share a common characteristic              |
-| filter_at  | Filter using certain variables                                   |
-| filter_all | Filter across all variables                                      |
-
-One of the best blogs that exist about filtering data is by [Suzan Baert](https://suzan.rbind.io/2018/02/dplyr-tutorial-3/#filter-all).
-
-**Note**: [Tidyverse](https://dplyr.tidyverse.org/reference/filter_all.html) has now superseded `_if`, `_at`, and `_all` with the use of `across`. However, `across()` cannot be directly used with `filter()` and instead has two new [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()`. With that said, I have not been successful in transitioning to these new functions yet, so for now you will see the `_if`, `_at`, and `_all` language in my examples.
+It's also good to know the two [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()` that can be used to filter select columns. 
 
 ## Filter columns
 
