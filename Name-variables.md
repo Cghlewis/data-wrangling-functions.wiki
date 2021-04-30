@@ -25,7 +25,7 @@ Common variable naming styles:
 
 <br>
 
-## Packages used in examples
+## Main packages used in examples
 
 [purrr](https://purrr.tidyverse.org/)  
 [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
