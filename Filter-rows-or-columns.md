@@ -15,7 +15,7 @@ Operators used to filter multiple columns:
 | ,      | AND             |
 | xor    | OR (not both)   |
 
-It's also good to know the two [companion functions](https://dplyr.tidyverse.org/articles/colwise.html) `if_any()` and `if_all()` that can be used to filter select columns. 
+It's also good to know the two [predicate functions](https://dplyr.tidyverse.org/reference/across.html) `if_any()` and `if_all()` that can be used to filter select columns. 
 
 ## Filter columns
 
