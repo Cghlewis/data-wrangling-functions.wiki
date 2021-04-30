@@ -32,6 +32,7 @@ Operators used to filter multiple columns:
 * [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
 * [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
 * [janitor](https://lubridate.tidyverse.org/)
+* [tidyr](https://tidyr.tidyverse.org/)
 
 ## Other packages referred to
 
