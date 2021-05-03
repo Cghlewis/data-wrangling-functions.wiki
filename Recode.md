@@ -1,4 +1,4 @@
-These are functions used for recoding values. Recoding often happens in these types situations:
+These are functions used for recoding values. Recoding often happens in situations such as:
 
 * Research scales need to be reverse coded for scoring
 * NA values need to be recoded
