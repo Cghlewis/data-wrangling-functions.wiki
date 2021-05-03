@@ -16,4 +16,8 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)  
 [labelled](http://larmarange.github.io/labelled/)
 
+## Other packages referred to
+
+[tidyselect](https://tidyselect.r-lib.org/reference/language.html)  
+
 
