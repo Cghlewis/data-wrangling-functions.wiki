@@ -55,3 +55,7 @@ https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-dat
 https://dplyr.tidyverse.org/reference/select.html
 
 https://dplyr.tidyverse.org/reference/rename.html
+
+https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
+
+https://github.com/rstudio/cheatsheets/blob/master/strings.pdf
