@@ -40,7 +40,7 @@ Common variable naming styles:
 ## Other packages utilized
 
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)     
-[tidyselect](https://tidyselect.r-lib.org/reference/language.html)
+[tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
 [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
 
 
