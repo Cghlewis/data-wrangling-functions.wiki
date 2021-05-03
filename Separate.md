@@ -11,7 +11,7 @@ Imagine you collect data on pizza toppings and you received data such as this.
 |Crystal             | sausage, red peppers                    |
 |Fox             | cheese  |
 
-1. You can split Toppings into columns (wide data)
+You can split Toppings into columns (wide data)
 
 |Name          |  Topping1             | Topping2  |  Topping3   |
 |--------------|-----------------------|-----------|-------------|
@@ -19,7 +19,7 @@ Imagine you collect data on pizza toppings and you received data such as this.
 |Crystal         | sausage             |red peppers|             |
 |Fox             | cheese              |           |             |
 
-2. Or you can split Toppings into rows (long data)
+Or you can split Toppings into rows (long data)
 
 |Name          |  Toppings            |
 |--------------|-----------------------|
