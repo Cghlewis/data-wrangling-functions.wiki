@@ -35,6 +35,7 @@ And common data types include:
 ## Other packages utilized
 
 * [dplyr](https://dplyr.tidyverse.org/)  
+* [purrr](https://purrr.tidyverse.org/)
 
 ## Resources for understanding class and data types
 
