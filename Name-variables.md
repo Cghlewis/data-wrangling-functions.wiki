@@ -1,6 +1,6 @@
 These functions help you name or rename your variables for the following types of situations.
 
-1. You have data with no column names and if you do not assign variable names, R will add default variable (column) names such as X1, X2, X3 and so on.
+1. You have data with no column names and if you do not assign variable names, R will add default column names such as X1, X2, X3 and so on.
 2. You have data with nonsensical variable names and need to rename them for clarity. 
 3. You may want to rename your variables to make them more descriptive, shorter, remove special characters or spaces, or to concatenate a prefix or suffix to your variables. 
 
