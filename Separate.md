@@ -30,11 +30,11 @@ Or you can split Toppings into rows (long data)
 |Crystal        |red peppers          |   
 |Fox            | cheese              |
 
-## Separate columns
+## Separate into columns
 
 * [Separate columns](https://cghlewis.github.io/data-wrangling-functions/separate/split-cols.html)
 
-## Separate rows
+## Separate into rows
 
 * [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows.html)
 
