@@ -44,7 +44,7 @@ Common variable naming styles:
 [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
 
 
-## File naming resources
+## Variable naming resources
 
 http://kbroman.org/dataorg/pages/names.html
 
