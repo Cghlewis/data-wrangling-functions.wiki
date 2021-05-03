@@ -1,4 +1,4 @@
-Reordering can refer to reordering columns in a data frame (say for example to more easily access or refer to columns). Or it can refer to reordering value levels of a variable (in the case of a factor).
+Reordering can refer to reordering columns in a data frame (say for example to more easily access or refer to columns). Or it can refer to reordering value levels of a variable (in the case of a factor). We can also sort our data (reorder rows) ascending or descending.
 
 ## Reorder variables
 
