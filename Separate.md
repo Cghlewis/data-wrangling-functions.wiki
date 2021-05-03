@@ -32,9 +32,13 @@ Or you can split Toppings into rows (long data)
 
 ## Separate columns
 
+* [Separate columns](https://cghlewis.github.io/data-wrangling-functions/separate/split-cols.html)
+
 ## Separate rows
+
+* [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows.html)
 
 <br>
 
 ## Main packages used in examples
-
+[tidyr](https://tidyr.tidyverse.org/)      
