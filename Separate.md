@@ -3,7 +3,7 @@ These functions cover two scenarios.
 1. You have a column that contains multiple delimited values and you want to split those into multiple columns.
 2. You have a column that contains multiple delimited values and you want to split those into multiple rows.
 
-Imagine you collect data on pizza toppings and you received data such as this.
+For example, if you collect data on pizza toppings and you receive data such as this.
 
 |Name          |  Toppings                                      |
 |--------------|------------------------------------------------|
