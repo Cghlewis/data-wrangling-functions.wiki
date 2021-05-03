@@ -8,6 +8,10 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 * [Reorder values](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-values.html)
 
+## Sort rows
+
+* [Sort rows](https://cghlewis.github.io/data-wrangling-functions/reorder/sort-rows.html)
+
 <br>
 
 ## Main packages used in examples
