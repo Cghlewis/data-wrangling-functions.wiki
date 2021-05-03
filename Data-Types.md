@@ -15,7 +15,7 @@ And common data types include:
 * Integer
 * Logical
 
-## Review variable data type
+## Review variable structure
 
 * [Review data types](https://cghlewis.github.io/data-wrangling-functions/data-type/review-data-type.html)
 
