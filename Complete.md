@@ -1,6 +1,6 @@
 These are functions to complete your data using values available elsewhere in your data.
 
-This includes functions to complete long data, such as filling in missing years in the column below. You see this a lot in Excel spreadsheets.
+This includes functions to complete long data, such as filling in missing *years* and *schools* in the columns below. You see this kind of formatting a lot in Excel spreadsheets.
 
 |school        | year      | grade  |  num_students   |
 |--------------|-----------|--------|-----------------|
