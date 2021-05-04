@@ -8,7 +8,7 @@ This includes functions to complete long data, such as filling in missing *years
 |              |           |6       | 150             |
 |              |           |7       | 160             |
 
-As well as functions to complete wide data, such as filling in missing gender from the 19-20 school year, with gender reported from previous years.
+As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
 
 |s_id          | gender_1718 |gender_1819  |gender_1920 |
 |--------------|-------------|-------------|------------|
