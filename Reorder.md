@@ -16,7 +16,7 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 ## Main packages used in examples
 
-[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
+[dplyr](https://dplyr.tidyverse.org/index.html)    
 [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)  
 [labelled](http://larmarange.github.io/labelled/)
 
