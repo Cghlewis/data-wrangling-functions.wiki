@@ -5,8 +5,8 @@ This includes functions to complete long data, such as filling in missing *years
 |school        | year      | grade  |  num_students   |
 |--------------|-----------|--------|-----------------|
 |School A      | 2010      |5       | 100             |
-|              |           |6       | 150             |
-|              |           |7       | 160             |
+|NA            | NA        |6       | 150             |
+|NA            | NA        |7       | 160             |
 
 As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
 
