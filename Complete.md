@@ -20,6 +20,8 @@ It also includes functions to make implicit missing values into explicit missing
 |345           | fall      | 600      |
 |345           |spring     | 590      |
 
+**Wide Data**
+
 As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
 
 |stu_id        | gender_1718 |gender_1819  |gender_1920 |
