@@ -10,7 +10,7 @@ This includes functions to complete long data, such as filling in missing *years
 |NA            | NA        |6       | 150             |
 |NA            | NA        |7       | 160             |
 
-It also includes functions to make implicit missing values into explicit missing values. Like in the case of data below where every student had the opportunity to have data collected in both fall and spring, but we were not able to collect fall and spring data on every student. However, we would like to see the value of "fall" and "spring" for everyone with their missing test_score data.
+It also includes functions to make implicit missing values into explicit missing values. Like in the case of data below where every student had the opportunity to have data collected in both fall and spring, but we were not able to collect fall and spring data on every student (such as student 234). However, we would like to see the value of both "fall" and "spring" for everyone with their missing test score data.
 
 |stu_id        | time      | test_score |
 |--------------|-----------|------------|
