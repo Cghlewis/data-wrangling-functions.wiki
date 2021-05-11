@@ -22,7 +22,7 @@ It also includes functions to make implicit missing values into explicit missing
 
 As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
 
-|s_id          | gender_1718 |gender_1819  |gender_1920 |
+|stu_id        | gender_1718 |gender_1819  |gender_1920 |
 |--------------|-------------|-------------|------------|
 |150           | male        |male         | NA         |
 |160           | NA          |female       | female     |
