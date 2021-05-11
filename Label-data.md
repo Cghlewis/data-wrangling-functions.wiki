@@ -39,7 +39,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 ## Main packages used in examples
 [haven](https://haven.tidyverse.org/)  
 [labelled](http://larmarange.github.io/labelled/)  
-[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26)   
+[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26)  
+[sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)     
 
 ## Other packages utilized
 [dplyr](https://dplyr.tidyverse.org/)   
