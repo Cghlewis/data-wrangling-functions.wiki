@@ -1,5 +1,7 @@
 These are functions to complete your data using values available elsewhere in your data.
 
+**Long Data**
+
 This includes functions to complete long data, such as filling in missing *years* and *schools* in the columns below using existing values. You see this kind of formatting a lot in Excel spreadsheets.
 
 |school        | year      | grade  |  num_students   |
@@ -7,6 +9,16 @@ This includes functions to complete long data, such as filling in missing *years
 |School A      | 2010      |5       | 100             |
 |NA            | NA        |6       | 150             |
 |NA            | NA        |7       | 160             |
+
+It also includes functions to make implicit missing values into explicit missing values. Like in the case of data below where every student had the opportunity to have data collected in both fall and spring, but we were not able to collect fall and spring data on every student. However, we would like to see the value of "fall" and "spring" for everyone with their missing test_score data.
+
+|stu_id        | time      | test_score |
+|--------------|-----------|------------|
+|123           | fall      |505       |
+|123           | spring    |515       |
+|234           | fall      |580       |
+|345           | fall      | 600      |
+|345           |spring     | 590      |
 
 As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
 
