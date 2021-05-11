@@ -59,4 +59,6 @@ https://cran.r-project.org/web/packages/labelled/labelled.pdf
 
 https://www.rdocumentation.org/packages/labelled/versions/2.7.0
 
+https://martinctc.github.io/blog/working-with-spss-labels-in-r/
+
 
