@@ -49,3 +49,6 @@ https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
 https://dplyr.tidyverse.org/reference/across.html
 
 https://dplyr.tidyverse.org/reference/filter.html
+
+https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
+
