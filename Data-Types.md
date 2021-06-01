@@ -31,6 +31,7 @@ And common data types include:
 * [utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
 * [lubridate](https://lubridate.tidyverse.org/)  
 * [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)
+* [tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)
 
 ## Other packages utilized
 
@@ -52,3 +53,5 @@ https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-
 https://evoldyn.gitlab.io/evomics-2018/ref-sheets/R_lubridate.pdf
 
 https://www.youtube.com/watch?v=_rPde-SPDVE
+
+https://www.youtube.com/watch?v=OEweA4yVAuI
