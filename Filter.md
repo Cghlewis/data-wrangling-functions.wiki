@@ -4,7 +4,7 @@ Filtering columns is generally straightforward using the `dplyr::select()` funct
 
 However, filtering rows can be more complex. There is some terminology/functions to understand first.
 
-Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`
+Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`, `between`
 
 Operators used to filter multiple columns:
 
