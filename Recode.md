@@ -33,3 +33,5 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 https://datascienceineducation.com/c07.html
 
+https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/case_when
+
