@@ -32,14 +32,14 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 
 ## Complete long data
 
-* [Complete long data](https://cghlewis.github.io/data-wrangling-functions/complete/complete-long.html)
+### [Complete long data](https://cghlewis.github.io/data-wrangling-functions/complete/complete-long.html)
 
 ## Complete wide data
 
-* [Complete wide data](https://cghlewis.github.io/data-wrangling-functions/complete/complete-wide.html)
+### [Complete wide data](https://cghlewis.github.io/data-wrangling-functions/complete/complete-wide.html)
 
 <br>
 
-### Main packages used in examples
+## Main packages used in examples
 [tidyr](https://tidyr.tidyverse.org/)      
 [dplyr](https://dplyr.tidyverse.org/index.html)
