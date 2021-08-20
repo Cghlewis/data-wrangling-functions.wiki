@@ -40,6 +40,6 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 
 <br>
 
-## Main packages used in examples
+### Main packages used in examples
 [tidyr](https://tidyr.tidyverse.org/)      
 [dplyr](https://dplyr.tidyverse.org/index.html)
