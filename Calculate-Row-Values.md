@@ -24,6 +24,10 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 
 ## Main packages used in examples    
 [dplyr](https://dplyr.tidyverse.org/index.html)
+[base]
+
+## Other packages referred to
+[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
 
 ## Resources
 
