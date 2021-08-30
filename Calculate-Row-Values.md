@@ -25,3 +25,6 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 ## Main packages used in examples    
 [dplyr](https://dplyr.tidyverse.org/index.html)
 
+## Resources
+
+https://dplyr.tidyverse.org/articles/rowwise.html
