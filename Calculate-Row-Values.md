@@ -18,7 +18,7 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 
 ## Calculate row values
 
-*  [Complete long data](https://cghlewis.github.io/data-wrangling-functions/complete/complete-long.html)
+*  [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/complete/complete-long.html)
 
 <br>
 
