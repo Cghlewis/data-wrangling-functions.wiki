@@ -4,7 +4,7 @@ You may also want to calculate a total for something like a demographic as well,
 
 There are several different ways to achieve this.
 
-In the `tidyverse` the two most common methods are using:
+In the `tidyverse` the two most common methods of calculating row sums, means, etc use:
 
 `base::rowSums()`
 
