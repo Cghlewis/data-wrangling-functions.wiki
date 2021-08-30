@@ -23,7 +23,7 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 <br>
 
 ## Main packages used in examples    
-[dplyr](https://dplyr.tidyverse.org/index.html)  
+[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  
 [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 
 ## Other packages referred to
