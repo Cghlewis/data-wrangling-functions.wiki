@@ -12,7 +12,7 @@ or
 
 `dplyr::rowwise()`
 
-There has been some debate whether which functionality is more efficient. Some people have said that rowwise is less efficient and will slow you down because it essentially is a `dplyr::group_by()` for every row in your data. However, others have said that rowwise has been reinvigorated and is the preferred method now. Both work well so I say take your pick.
+There has been some debate whether which function is more efficient. Some people have said that `rowwise` is less efficient and will slow you down because it essentially is a `dplyr::group_by()` for every row in your data. However, others have said that `rowwise` has been reinvigorated and is the preferred method now. Both work well so I say take your pick.
 
 https://twitter.com/Cghlewis/status/1428710074869030916
 
