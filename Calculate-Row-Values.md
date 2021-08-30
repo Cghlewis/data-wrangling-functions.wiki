@@ -18,7 +18,6 @@ or
 
 <br>
 
-## Main packages used in examples
-[tidyr](https://tidyr.tidyverse.org/)      
+## Main packages used in examples    
 [dplyr](https://dplyr.tidyverse.org/index.html)
 
