@@ -6,7 +6,7 @@ There are several different ways to achieve this.
 
 In the `tidyverse` the two most common methods of calculating row sums, means, etc use:
 
-`base::rowSums()`
+`base::rowSums()` or `base::rowMeans()`
 
 or 
 
