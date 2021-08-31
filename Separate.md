@@ -41,9 +41,7 @@ Or you can split Toppings into rows (long data)
 <br>
 
 **Main packages used in examples**
---- 
-[tidyr](https://tidyr.tidyverse.org/)      
+* [tidyr](https://tidyr.tidyverse.org/)      
 
 **Resources**
----  
-https://garrettgman.github.io/tidying/
+* https://garrettgman.github.io/tidying/
