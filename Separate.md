@@ -38,7 +38,9 @@ Or you can split Toppings into rows (long data)
 
 * [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows.html)
 
-<br>
+
+***
+
 
 **Main packages used in examples**
 * [tidyr](https://tidyr.tidyverse.org/)      
