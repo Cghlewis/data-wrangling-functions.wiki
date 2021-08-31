@@ -6,7 +6,7 @@ How this wiki is organized:
 |--------------|------------------------------------------------|-------------------------|
 |1             | Overarching theme                              | Label data              |
 |2             | Task you want to accomplish                    | Add value labels        |
-|3             | Task further refined and a link to a document that provides one or more packages::functions() you may use to solve that problem along with example code  | Add NA value labels  |  
+|3             | Task further refined and a link to a vignette that provides one or more packages::functions() you may use to solve that problem along with example code  | Add NA value labels  |  
 
 Visit the FAQs page for some background information regarding the examples used in this wiki.
 
