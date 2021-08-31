@@ -1,5 +1,7 @@
 In education, we often create sum scores or means scores for different measures. And when your data is structured in a wide format, one row per participant, you will want those scores to be calculated row-wise for every individual in your data. 
 
+|stu_id 
+
 You may also want to calculate a total for something like total number of students in a school but your data is disaggregated by grade level. For example, **# of 6th grade students + # of 7th grade students + # of 8th grade students**, to get a total number of students per school. And again, depending on how your data is structured, those numbers may need to be calculated row-wise.
 
 There are several different ways to achieve this.
