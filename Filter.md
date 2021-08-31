@@ -26,30 +26,23 @@ Operators used to filter multiple columns:
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
 * [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
 
-<br>
 
-## Main packages used in examples
+***
 
+**Main packages used in examples**
 * [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
 * [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
 * [janitor](https://lubridate.tidyverse.org/)
 * [tidyr](https://tidyr.tidyverse.org/)
 
-## Other packages referred to
-
+**Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
 
-## Resources:
-
-https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
-
-https://suzan.rbind.io/2018/02/dplyr-tutorial-3/
-
-https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
-
-https://dplyr.tidyverse.org/reference/across.html
-
-https://dplyr.tidyverse.org/reference/filter.html
-
-https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
+**Resources:**
+* https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
+* https://suzan.rbind.io/2018/02/dplyr-tutorial-3/
+* https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
+* https://dplyr.tidyverse.org/reference/across.html
+* https://dplyr.tidyverse.org/reference/filter.html
+* https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
 
