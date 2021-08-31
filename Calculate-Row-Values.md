@@ -20,16 +20,16 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 
 *  [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html)
 
-<br>
 
-## Main packages used in examples    
-[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  
-[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
-[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)
+***
 
-## Other packages referred to
-[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
+**Main packages used in examples  **  
+* [dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
+* [janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)
 
-## Resources
+**Other packages referred to**
+* [tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
 
-https://dplyr.tidyverse.org/articles/rowwise.html
+**Resources**
+* https://dplyr.tidyverse.org/articles/rowwise.html
