@@ -34,32 +34,26 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
-<br>
 
-## Main packages used in examples
-[haven](https://haven.tidyverse.org/)  
-[labelled](http://larmarange.github.io/labelled/)  
-[rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26)  
-[sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)     
+***
 
-## Other packages utilized
-[dplyr](https://dplyr.tidyverse.org/)   
-[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)  
-[tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
-[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
-[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
-[openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
+**Main packages used in examples**
+* [haven](https://haven.tidyverse.org/)  
+* [labelled](http://larmarange.github.io/labelled/)  
+* [rio](https://www.rdocumentation.org/packages/rio/versions/0.5.26)  
+* [sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)     
 
-## Resources for working with labelled data
+**Other packages utilized**
+* [dplyr](https://dplyr.tidyverse.org/)   
+* [snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)  
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
+* [knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
+* [openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
 
-https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
-
-https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
-
-https://cran.r-project.org/web/packages/labelled/labelled.pdf
-
-https://www.rdocumentation.org/packages/labelled/versions/2.7.0
-
-https://martinctc.github.io/blog/working-with-spss-labels-in-r/
-
-
+**Resources for working with labelled data**
+* https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
+* https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
+* https://cran.r-project.org/web/packages/labelled/labelled.pdf
+* https://www.rdocumentation.org/packages/labelled/versions/2.7.0
+* https://martinctc.github.io/blog/working-with-spss-labels-in-r/
