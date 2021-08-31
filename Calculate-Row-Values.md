@@ -26,8 +26,6 @@ or
 
 There has been some debate whether which function is more efficient. Some people have said that `rowwise` is less efficient and will slow you down because it essentially is a `dplyr::group_by()` for every row in your data. However, others have said that `rowwise` has been reinvigorated and is the preferred method now. Both work well so I say take your pick.
 
-https://twitter.com/Cghlewis/status/1428710074869030916
-
 ## Calculate row values
 
 *  [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html)
@@ -45,3 +43,4 @@ https://twitter.com/Cghlewis/status/1428710074869030916
 
 **Resources**
 * https://dplyr.tidyverse.org/articles/rowwise.html
+* https://twitter.com/Cghlewis/status/1428710074869030916
