@@ -12,16 +12,16 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 * [Sort rows](https://cghlewis.github.io/data-wrangling-functions/reorder/sort-rows.html)
 
-<br>
 
-## Main packages used in examples
+***
 
-[dplyr](https://dplyr.tidyverse.org/index.html)    
-[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)  
-[labelled](http://larmarange.github.io/labelled/)
 
-## Other packages referred to
+**Main packages used in examples**
+* [dplyr](https://dplyr.tidyverse.org/index.html)    
+* [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)  
+* [labelled](http://larmarange.github.io/labelled/)
 
-[tidyselect](https://tidyselect.r-lib.org/reference/language.html)  
+**Other packages referred to**
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)  
 
 
