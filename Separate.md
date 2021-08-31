@@ -40,9 +40,8 @@ Or you can split Toppings into rows (long data)
 
 <br>
 
-## Main packages used in examples
+**Main packages used in examples**
 [tidyr](https://tidyr.tidyverse.org/)      
 
-### Resources
-
+**Resources**
 https://garrettgman.github.io/tidying/
