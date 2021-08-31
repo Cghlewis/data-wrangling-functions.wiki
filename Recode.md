@@ -17,21 +17,18 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 * [Collapse categories](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html)
 
-<br>
 
-## Main packages used in examples
+***
 
-[dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
-[tidyr](https://tidyr.tidyverse.org/index.html)
+**Main packages used in examples**
+* [dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
+* [tidyr](https://tidyr.tidyverse.org/index.html)
 
-## Other packages utilized
+**Other packages utilized**
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
+* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
 
-[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
-[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
-
-## Resources
-
-https://datascienceineducation.com/c07.html
-
-https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/case_when
+**Resources**
+* https://datascienceineducation.com/c07.html
+* https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/case_when
 
