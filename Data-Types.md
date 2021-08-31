@@ -45,5 +45,4 @@ Resources
 * https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type
 * https://evoldyn.gitlab.io/evomics-2018/ref-sheets/R_lubridate.pdf
 * https://www.youtube.com/watch?v=_rPde-SPDVE
-
-https://www.youtube.com/watch?v=OEweA4yVAuI
+* https://www.youtube.com/watch?v=OEweA4yVAuI
