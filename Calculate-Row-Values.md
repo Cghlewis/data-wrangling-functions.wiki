@@ -1,4 +1,4 @@
-In education, we often create sum scores or means scores for different measures. And when your data is structured in a wide format, one row per participant, you will want those scores to be calculated row-wise for every individual in your data. 
+In education, we often create sum scores or means scores for different measures. And when your data is structured in a wide format (one row per participant), you will want those scores to be calculated row-wise for every individual in your data. 
 
 |stu_id | item1  | item2  | item3  |sum_score|
 |-------|--------|--------|--------|---------|
