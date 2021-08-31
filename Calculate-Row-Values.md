@@ -42,5 +42,4 @@ There has been some debate whether which function is more efficient. Some people
 * [tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
 
 **Resources**
-* https://dplyr.tidyverse.org/articles/rowwise.html
 * https://twitter.com/Cghlewis/status/1428710074869030916
