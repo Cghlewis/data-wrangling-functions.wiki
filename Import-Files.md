@@ -13,8 +13,7 @@ Note: There are *many* other packages that can be used to import data. For these
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
 
 
-## Packages used in examples
-
+**Packages used in examples**
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 * [haven](https://haven.tidyverse.org/)
 * [readxl](https://readxl.tidyverse.org/)
@@ -22,6 +21,5 @@ Note: There are *many* other packages that can be used to import data. For these
 * [purrr](https://purrr.tidyverse.org/)
 * [here](https://github.com/jennybc/here_here)
 
-## Resources for importing data
-
-https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
+**Resources for importing data**
+* https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
