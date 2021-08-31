@@ -29,35 +29,25 @@ Common variable naming styles:
 * [Concatenate to existing variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/concatenate-names.html)
 * [Clean existing variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/clean-names.html)
 
-<br>
 
-## Main packages used in examples
+***
 
-[purrr](https://purrr.tidyverse.org/)  
-[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
-[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)   
+**Main packages used in examples**
+* [purrr](https://purrr.tidyverse.org/)  
+* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
+* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)   
 
-## Other packages utilized
+**Other packages utilized**
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)     
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
+* [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
 
-[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)     
-[tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
-[stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
-
-
-## Variable naming resources
-
-http://kbroman.org/dataorg/pages/names.html
-
-https://twitter.com/allison_horst/status/1205702878544875521/photo/1
-
-https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-data.frame-names-with-clean_names
-
-https://dplyr.tidyverse.org/reference/select.html
-
-https://dplyr.tidyverse.org/reference/rename.html
-
-https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
-
-https://github.com/rstudio/cheatsheets/blob/master/strings.pdf
-
-https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
+**Variable naming resources**
+* http://kbroman.org/dataorg/pages/names.html
+* https://twitter.com/allison_horst/status/1205702878544875521/photo/1
+* https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-data.frame-names-with-clean_names
+* https://dplyr.tidyverse.org/reference/select.html
+* https://dplyr.tidyverse.org/reference/rename.html
+* https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
+* https://github.com/rstudio/cheatsheets/blob/master/strings.pdf
+* https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
