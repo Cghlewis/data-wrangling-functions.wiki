@@ -16,6 +16,8 @@ https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
 ## NSE
 
+This will be some information about non standard evaluation.
+
 ## c()
 
 Throughout the examples you will see c() used. c stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
