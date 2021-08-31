@@ -43,6 +43,6 @@ Or you can split Toppings into rows (long data)
 ## Main packages used in examples
 [tidyr](https://tidyr.tidyverse.org/)      
 
-## Resources for separating data
+### Resources
 
 https://garrettgman.github.io/tidying/
