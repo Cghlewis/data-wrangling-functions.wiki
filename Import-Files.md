@@ -21,5 +21,8 @@ Note: There are *many* other packages that can be used to import data. For these
 * [purrr](https://purrr.tidyverse.org/)
 * [here](https://github.com/jennybc/here_here)
 
+**Other packages referred to**
+* [janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)
+
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
