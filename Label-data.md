@@ -27,6 +27,10 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Review labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/reviewing-labelled-data.html)
 
+## Copy labels
+
+* [Copy labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/copy-labels.html)
+
 ## Convert numeric values to labels
 
 * [Convert numeric values to labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/convert-values-to-labels.html)
