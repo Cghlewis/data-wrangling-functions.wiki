@@ -63,3 +63,4 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * https://www.rdocumentation.org/packages/labelled/versions/2.7.0
 * https://martinctc.github.io/blog/working-with-spss-labels-in-r/
 * https://joseph.larmarange.net/intro_labelled.html
+* http://larmarange.github.io/labelled/reference/var_label.html
