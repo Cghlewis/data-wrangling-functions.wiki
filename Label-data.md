@@ -51,7 +51,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 * [openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
 
-**Resources for working with labelled data**
+**Resources**
 * https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
 * https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html
 * https://cran.r-project.org/web/packages/labelled/labelled.pdf
