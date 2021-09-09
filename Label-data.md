@@ -45,7 +45,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 **Main packages used in examples**
 * [haven](https://haven.tidyverse.org/)  
 * [labelled](http://larmarange.github.io/labelled/)  
-* [sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)     
+* [sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)    
+* [rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html) 
 
 **Other packages referred to**
 * [dplyr](https://dplyr.tidyverse.org/)   
@@ -54,7 +55,6 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * [knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 * [openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
-* [rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html)
 
 **Resources**
 * https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
