@@ -24,4 +24,7 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 **Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)  
 
+**Resources**
+* https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
+
 
