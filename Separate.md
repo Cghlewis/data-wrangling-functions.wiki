@@ -47,3 +47,4 @@ Or you can split Toppings into rows (long data)
 
 **Resources**
 * https://garrettgman.github.io/tidying/
+* https://www.rdocumentation.org/packages/tidyr/versions/1.1.4/topics/separate
