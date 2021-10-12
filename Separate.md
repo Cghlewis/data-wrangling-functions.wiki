@@ -43,8 +43,12 @@ Or you can split Toppings into rows (long data)
 
 
 **Main packages used in examples**
-* [tidyr](https://tidyr.tidyverse.org/)      
+* [tidyr](https://tidyr.tidyverse.org/)   
+
+** Other packages 
+*   
 
 **Resources**
 * https://garrettgman.github.io/tidying/
 * https://www.rdocumentation.org/packages/tidyr/versions/1.1.4/topics/separate
+* https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
