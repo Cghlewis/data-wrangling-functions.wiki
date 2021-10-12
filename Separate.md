@@ -45,7 +45,7 @@ Or you can split Toppings into rows (long data)
 **Main packages used in examples**
 * [tidyr](https://tidyr.tidyverse.org/)   
 
-** Other packages referred to  
+**Other packages referred to  
 * [dplyr](https://dplyr.tidyverse.org/reference/select.html)
 
 **Resources**
