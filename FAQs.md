@@ -54,7 +54,8 @@ https://thomasadventure.blog/posts/understanding-nse-part1/
 Throughout the examples you will see c() used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
 https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c  
-https://libraryguides.mcgill.ca/c.php?g=699776&p=4968546
+https://libraryguides.mcgill.ca/c.php?g=699776&p=4968546  
+https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
 ## ~
 
