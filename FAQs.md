@@ -26,19 +26,17 @@ Source: https://dplyr.tidyverse.org/articles/programming.html
 
 In base R, you can select a data-variable (column) using `[[` or `$`.
 
-In standard evaluation (value oriented evaluation), data-variables, need to be called with additional marks (ex: quotes). Anything not in quotes will be considered something else such as an env-variable, a function, a name/symbol, or a numeric literal value.
-
+In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass a string inside the bracket. 
 Ex: To call the variable `Species` from the dataframe `iris` would look like this: `head(iris[["Species"]])
 
 You can also create an env-variable and pass that as a symbol
+Ex: `var <- "Species"`
+`head(iris[[var]])`
 
-Ex: var <- "Species"
-head(iris[[var]])
+In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.
+Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$Species)`
 
-In non-standard evaluation (NSE) names/symbols are treated as literal string values unless additional marks are added.
-
-Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$var)`
-You cannot however call `Species` this way head(iris$var), because while the env-variable `var` has the value `Species`, NSE ($) looks for a column name named `var`.
+You cannot however call `Species` this way `head(iris$var)`, because while the env-variable `var` has the value `Species`, NSE looks for a column named `var`.
 
 https://win-vector.com/2019/04/02/standard-evaluation-versus-non-standard-evaluation-in-r/
 https://thomasadventure.blog/posts/understanding-nse-part1/
