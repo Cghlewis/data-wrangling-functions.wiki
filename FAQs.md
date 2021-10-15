@@ -23,3 +23,9 @@ This will be some information about non standard evaluation.
 Throughout the examples you will see c() used. c stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
 https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c
+
+## ~
+
+## Tidy Evaluation
+
+https://dplyr.tidyverse.org/articles/programming.html
