@@ -1,4 +1,4 @@
-Below are foundational concepts that I think need to be understood before working with the functions in this wiki. Full disclosure: I am not an expert and am still learning every day. Below is my best interpretation of each. 
+Below are foundational concepts that I think need to be understood before working with the functions in this wiki. Full disclosure: I am not an expert and am still learning every day. Below is my best brief summarized interpretation of each. 
 
 ## Tidyverse
 
@@ -18,7 +18,30 @@ https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
 ## NSE
 
-This will be some information about non standard evaluation.
+Consider the word variable. In R it has two meanings:
+
+* env-variables (environment variable) are programming variable that lives in an environment (usually created with an <-)
+* data-variables are variables that live in a data frame (come from files like a .csv)
+Source: https://dplyr.tidyverse.org/articles/programming.html
+
+In base R, you can select a data-variable (column) using `[[` or `$`.
+
+In standard evaluation (value oriented evaluation), data-variables, need to be called with additional marks (ex: quotes). Anything not in quotes will be considered something else such as an env-variable, a function, a name/symbol, or a numeric literal value.
+
+Ex: To call the variable `Species` from the dataframe `iris` would look like this: `head(iris[["Species"]])
+
+You can also create an env-variable and pass that as a symbol
+
+Ex: var <- "Species"
+head(iris[[var]])
+
+In non-standard evaluation (NSE) names/symbols are treated as literal string values unless additional marks are added.
+
+Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$var)`
+You cannot however call `Species` this way head(iris$var), because while the env-variable `var` has the value `Species`, NSE ($) looks for a column name named `var`.
+
+https://win-vector.com/2019/04/02/standard-evaluation-versus-non-standard-evaluation-in-r/
+https://thomasadventure.blog/posts/understanding-nse-part1/
 
 ## c()
 
@@ -29,5 +52,11 @@ https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c
 ## ~
 
 ## Tidy Evaluation
+
+Tidy evaluation uses data masking or tidy evaluation for data manipulation, a type of non-standard evaluation.
+
+
+
+Data masking 
 
 https://dplyr.tidyverse.org/articles/programming.html
