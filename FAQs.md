@@ -20,7 +20,7 @@ Use this data --> THEN do this --> THEN do this --> THEN do this
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
-## Non-standard evaluation (NSE)
+### Non-standard evaluation (NSE)
 
 Consider the word variable. In R it has two meanings:
 
