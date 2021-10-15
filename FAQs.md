@@ -17,7 +17,7 @@ You can think of code like this:
 as:    
 Use this data --> THEN do this --> THEN do this --> THEN do this
 
-https://magrittr.tidyverse.org/reference/pipe.html
+https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
 ## NSE
