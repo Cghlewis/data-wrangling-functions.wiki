@@ -14,7 +14,7 @@ You can think of code like this:
     function %>%   
        function %>%   
            function`  
-As:    
+as:    
 Use this data --> THEN do this --> THEN do this --> THEN do this
 
 https://magrittr.tidyverse.org/reference/pipe.html
