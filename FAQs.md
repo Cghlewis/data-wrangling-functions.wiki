@@ -66,8 +66,9 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 
 ## .
 
-You may see a `.` used within a function..
+You may see the dot notation, `.`, used within a function. It is used as a function argument to reference outside parameters.
 
+https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions
 
 ## Tidy Evaluation
 
