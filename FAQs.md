@@ -27,7 +27,7 @@ Source: https://dplyr.tidyverse.org/articles/programming.html
 In base R, you can select a data-variable (column) using `[[` or `$`.
 
 In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass a string inside the bracket.   
-Ex: To call the variable `Species` from the dataframe `iris` would look like this: `iris[,"Species"]` or `iris[["Species"]]`
+Ex: To call the variable `Species` from the dataframe `iris` would look like this: `iris[["Species"]]` or `iris[,"Species"]`
 
 You can also create an env-variable and pass that as a symbol  
 Ex: `var <- "Species"`   
