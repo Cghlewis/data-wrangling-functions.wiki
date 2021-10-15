@@ -9,8 +9,13 @@ https://www.tidyverse.org/
 ## %>%
 
 Many of these examples will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function. 
-You can think of code like this: data %>% function %>% function %>% function
-As: Use this data THEN do this THEN do this THEN do this
+You can think of code like this: 
+` data %>% 
+    function %>% 
+       function %>% 
+           function`
+As: 
+Use this data --> THEN do this --> THEN do this --> THEN do this
 
 https://magrittr.tidyverse.org/reference/pipe.html
 
