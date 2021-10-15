@@ -48,4 +48,5 @@ Operators used to filter multiple columns:
 * https://statisticsglobe.com/remove-rows-with-na-using-dplyr-package-in-r
 * https://kyleueyama.com/blog/2021-02-21-filtering-observations-with-dplyr/
 * https://www.marsja.se/how-to-use-in-in-r/
+* https://www.statmethods.net/management/operators.html
 
