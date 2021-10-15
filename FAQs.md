@@ -28,7 +28,7 @@ Consider the word variable. In R it has two meanings:
 * data-variables are variables that live in a data frame (come from files like a .csv)
 Source: https://dplyr.tidyverse.org/articles/programming.html
 
-In base R, you can select a data-variable (column) using `[[` or `$`.
+In base R, you can extract a data-variable (column) using `[[` or `$`.
 
 **Standard Evaluation**
 
@@ -53,9 +53,15 @@ https://thomasadventure.blog/posts/understanding-nse-part1/
 
 Throughout the examples you will see c() used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
-https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c
+https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c  
+https://libraryguides.mcgill.ca/c.php?g=699776&p=4968546
 
 ## ~
+
+You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn*.
+
+https://www.quora.com/What-does-mean-in-R-7  
+https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language
 
 ## Tidy Evaluation
 
