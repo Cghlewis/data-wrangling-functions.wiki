@@ -65,6 +65,8 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 
 ## .
 
+You may see a `.` used within a function..
+
 
 ## Tidy Evaluation
 
