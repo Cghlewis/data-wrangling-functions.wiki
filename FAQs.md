@@ -30,7 +30,7 @@ In standard evaluation (value oriented evaluation), you use `[[` to select data-
 Ex: To call the variable `Species` from the dataframe `iris` would look like this: `iris[,"Species"]` or `iris[["Species"]]`
 
 You can also create an env-variable and pass that as a symbol  
-Ex: `var <- "Species"`
+Ex: `var <- "Species"`   
 `head(iris[[var]])`
 
 In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.
