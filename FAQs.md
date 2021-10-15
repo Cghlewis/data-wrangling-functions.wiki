@@ -60,3 +60,7 @@ Tidy evaluation uses data masking or tidy evaluation for data manipulation, a ty
 Data masking 
 
 https://dplyr.tidyverse.org/articles/programming.html
+
+
+## Quotes
+
