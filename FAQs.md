@@ -20,7 +20,7 @@ Use this data --> THEN do this --> THEN do this --> THEN do this
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
-### Non-standard evaluation (NSE)
+## Non-standard evaluation (NSE)
 
 Consider the word variable. In R it has two meanings:
 
@@ -30,7 +30,7 @@ Source: https://dplyr.tidyverse.org/articles/programming.html
 
 In base R, you can select a data-variable (column) using `[[` or `$`.
 
-### Standard Evaluation
+**Standard Evaluation**
 
 In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass a string inside the bracket.   
 Ex: To call the variable `Species` from the dataframe `iris` would look like this: `iris[["Species"]]` or `iris[,"Species"]`
@@ -39,7 +39,7 @@ You can also create an env-variable and pass that as a symbol
 Ex: `var <- "Species"`   
 `head(iris[[var]])`
 
-### Non-Standard Evaluation
+**Non-Standard Evaluation**
 
 In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.
 Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$Species)`
