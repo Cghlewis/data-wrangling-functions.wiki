@@ -76,15 +76,15 @@ Consider the nested function calls below.
 `d2 %>%`   
 `dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"))`
 
-`dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
+In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-Since we put d2 %>% before the function, we can simply add `.x` to refer to the outside data *d2* for the *.data* argument. Otherwise, our formula would look like this:
+Since we put `d2 %>%` before the function, we can simply add `.x` to refer to the outside data *d2* for the *.data* argument. Otherwise, our formula would look like this:
 
 `dplyr::rename_with(d2, ~ stringr::str_replace(.x, "\\.", "_"))`
 
 Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
-And since we want to use the function on **all** columns, we use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we select the default, *.cols = everything()*. 
+Since we want to use the function on **all** columns, we use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we select the default, *.cols = everything()*. 
 
 Again, `.x` can be simplified to `.` and there are cases when you are referring to outside parameters when you do not need to call `.x`. See this article for more information: https://magrittr.tidyverse.org/reference/pipe.html#arguments
 
