@@ -90,6 +90,11 @@ In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data,
 
 For the *.fn* argument we are using `stringr::str_replace` and we use `~` to call the function.
 
+If however, the function you call does not have any arguments of its own, you do not use the ~.
+
+For example:   
+`dplyr::rename_with(d2, toupper, .cols = everything())`  
+
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language
 
