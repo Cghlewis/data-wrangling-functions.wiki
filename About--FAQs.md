@@ -165,3 +165,9 @@ Ex: The function `str_replace(string, pattern, replacement)`
 `df %>% stringr::str_replace(Name, "Ms.", "")`
 
 https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes
+
+## Double colon (::)
+
+You will see the double colon used throughout the examples in this wiki. When you start a new r session, you always need to load the packages you plan to use in that session through `library("nameofpackage"). This is still good practice. However, for the sake of these examples I also use this notation for every function, `package::functionname`, in order to both library the function and also to explicitly show which package I am calling the function from. There are times when multiple packages use the same function names and if you have overlapping packages loaded that have the same function names, it can causes errors. 
+
+Ex: `psych::describe()` vs `Hmisc::describe()`
