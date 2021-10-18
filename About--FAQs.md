@@ -24,12 +24,12 @@ as:
 
 These two ways of writing code are synonymous, yet the first may be considered more succinct:
 
-1.
+1\.
 `df_new <- df %>%`
 `&nbsp;&nbsp;select(Var1) %>%`
 `&nbsp;&nbsp;&nbsp;&nbsp;filter(Var1 == 2)`
 
-2. 
+2\. 
 `df_new <- select(df, Var1)`
 
 `df_new <- filter(df_new, Var1 ==2)`
