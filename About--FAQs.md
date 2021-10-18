@@ -73,7 +73,7 @@ You may see the dot notation `.` used within a function as a place holder. It ma
 
 Consider the nested function calls below.
 
-`d2 %>%` 
+`d2 %>%`   
 `dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"))`
 
 `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
