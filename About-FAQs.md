@@ -8,7 +8,7 @@ https://www.tidyverse.org/
 
 ## Pipe operator `%>%`
 
-Many of these examples in this resource will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function.   
+Many of the examples in this resource will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function.   
 
 You can think of code like this:   
 ` data %>%`   
