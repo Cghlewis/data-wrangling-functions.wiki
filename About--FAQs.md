@@ -92,7 +92,8 @@ The simplified version of the code above would be:
 `d2 %>%`   
 `dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
 
-https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions
+https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions   
+https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r
 
 ## Tidy Evaluation
 
