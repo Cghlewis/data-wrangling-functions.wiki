@@ -104,7 +104,7 @@ https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-repre
 
 ## Tidy Evaluation
 
-Tidy evaluation uses two forms non-standard evaluation, data masking or tidy evaluation. The information below is a very simplified summary of the "need to know to get by" points from (Programming with dplyr)[https://dplyr.tidyverse.org/articles/programming.html] vignette. See this document for more detailed information.
+Tidy evaluation uses two forms non-standard evaluation, data masking or tidy evaluation. The information below is a very simplified summary of the "need to know to get by" points from [Programming with dplyr](https://dplyr.tidyverse.org/articles/programming.html) vignette. See this document for more detailed information.
 
 **Data masking** 
 
