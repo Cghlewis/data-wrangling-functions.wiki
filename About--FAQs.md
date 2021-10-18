@@ -16,9 +16,9 @@ You can think of code like this:
 &nbsp;&nbsp;&nbsp;`function`    
 as:    
 `Use this data --> `  
-    `THEN do this -->`   
-       `THEN do this -->`   
-           `THEN do this`  
+&nbsp;`THEN do this -->`   
+&nbsp;&nbsp;`THEN do this -->`   
+&nbsp;&nbsp;&nbsp;`THEN do this`  
 
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
