@@ -8,7 +8,7 @@ https://www.tidyverse.org/
 
 ## Pipe operator `%>%`
 
-Many of these examples will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function.   
+Many of these examples in this resource will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function.   
 
 You can think of code like this:   
 ` data %>%`   
@@ -22,7 +22,7 @@ as:
 &nbsp;&nbsp;&nbsp;&nbsp;`THEN do this -->`   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`THEN do this`  
 
-I want to note that you do not *have* to use the `%>%` operator. It is totally optional, although I do use it throughout my examples. These two ways of writing code are synonymous, yet the first may be considered more succinct:
+I want to note that you do not *have* to use the `%>%` operator. It is totally optional. These two ways of writing code are synonymous, yet the first may be considered more succinct:
 
 1\.  
 `df_new <- df %>%`  
