@@ -129,6 +129,10 @@ The `tidyselect` package is referred to throughout this wiki. This package allow
 
 *Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html
 
+Ex: 
+
+`select(df, starts_with("a"))` selects all columns from *df* that start with "a"
+
 Examples of functions that use data tidy selection include: `across()`, `relocate()`, `rename()`, `select()`, and `pull()`.
 
 https://dplyr.tidyverse.org/articles/programming.html
