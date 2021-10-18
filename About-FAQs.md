@@ -135,8 +135,8 @@ Data masking simplifies your code and allows you to only call your data once, ra
 
 *tidyverse*
 
-`starwars %>% 
-&nbsp;&nbsp;filter(homeworld == "Naboo", species == "Human")`
+`starwars %>%` 
+&nbsp;&nbsp;`filter(homeworld == "Naboo", species == "Human")`
 
 Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
 
