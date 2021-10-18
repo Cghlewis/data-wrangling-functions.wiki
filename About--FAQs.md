@@ -104,14 +104,35 @@ https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-repre
 
 ## Tidy Evaluation
 
-Tidy evaluation uses data masking or tidy evaluation for data manipulation, a type of non-standard evaluation.
-
-
+Tidy evaluation uses two forms non-standard evaluation, data masking or tidy evaluation. The information below is a very simplified summary of the "need to know to get by" points from (Programming with dplyr)[
+https://dplyr.tidyverse.org/articles/programming.html] vignette. See this document for more detailed information.
 
 **Data masking** 
 
-https://dplyr.tidyverse.org/articles/programming.html
+Data masking simplifies your code and allows you to only call your data once, rather than multiple times like you would in base R. With data masking you can refer to your data-variables as is, rather than using a prefix (data$).
 
+*base R*
+
+`starwars[starwars$homeworld == "Naboo" & starwars$species == "Human", ,]`
+
+*tidyverse*
+
+`starwars %>% filter(homeworld == "Naboo", species == "Human")`
+
+Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
+
+**Tidy selection**
+
+Tidy selection is a complementary tool to data masking that makes it even easier to work with dataset columns.
+
+The `tidyselect` package is referred to throughout this wiki. This package allows selection of variables based on their name or properties. This package underlies all functions that use tidy selection. 
+
+*Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html
+
+Examples of functions that use data tidy selection include: `across()`, `relocate()`, `rename()`, `select()`, and `pull()`.
+
+https://dplyr.tidyverse.org/articles/programming.html
+https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html
 
 ## Quotes
 
