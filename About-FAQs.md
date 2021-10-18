@@ -59,7 +59,7 @@ Ex: `var <- "Species"`
 
 **Non-Standard Evaluation**
 
-In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.
+In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.  
 Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$Species)`
 
 You cannot however call `Species` using `head(iris$var)`, because while the env-variable `var` has the value `Species`, NSE looks for a column named `var`.
