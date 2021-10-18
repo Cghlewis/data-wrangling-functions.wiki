@@ -69,7 +69,28 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 
 ## Dot notation `.`
 
-You may see the dot notation, `.` used within a function. It is used as a function argument to reference outside parameters.
+You may see the dot notation, `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns. You can use `.x` or simplify it to `.`.
+
+Example:
+
+Consider the nested function calls below.
+
+`d2 %>%` 
+`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"))`
+
+`dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
+
+Since we put d2 %>% before the function, we can simply add `.x` to refer to d2.
+
+Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
+
+And since we want to use the function on **all** columns, we use the dot notation `.x` to refer to all columns.
+
+Again, `.x` can be simplified to `.` and there are cases when you are referring to outside parameters when you do not need to call `.x`. See this article for more information: https://magrittr.tidyverse.org/reference/pipe.html#arguments
+
+The simplified version of the code above would be: 
+`d2 %>%`   
+`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"))`
 
 https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions
 
