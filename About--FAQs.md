@@ -57,14 +57,14 @@ https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c
 https://libraryguides.mcgill.ca/c.php?g=699776&p=4968546  
 https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
-## ~
+## Tilde `~`
 
 You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn*.
 
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language
 
-## .
+## Dot notation `.`
 
 You may see the dot notation, `.`, used within a function. It is used as a function argument to reference outside parameters.
 
