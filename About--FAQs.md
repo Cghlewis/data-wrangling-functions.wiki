@@ -68,7 +68,7 @@ You will see the tilde (~) used in some of the examples as well. You can read it
 
 Consider this example:  
 `d2 %>%`    
-`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
+&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
@@ -83,7 +83,7 @@ You may see the dot notation `.` used within a function as a place holder. It ma
 
 Consider the nested function calls below again.  
 `d2 %>%`   
-`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols=everything())`
+&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols=everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
