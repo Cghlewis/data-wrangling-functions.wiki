@@ -71,8 +71,6 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 
 You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns. You can use `.x` or simplify it to `.`.
 
-Example:
-
 Consider the nested function calls below.
 
 `d2 %>%` 
