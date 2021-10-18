@@ -64,6 +64,14 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
 You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn*.
 
+Consider this example:  
+`d2 %>%`    
+`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
+
+In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
+
+For the *.fn* argument we are using `stringr::str_replace` and we use `~` to call the function.
+
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language
 
@@ -71,10 +79,10 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 
 You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns. You can use `.x` or simplify it to `.`.
 
-Consider the nested function calls below.
+Consider the nested function calls below again.
 
 `d2 %>%`   
-`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"))`
+`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols=everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
