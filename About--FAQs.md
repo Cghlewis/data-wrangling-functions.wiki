@@ -6,7 +6,7 @@ The examples in this wiki are `tidyverse` focused. That is what I am most comfor
 
 https://www.tidyverse.org/
 
-## %>%
+## Pipe operator `%>%`
 
 Many of these examples will include the use of the pipe `%>%` from the `magrittr` package. This package is part of the `tidyverse`. The pipe allows you to seamlessly pipe the output of one function into another function.   
 You can think of code like this:   
