@@ -11,3 +11,5 @@ How this wiki is organized:
 Visit the FAQs page for some background information regarding the examples used in this wiki.
 
 **Note: There are almost endless ways to achieve these transformations. This guide just provides a few ideas of common ways I might solve a problem.**
+
+This is an ongoing project that will be updated as time allows.
