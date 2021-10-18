@@ -22,6 +22,18 @@ as:
 &nbsp;&nbsp;&nbsp;&nbsp;`THEN do this -->`   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`THEN do this`  
 
+These two ways of writing code are synonymous, yet the first may be considered more succinct:
+
+1.
+`df_new <- df %>%`
+`&nbsp;&nbsp;select(Var1) %>%`
+`&nbsp;&nbsp;&nbsp;&nbsp;filter(Var1 == 2)`
+
+2. 
+`df_new <- select(df, Var1)`
+
+`df_new <- filter(df_new, Var1 ==2)`
+
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
@@ -118,7 +130,8 @@ Data masking simplifies your code and allows you to only call your data once, ra
 
 *tidyverse*
 
-`starwars %>% filter(homeworld == "Naboo", species == "Human")`
+`starwars %>% 
+&nbsp;&nbsp;filter(homeworld == "Naboo", species == "Human")`
 
 Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
 
