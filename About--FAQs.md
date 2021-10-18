@@ -124,3 +124,5 @@ Quotes are used around strings in R. You can typically use either double quotes 
 Ex: The function `str_replace(string, pattern, replacement)`
 
 `df %>% stringr::str_replace(Name, "Ms.", "")`
+
+https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes
