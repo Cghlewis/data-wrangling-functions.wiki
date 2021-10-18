@@ -42,7 +42,7 @@ https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 Consider the word variable. In R it has two meanings:
 
 * env-variables (environment variable) are programming variable that lives in an environment (usually created with an <-)
-* data-variables are variables that live in a data frame (come from files like a .csv)
+* data-variables are variables that live in a data frame (come from files like a .csv)  
 Source: https://dplyr.tidyverse.org/articles/programming.html
 
 In base R, you can extract a data-variable (column) using `[[` or `$`.
