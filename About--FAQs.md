@@ -12,9 +12,9 @@ Many of these examples will include the use of the pipe `%>%` from the `magrittr
 
 You can think of code like this:   
 ` data %>%`   
-&nbsp;`function %>%`   
 &nbsp;&nbsp;`function %>%`   
-&nbsp;&nbsp;&nbsp;`function` 
+&nbsp;&nbsp;&nbsp;`function %>%`   
+&nbsp;&nbsp;&nbsp;&nbsp;`function` 
    
 as:    
 `Use this data --> `  
