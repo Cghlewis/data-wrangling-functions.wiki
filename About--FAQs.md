@@ -119,7 +119,8 @@ Quotes are used around strings in R. You can typically use either double quotes 
 
 1. If you variable name has a space in it. `'Student Name'`
 2. If you are providing a vector of names. Ex: c("Var1", "Var2", "Var3")
-3. If you are referring to a string in a function. 
+3. If you are referring to a string in a function.   
+
 Ex: The function `str_replace(string, pattern, replacement)`
 
 `df %>% stringr::str_replace(Name, "Ms.", "")`
