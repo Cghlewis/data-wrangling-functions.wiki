@@ -22,7 +22,7 @@ as:
 &nbsp;&nbsp;&nbsp;&nbsp;`THEN do this -->`   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`THEN do this`  
 
-These two ways of writing code are synonymous, yet the first may be considered more succinct:
+I want to note that you do not *have* to use the `%>%`. It is totally optional, although I do use it throughout my examples. These two ways of writing code are synonymous, yet the first may be considered more succinct:
 
 1\.  
 `df_new <- df %>%`  
