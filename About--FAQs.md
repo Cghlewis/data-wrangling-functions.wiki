@@ -13,7 +13,7 @@ You can think of code like this:
 ` data %>%`   
     `function %>%`   
        `function %>%`   
-           `function``  
+           `function`    
 as:    
 `Use this data --> `
     `THEN do this -->` 
