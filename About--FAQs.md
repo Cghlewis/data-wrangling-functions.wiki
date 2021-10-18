@@ -115,3 +115,15 @@ https://dplyr.tidyverse.org/articles/programming.html
 
 ## Quotes
 
+Quotes are used around strings in R. You can typically use either double quotes (") or single quotes ('). For the most part, when you are working in the `tidyverse` you will not need quotes around variable names, as we discussed above in tidy evaluation. However there are times when quotes are needed. Here are a few examples.
+
+1. If you variable name has a space in it. `'Student Name'`
+2. If you are providing a vector of names. Ex: c("Var1", "Var2", "Var3")
+3. If you are referring to a string in a function. 
+Ex: The function `str_replace(string, pattern, replacement)`
+
+| Name   |  Age  |
+|--------|--------|
+|Ms. Emily    | 45      |
+|Julia   | 28    |
+Ex: df %>% stringr::str_replace(Var1, "Ms.", "")
