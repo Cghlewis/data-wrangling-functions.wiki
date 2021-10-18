@@ -13,14 +13,14 @@ Many of these examples will include the use of the pipe `%>%` from the `magrittr
 You can think of code like this:   
 ` data %>%`   
 &nbsp;&nbsp;`function %>%`   
-&nbsp;&nbsp;&nbsp;`function %>%`   
-&nbsp;&nbsp;&nbsp;&nbsp;`function` 
+&nbsp;&nbsp;&nbsp;&nbsp;`function %>%`   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`function` 
    
 as:    
 `Use this data --> `  
-&nbsp;`THEN do this -->`   
 &nbsp;&nbsp;`THEN do this -->`   
-&nbsp;&nbsp;&nbsp;`THEN do this`  
+&nbsp;&nbsp;&nbsp;&nbsp;`THEN do this -->`   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`THEN do this`  
 
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
@@ -68,7 +68,7 @@ You will see the tilde (~) used in some of the examples as well. You can read it
 
 Consider this example:  
 `d2 %>%`    
-&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
+&nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
@@ -83,7 +83,7 @@ You may see the dot notation `.` used within a function as a place holder. It ma
 
 Consider the nested function calls below again.  
 `d2 %>%`   
-&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols=everything())`
+&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols=everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
