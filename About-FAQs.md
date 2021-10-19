@@ -109,14 +109,19 @@ https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-langu
 You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns. You can use `.x` or simplify it to `.`.
 
 Consider the nested function calls below.  
+
 `d2 %>%`   
 &nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols = everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-Since we put `d2 %>%` before the function, we can simply add `.x` to refer to the outside data *d2* for the *.data* argument. Otherwise, our formula would look like this:  
+Since we put `d2 %>%` before the function, we can simply add `.x` to refer to the outside data *d2* for the *.data* argument. 
+
+Otherwise, if we kept the data within the function, our formula would look like this:  
 
 `dplyr::rename_with(d2, ~ stringr::str_replace(.x, "\\.", "_"))`
+
+---
 
 Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
