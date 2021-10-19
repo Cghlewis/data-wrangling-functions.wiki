@@ -221,7 +221,7 @@ Where we don't need to add the argument *.cols = everything())* because we are d
 
 Or it may look like this where we modify *.col* argument:
 
-d2 %>% dplyr::rename_with(~ stringr::str_replace(., "var", "scale"), .cols=c(var1, var2))
+`dplyr::rename_with(d2, ~ stringr::str_replace(., "var", "scale"), .cols=c(var1, var2))`
 
 
 http://adv-r.had.co.nz/Functions.html   
