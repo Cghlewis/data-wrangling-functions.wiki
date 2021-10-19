@@ -90,7 +90,7 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn*.
 
 Consider this example:  
-`dplyr::rename_with(d2, ~ stringr::str_replace(., "\\.", "_"), .cols = everything())`
+`dplyr::rename_with(d2, ~ stringr::str_replace(., "var", "scale"), .cols = everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
@@ -111,7 +111,7 @@ You may see the dot notation `.` used within a function as a place holder. It ma
 Consider the nested function calls below.  
 
 `d2 %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "\\.", "_"), .cols = everything())`
+&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "var", "scale"), .cols = everything())`
 
 ----
 
@@ -121,7 +121,7 @@ Since we put `d2 %>%` before the function, we can simply add `.x` to refer to th
 
 Otherwise, if we kept the data within the function, our formula would look like this:  
 
-`dplyr::rename_with(d2, ~ stringr::str_replace(.x, "\\.", "_"))`
+`dplyr::rename_with(d2, ~ stringr::str_replace(.x, "var", "scale"), .cols = everything())`
 
 ----
 
@@ -136,7 +136,7 @@ Again, `.x` can be simplified to `.` and there are cases when you are referring 
 The simplified version of the code above would be:
     
 `d2 %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
+&nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "var", "scale"))`
 
 https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions   
 https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r
@@ -209,6 +209,19 @@ Ex:
 `?rename_with`
 
 Would show you the arguments and defaults of `dplyr::rename_with()` which are `rename_with(.data, .fn, .cols = everything(), ...)`
+
+And if we wanted our function to apply to all columns, our code may look like this:
+
+`dplyr::rename_with(d2, ~ stringr::str_replace(.x, "var", "scale"))`
+
+Where we don't need to add the argument *.cols = everything())* because we are deferring to the default.
+
+---
+
+Or it may look like this where we modify that argument:
+
+d2 %>% dplyr::rename_with(~ stringr::str_replace(., "var", "scale"), .cols=c(var1, var2))
+
 
 http://adv-r.had.co.nz/Functions.html   
 https://data-flair.training/blogs/r-arguments-introduction/
