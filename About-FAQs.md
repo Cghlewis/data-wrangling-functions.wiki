@@ -58,15 +58,15 @@ You can also create an env-variable and pass that as a name/symbol
 
 `var <- "Species"`  
   
-`head(iris[[var]])`
+`iris[[var]]`
 
 **Non-Standard Evaluation**
 
 In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values, so quotes are no longer needed.  
 
-Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$Species)`
+Ex: To call the variable `Species` from the data frame `iris` would look like this: `iris$Species`
 
-You cannot however call `Species` using `head(iris$var)`, because while above we created the env-variable `var` which has the value `Species`, NSE looks for a column named `var`.
+You cannot however call `Species` using `iris$var`, because while above we created the env-variable `var` which has the value `Species`, NSE looks for a column named `var`.
 
 https://win-vector.com/2019/04/02/standard-evaluation-versus-non-standard-evaluation-in-r/  
 https://thomasadventure.blog/posts/understanding-nse-part1/
