@@ -52,7 +52,9 @@ In base R, you can extract a data-variable (column) using `[[` or `$`.
 
 In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass the variable as a string, in quotes, inside the bracket. 
  
-Ex: To call the variable `Species` from the data frame `iris` would look like this: `iris[["Species"]]` or `iris[,"Species"]`
+Ex: To call the variable `Species` from the data frame `iris` would look like this:  
+
+`iris[["Species"]]` or `iris[,"Species"]`
 
 You can also create an env-variable and pass that as a name/symbol  
 
@@ -64,9 +66,11 @@ You can also create an env-variable and pass that as a name/symbol
 
 In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values, so quotes are no longer needed.  
 
-Ex: To call the variable `Species` from the data frame `iris` would look like this: `iris$Species`
+Ex: To call the variable `Species` from the data frame `iris` would look like this: 
 
-You cannot however call `Species` using `iris$var`, because while above we created the env-variable `var` which has the value `Species`, NSE looks for a column named `var`.
+`iris$Species`
+
+You **cannot** however call `Species` using `iris$var`, because while above we created the env-variable `var` which has the value `Species`, NSE looks for a column named `var`.
 
 https://win-vector.com/2019/04/02/standard-evaluation-versus-non-standard-evaluation-in-r/  
 https://thomasadventure.blog/posts/understanding-nse-part1/
