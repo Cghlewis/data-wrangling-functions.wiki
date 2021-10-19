@@ -147,7 +147,7 @@ Tidy evaluation uses two forms non-standard evaluation, data masking or tidy eva
 
 **Data masking** 
 
-Data masking is a type of NSE that simplifies your code even more and allows you to only call your data once, rather than multiple times like you would in base R. With data masking you can refer to your data-variables as is, rather than using a prefix (`data$`).
+Data masking is a type of NSE that simplifies your code even more and allows you to only call your data once, rather than multiple times like you would in base R. With data masking you can refer to your data-variables as is, rather than attaching a prefix to your variable (`data$`).
 
 *base R*
 
