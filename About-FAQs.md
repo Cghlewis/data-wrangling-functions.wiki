@@ -210,5 +210,5 @@ Ex:
 
 Would show you the arguments and defaults of `dplyr::rename_with()` which are `rename_with(.data, .fn, .cols = everything(), ...)`
 
-http://adv-r.had.co.nz/Functions.html
+http://adv-r.had.co.nz/Functions.html   
 https://data-flair.training/blogs/r-arguments-introduction/
