@@ -123,7 +123,7 @@ Otherwise, if we kept the data within the function, our formula would look like 
 
 `dplyr::rename_with(d2, ~ stringr::str_replace(.x, "\\.", "_"))`
 
---
+###
 
 Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
