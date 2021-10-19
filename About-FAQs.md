@@ -4,6 +4,8 @@ There are foundational concepts that I think need to be understood before workin
 
 Most of the examples in this wiki are `tidyverse` focused. That is what I am most comfortable with using and it allows all of your data manipulation to have an underlying framework which I find really helpful in keeping your code cohesive. When you `install.packages("tidyverse")` you will install a collection of packages that make up the `tidyverse` framework. While many packages will be installed simply by installing the `tidyverse`, some affiliated packages may not automatically install and will need to be added separately.
 
+The `tidyverse` version I use in my examples is 1.3.1
+
 https://www.tidyverse.org/
 
 ## Pipe operator `%>%`
