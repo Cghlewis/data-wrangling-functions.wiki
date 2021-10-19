@@ -90,7 +90,7 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn*.
 
 Consider this example:  
-`dplyr::rename_with(d2, ~ stringr::str_replace(., "var", "scale"), .cols = everything())`
+`dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
@@ -99,7 +99,7 @@ For the *.fn* argument we are using `stringr::str_replace` and we use `~` to cal
 **If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you do not use the ~.
 
 For example:   
-`dplyr::rename_with(d2, toupper, .cols = everything())`  
+`dplyr::rename_with(df, toupper, .cols = everything())`  
 
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language
@@ -110,8 +110,8 @@ You may see the dot notation `.` used within a function as a place holder. It ma
 
 Consider the nested function calls below.  
 
-`d2 %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "var", "scale"), .cols = everything())`
+`df %>%`   
+&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
 
 ----
 
@@ -121,13 +121,18 @@ Since we put `d2 %>%` before the function, we can simply add `.x` to refer to th
 
 Otherwise, if we kept the data within the function, our formula would look like this:  
 
-`dplyr::rename_with(d2, ~ stringr::str_replace(.x, "var", "scale"), .cols = everything())`
+`dplyr::rename_with(df, ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
 
 ----
 
 Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
-Since we want to use the function on **all** columns, we use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we select the default, *.cols = everything()*. 
+We also use the dot notation `.x` in the *string* argument. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
+
+We could also modify the default and change our code to this:
+
+`df %>%`   
+&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "s_", "t_"), .cols = tidyselect::contains("var"))`
 
 ----
 
@@ -135,8 +140,8 @@ Again, `.x` can be simplified to `.` and there are cases when you are referring 
 
 The simplified version of the code above would be:
     
-`d2 %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "var", "scale"))`
+`df %>%`   
+&nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "s_", "t_"))`
 
 https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions   
 https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r
@@ -214,7 +219,7 @@ Would show you the arguments and defaults of `dplyr::rename_with()` which are:
 
 And if we wanted our function to apply to all columns, our code may look like this:
 
-`dplyr::rename_with(d2, ~ stringr::str_replace(.x, "var", "scale"))`
+`dplyr::rename_with(df, ~ stringr::str_replace(.x, "\\.", "_"))`
 
 Where we don't need to add the argument *.cols = everything()* because we are deferring to the default.
 
@@ -222,7 +227,7 @@ Where we don't need to add the argument *.cols = everything()* because we are de
 
 Or it may look like this where we modify the *.col* argument:
 
-`dplyr::rename_with(d2, ~ stringr::str_replace(., "var", "scale"), .cols=c(var1, var2))`
+`dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var.1, var.2))`
 
 
 http://adv-r.had.co.nz/Functions.html   
