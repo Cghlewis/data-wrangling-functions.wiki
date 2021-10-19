@@ -229,7 +229,7 @@ Or it may look like this where we modify the *.col* argument:
 
 `dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var.1, var.2))`
 
-**Notice here that we don't need quotes around variable names in our *.cols* argument. This is because the *.cols* argument uses `tidy-select` which doesn't require quotations. And if you select more than one variable, you need to use `tidyselect` operators or selection helpers, such as `c()`, `|`, `starts_with()`, `all_of()`, and many more. https://tidyselect.r-lib.org/reference/language.html
+* Notice here that we don't need quotes around variable names in our *.cols* argument. This is because the `rename_with()` *.cols* argument uses `tidy-select` which doesn't require quotations. And if you select more than one variable, you need to use `tidyselect` operators or selection helpers, such as `c()`, `|`, `starts_with()`, `all_of()`, and many more. https://tidyselect.r-lib.org/reference/language.html
 
 Review the details of the argument to know how each function's arguments work.
 
