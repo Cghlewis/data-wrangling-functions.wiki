@@ -56,7 +56,7 @@ Ex: To call the variable `Species` from the data frame `iris` would look like th
 
 `iris[["Species"]]` or `iris[,"Species"]`
 
-You can also create an env-variable and pass that as a name/symbol  
+You can also create an env-variable and pass that as a name/symbol:  
 
 `var <- "Species"`  
   
