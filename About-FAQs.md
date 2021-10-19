@@ -129,7 +129,7 @@ Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern,
 
 We also use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
 
-We could also modify the *.cols* default and change our code to this to select certain columns:
+We could also modify the *.cols* default and change our code to select certain columns:
 
 `df %>%`   
 &nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "s_", "t_"), .cols = tidyselect::contains("var"))`
