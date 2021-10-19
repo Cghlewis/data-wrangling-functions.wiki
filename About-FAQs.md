@@ -198,3 +198,17 @@ You will see the double colon used throughout the examples in this wiki. When yo
 Ex: `psych::describe()` vs `Hmisc::describe()`
 
 https://stackoverflow.com/questions/35240971/what-are-the-double-colons-in-r
+
+## Arguments
+
+"Arguments are the parameters provided to a function to perform operations in a programming language" ([GeeksforGeeks](https://www.geeksforgeeks.org/function-arguments-in-r-programming/)). The number of arguments within a function vary, and they are separated by commas. Arguments can have a default value. If you do not specify an argument in your function, the default will be used. You can see the arguments of a function by typing ?nameoffunction in your console. The package that contains the function must be loaded in your session for this to work.
+
+Ex: 
+
+`library("tidyverse")`  
+`?rename_with`
+
+Would show you the arguments and defaults of `dplyr::rename_with()` which are `rename_with(.data, .fn, .cols = everything(), ...)`
+
+http://adv-r.had.co.nz/Functions.html
+https://data-flair.training/blogs/r-arguments-introduction/
