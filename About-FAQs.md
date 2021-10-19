@@ -209,7 +209,8 @@ Ex:
 `library("tidyverse")`  
 `?rename_with`
 
-Would show you the arguments and defaults of `dplyr::rename_with()` which are `rename_with(.data, .fn, .cols = everything(), ...)`
+Would show you the arguments and defaults of `dplyr::rename_with()` which are:   
+`rename_with(.data, .fn, .cols = everything(), ...)`
 
 And if we wanted our function to apply to all columns, our code may look like this:
 
