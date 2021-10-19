@@ -129,9 +129,12 @@ Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern,
 
 Since we want to use the function on **all** columns, we use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we select the default, *.cols = everything()*. 
 
+--
+
 Again, `.x` can be simplified to `.` and there are cases when you are referring to outside parameters when you do not need to call `.x`. See this article for more information: https://magrittr.tidyverse.org/reference/pipe.html#arguments
 
-The simplified version of the code above would be:    
+The simplified version of the code above would be:
+    
 `d2 %>%`   
 &nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "\\.", "_"))`
 
