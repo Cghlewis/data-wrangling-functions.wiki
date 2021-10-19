@@ -216,11 +216,11 @@ And if we wanted our function to apply to all columns, our code may look like th
 
 `dplyr::rename_with(d2, ~ stringr::str_replace(.x, "var", "scale"))`
 
-Where we don't need to add the argument *.cols = everything())* because we are deferring to the default.
+Where we don't need to add the argument *.cols = everything()* because we are deferring to the default.
 
 ---
 
-Or it may look like this where we modify *.col* argument:
+Or it may look like this where we modify the *.col* argument:
 
 `dplyr::rename_with(d2, ~ stringr::str_replace(., "var", "scale"), .cols=c(var1, var2))`
 
