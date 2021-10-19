@@ -1,8 +1,8 @@
-Below are foundational concepts that I think need to be understood before working with the functions in this wiki. Full disclosure: I am not an expert and am still learning every day. Below is my best brief summarized interpretation of each. 
+Below are foundational concepts that I think need to be understood before working with the functions in this wiki. Below is my best brief summarized interpretation of each. Full disclosure: I am not an expert and am still learning every day. It's totally possible that my interpretations are not always accurate. 
 
 ## Tidyverse
 
-Most of the examples in this wiki are `tidyverse` focused. That is what I am most comfortable with using and it allows all of your data manipulation to have an underlying framework which I find really helpful in keeping your code cohesive. When you `install.packages("tidyverse")` you will install a collection of packages that make up the tidyverse framework. While many packages will be installed simply by installing the `tidyverse`, some affiliated packages may not automatically install and will need to be added separately.
+Most of the examples in this wiki are `tidyverse` focused. That is what I am most comfortable with using and it allows all of your data manipulation to have an underlying framework which I find really helpful in keeping your code cohesive. When you `install.packages("tidyverse")` you will install a collection of packages that make up the `tidyverse` framework. While many packages will be installed simply by installing the `tidyverse`, some affiliated packages may not automatically install and will need to be added separately.
 
 https://www.tidyverse.org/
 
@@ -39,10 +39,10 @@ https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
 ## Non-standard evaluation (NSE)
 
-Consider the word variable. In R it has two meanings:
+Consider the word *variable*. In R it has two meanings:
 
-* env-variables (environment variable) are programming variables that lives in an environment (usually created with an <-)
-* data-variables are variables (columns) that live in a data frame (come from files like a .csv)  
+* env-variables (environment variables) are programming variables that live in an environment (usually created with an <-)
+* data-variables are variables that live in a data frame (columns), they usually come from files like a .csv  
 
 Source: https://dplyr.tidyverse.org/articles/programming.html
 
@@ -50,11 +50,11 @@ In base R, you can extract a data-variable (column) using `[[` or `$`.
 
 **Standard Evaluation**
 
-In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass a string inside the bracket.  
+In standard evaluation (value oriented evaluation), you use `[[` to select data-variables and you must pass the variable as a string, in quotes, inside the bracket. 
  
-Ex: To call the variable `Species` from the dataframe `iris` would look like this: `iris[["Species"]]` or `iris[,"Species"]`
+Ex: To call the variable `Species` from the data frame `iris` would look like this: `iris[["Species"]]` or `iris[,"Species"]`
 
-You can also create an env-variable and pass that as a symbol  
+You can also create an env-variable and pass that as a name/symbol  
 
 `var <- "Species"`  
   
@@ -62,7 +62,7 @@ You can also create an env-variable and pass that as a symbol
 
 **Non-Standard Evaluation**
 
-In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values unless additional marks are added.  
+In non-standard evaluation (NSE), you use `$` to select data-variables and names/symbols are treated as literal string values, so quotes are no longer needed.  
 
 Ex: To call the variable `Species` from the data frame `iris` would look like this: `head(iris$Species)`
 
