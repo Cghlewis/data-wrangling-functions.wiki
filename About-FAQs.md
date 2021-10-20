@@ -1,4 +1,4 @@
-There are foundational concepts that I think need to be understood before working with the functions in this wiki. Below is my very simplified interpretation of each. Full disclosure: I am not an expert and am still learning every day. It's totally possible that my interpretations are not always accurate. 
+There are foundational concepts that are helpful to understand before working with the functions in this wiki. Below is a brief summary of each. Full disclosure: I am not an expert and am still learning every day. It's totally possible that my interpretations are not always accurate. 
 
 ## Tidyverse
 
