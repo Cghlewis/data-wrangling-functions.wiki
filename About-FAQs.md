@@ -209,14 +209,18 @@ https://stackoverflow.com/questions/35240971/what-are-the-double-colons-in-r
 
 ## Arguments
 
-"Arguments are the parameters provided to a function to perform operations in a programming language" ([GeeksforGeeks](https://www.geeksforgeeks.org/function-arguments-in-r-programming/)). The number of arguments within a function vary, and they are separated by commas. Arguments can have a default value. If you do not specify an argument in your function, the default will be used. You can see the arguments of a function by typing `?nameoffunction` in your console. The package that contains the function must be loaded in your session for this to work.
+"Arguments are the parameters provided to a function to perform operations in a programming language" ([GeeksforGeeks](https://www.geeksforgeeks.org/function-arguments-in-r-programming/)). The number of arguments within a function vary, and they are separated by commas. Arguments can have a default value. If you do not specify an argument in your function, the default will be used. You can see all the documentation for a function by typing `?nameoffunction` or just the arguments by typing `args(nameoffunction)` in your console. The package that contains the function must be loaded in your session for this to work.
 
 Ex: 
 
 `library("tidyverse")`  
 `?rename_with`
 
-Would show you the arguments and defaults of `dplyr::rename_with()` which are:   
+Or
+
+`args(rename_with)`
+
+Would both show you the arguments and defaults of `dplyr::rename_with()` which are:   
 `rename_with(.data, .fn, .cols = everything(), ...)`
 
 And if we wanted our function to apply to all columns, our code may look like this:
