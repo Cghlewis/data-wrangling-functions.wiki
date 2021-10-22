@@ -237,7 +237,7 @@ Where we don't need to add the argument *.cols = everything()* because we are de
 
 ---
 
-Or it may look like this where we modify the *.col* argument:
+Or it may look like this where we modify the *.cols* argument:
 
 `dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var.1, var.2))`
 
