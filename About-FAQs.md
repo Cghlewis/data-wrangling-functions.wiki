@@ -223,11 +223,17 @@ Or
 Would both show you the arguments and defaults of `dplyr::rename_with()` which are:   
 `rename_with(.data, .fn, .cols = everything(), ...)`
 
-And if we wanted our function to apply to all columns, our code may look like this:
+---
+
+You'll notice that the arguments here include a special argument `...`, or a dots argument. The dots argument allows an arbitrary number of arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
+
+---
+
+Using the function and arguments above, if we wanted our function to apply to all columns, our code may look like this:
 
 `dplyr::rename_with(df, ~ stringr::str_replace(.x, "\\.", "_"))`
 
-Where we don't need to add the argument *.cols = everything()* because we are deferring to the default.
+Where we don't need to add the argument *.cols = everything()* because we are deferring to the default. However, we do utilize the `...` argument by passing the arguments necessary for the `stringr::str_replace()` function.
 
 ---
 
