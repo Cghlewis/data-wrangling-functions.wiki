@@ -181,8 +181,8 @@ Ex:
 
 Examples of functions that use data tidy selection include: `across()`, `relocate()`, `rename()`, `select()`, and `pull()`.
 
-https://dplyr.tidyverse.org/articles/programming.html
-https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html
+https://dplyr.tidyverse.org/articles/programming.html   
+https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html  
 https://rlang.r-lib.org/
 
 ## Quotes
