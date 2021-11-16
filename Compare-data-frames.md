@@ -32,7 +32,7 @@ Notice, in our example above, if we compared our two data frames, we would find 
 ***
 
 **Main packages used in examples**  
-* [diffdf]https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf
+* [diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)
 
 **Other packages referred to**
 * [readr](https://readr.tidyverse.org/)
