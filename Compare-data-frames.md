@@ -1,1 +1,2 @@
-Compare
+There are several use cases for comparing data frames. But the first one that comes to mind in education research is when you need to double enter data.
+Say for example, for whatever reason, you can only collect data from students using a paper survey. After you collect that paper survey, you need to enter that a database for analysis. In education research
