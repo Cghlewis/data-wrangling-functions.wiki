@@ -1,2 +1,23 @@
 There are several use cases for comparing data frames. But the first one that comes to mind in education research is when you need to double enter data.
-Say for example, for whatever reason, you can only collect data from students using a paper survey. After you collect that paper survey, you need to enter that a database for analysis. In education research
+
+Say for example, for whatever reason, you can only collect survey data from students using a paper form. After you collect that paper survey, you need to enter that a database for analysis. It is best practice to double enter that data in order to minimize errors in your data. Typically this looks like two individuals entering all the surveys into two separate entry files, and then rectifying any discrepancies between those two files. While this doesn't account for ALL possible errors that can be made, it does greatly minimize entry errors that occur when the data is just entered one time into one file.
+
+Example Entry 1 data file:
+
+|stu_id       | q1     | q2  |  q3   |
+|--------------|-----------|--------|-----------------|
+|12345     | 5    |    6   |      4        |
+|12346            |   2      |3      | 4           |
+|12347           | 1       |5       | 2             |
+
+Example Entry 2 data file:
+
+|stu_id       | q1     | q2  |  q3   |
+|--------------|-----------|--------|-----------------|
+|12345     | NA    |    6   |      4        |
+|12346            |   2      |1     | 4           |
+|12347           | 1       |5       | 2             |
+
+Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.
+
+
