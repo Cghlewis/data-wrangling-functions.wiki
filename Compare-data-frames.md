@@ -24,4 +24,18 @@ Depending on how these databases are set up, your system may check for errors au
 
 Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be.
 
+## Compare data frames
 
+*  [Compare data frames](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df.html)
+
+
+***
+
+**Main packages used in examples**  
+* [diffdf]https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf
+
+**Other packages referred to**
+* [readr](https://readr.tidyverse.org/)
+
+**Resources**
+* https://link.springer.com/article/10.3758/s13428-019-01207-3
