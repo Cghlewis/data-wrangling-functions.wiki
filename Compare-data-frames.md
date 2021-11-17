@@ -22,7 +22,7 @@ Example Entry 2 data file:
 
 Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.
 
-Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be.
+Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
 ## Compare data frames
 
