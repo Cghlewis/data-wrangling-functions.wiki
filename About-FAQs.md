@@ -226,7 +226,7 @@ Would both show you the arguments and defaults of `dplyr::rename_with()` which a
 
 ---
 
-You'll notice that the arguments here include a special argument `...`, or a dots argument. The dots argument allows an arbitrary number of arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
+You'll notice that the arguments here include a special argument `...`, an ellipsis or a dots argument. The dots argument allows an arbitrary number of arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
 
 ---
 
@@ -248,3 +248,4 @@ Review the details of the argument to know how each function's arguments work.
 
 http://adv-r.had.co.nz/Functions.html   
 https://data-flair.training/blogs/r-arguments-introduction/
+https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
