@@ -247,5 +247,5 @@ Or it may look like this where we modify the *.cols* argument:
 Review the details of the argument to know how each function's arguments work.
 
 http://adv-r.had.co.nz/Functions.html   
-https://data-flair.training/blogs/r-arguments-introduction/
+https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
