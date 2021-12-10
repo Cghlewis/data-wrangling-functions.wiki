@@ -22,7 +22,8 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 **Main packages used in examples**
 * [dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
-* [tidyr](https://tidyr.tidyverse.org/index.html)
+* [tidyr](https://tidyr.tidyverse.org/index.html)  
+* [gendercoder](https://github.com/ropenscilabs/gendercoder)
 
 **Other packages utilized**
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
