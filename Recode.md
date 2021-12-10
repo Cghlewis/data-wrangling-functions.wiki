@@ -17,7 +17,6 @@ These are functions used for recoding values. Recoding often happens in situatio
 ## Collapse categories
 
 * [Collapse categories](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html)
-* 
 
 
 ***
