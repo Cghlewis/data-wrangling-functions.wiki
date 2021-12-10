@@ -38,6 +38,7 @@ Operators used to filter multiple columns:
 **Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
 * [lubridate](https://lubridate.tidyverse.org/)
+* [stringr](https://stringr.tidyverse.org/)
 
 **Resources:**
 * https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
