@@ -184,6 +184,7 @@ Examples of functions that use data tidy selection include: `across()`, `relocat
 https://dplyr.tidyverse.org/articles/programming.html   
 https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html  
 https://rlang.r-lib.org/
+https://rlang.r-lib.org/reference/topic-data-mask.html
 
 ## Quotes
 
