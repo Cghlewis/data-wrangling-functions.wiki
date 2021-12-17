@@ -48,3 +48,16 @@ after
 | 234   |  160     |
 | 234   |   154    | 
 
+
+## Add new variable to data frame
+
+* [Create new variable]
+
+## Update existing variable in data frame
+
+* [Update existing variable]
+
+## Create new group variable/s
+
+* [Create grouped variable]
+
