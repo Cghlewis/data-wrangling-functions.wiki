@@ -1,7 +1,8 @@
 There are endless reasons why you may need to create a new variable. Some examples are:
 
 * Create an ID variable
-* Create an indicator variable (such as control/treatment or at-risk/not at-risk) based on one or more existing variables in your data
+* Create an indicator variable based on one or more existing variables in your data
+   -  Ex: control/treatment or at-risk/not at-risk 
 * Create a summary score
 * Recoding or collapsing categories of existing variables into a new variable
 
