@@ -1,6 +1,7 @@
 There are endless reasons why you may need to create a new variable. Some examples are:
 
 * Create an ID variable
+* Add a treatment variable based on teacher ID
 * Create an indicator variable based on one or more existing variables in your data
 * Create a sum or mean score
 * Recoding or collapsing categories of existing variables into a new variable
