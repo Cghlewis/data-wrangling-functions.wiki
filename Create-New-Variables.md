@@ -7,8 +7,43 @@ There are endless reasons why you may need to create a new variable. Some exampl
 
 Typically you will create a new variable for one of two cases:
 
-1. Update an existing or add a new column to your data
+1. Update an existing or add a new column to your data. For example, in the case below, you created a new column "sum_score" which is a rowwise sum of item1 through item3.
+
+before
+
+|stu_id | item1  | item2  | item3  |
+|-------|--------|--------|--------|
+| 234   |  4     |   3    | 2      |
+| 255   |  3     | 5      | 2      | 
+| 276   |  1     | 2      | 4      | 
+
+after
+
+|stu_id | item1  | item2  | item3  |sum_score|
+|-------|--------|--------|--------|---------|
+| 234   |  4     |   3    | 2      | 9       |
+| 255   |  3     | 5      | 2      | 10      |
+| 276   |  1     | 2      | 4      | 7       |
 
 
 
-2. Create a column based on a group in your data
+2. You may also want a column based on a group in your data. For example in the case below, you can group your data by school and you may want to know the total number of students in each school
+
+before
+
+|sch_id | grade  | num_stud|
+|-------|--------|--------|
+| 234   |  4     |   63    |
+| 234   |  3     | 55      | 
+| 234   |  2     | 42      |
+| 235   |  4     |   49    |
+| 234   |  3     | 50      | 
+| 234   |  2     | 55      |
+
+after
+
+|sch_id | total  |
+|-------|--------|
+| 234   |  160     |
+| 234   |   154    | 
+
