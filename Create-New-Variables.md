@@ -8,7 +8,7 @@ There are endless reasons why you may need to create a new variable. Some exampl
 
 Typically you will create a new variable for one of two cases:
 
-1. Update an existing or add a new column to your data. For example, in the case below, you created a new column "sum_score" which is a rowwise sum of item1 through item3.
+1. Add a new column to your data frame. For example, in the case below, you created a new column "sum_score" which is a rowwise sum of item1 through item3.
 
 before
 
