@@ -1,8 +1,10 @@
-These examples cover basic file imports for the most classic types of files you might encounter (Excel, csv, and tab delimited). I also included an example of how to import an SPSS file as those file types are used often in our work.
+These examples cover basic file imports for the most classic types of files you might encounter (Excel, csv, and tab delimited), as well as an example of how to import files from a statistical package (such as SPSS). 
 
-The examples cover how to import individual files as well as all files within a directory. When importing all files within a directory you can either read each file into it's own separate data frame or bind them all together to make one large data frame.
+The examples cover how to import individual files from your computer as well as all files within a directory. When importing all files within a directory you can either read each file into it's own separate data frame or bind them all together to make one large data frame.
 
-Note: There are *many* other packages that can be used to import data. For these examples I stuck with packages that fall within the `tidyverse` as they have always worked well for me.
+Last, I also included examples of how to import less common file types, including grabbing files from a url, importing non-tabular data, and grabbing data from Google Sheets.
+
+Note: There are *many* other packages that can be used to import data. For most of these examples I stuck with packages that fall within the `tidyverse` as they have always worked well for me.
 
 ## Import a single file
 
