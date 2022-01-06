@@ -9,7 +9,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 ## Import a single file
 
 * [Import a single file from a directory](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
-* [Import a single file from a url]()
+* [Import a single file from a url](https://cghlewis.github.io/data-wrangling-functions/import-data/import-from-url.html)
 
 ## Import multiple files
 
