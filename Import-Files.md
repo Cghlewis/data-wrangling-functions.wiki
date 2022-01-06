@@ -8,15 +8,12 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 ## Import a single file
 
-* [Import a single file](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
+* [Import a single file from a directory](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
+* [Import a single file from a url]()
 
 ## Import multiple files
 
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
-
-## Import a file from a url
-
-* [Import a file from a url]()
 
 
 **Main packages used in examples**
