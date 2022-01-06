@@ -12,6 +12,10 @@ Note: There are *many* other packages that can be used to import data. For these
 
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
 
+## Import a file from a url
+
+* [Import a file from a url]()
+
 
 **Main packages used in examples**
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
