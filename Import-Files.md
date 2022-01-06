@@ -20,6 +20,7 @@ Note: There are *many* other packages that can be used to import data. For these
 * [readr](https://readr.tidyverse.org/)
 * [purrr](https://purrr.tidyverse.org/)
 * [here](https://github.com/jennybc/here_here)
+* [curl](https://jeroen.cran.dev/curl/)
 
 **Other packages referred to**
 * [janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)
