@@ -32,6 +32,7 @@ And common data types include:
 * [lubridate](https://lubridate.tidyverse.org/)  
 * [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)
 * [tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)
+* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)
 
 **Other packages utilized**
 * [dplyr](https://dplyr.tidyverse.org/)  
