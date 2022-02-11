@@ -46,3 +46,4 @@ Resources
 * https://evoldyn.gitlab.io/evomics-2018/ref-sheets/R_lubridate.pdf
 * https://www.youtube.com/watch?v=_rPde-SPDVE
 * https://www.youtube.com/watch?v=OEweA4yVAuI
+* https://www.r-bloggers.com/2013/08/date-formats-in-r/
