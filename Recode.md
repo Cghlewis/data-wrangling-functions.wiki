@@ -29,6 +29,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 **Other packages utilized**
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 * [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
+* [stringr](https://stringr.tidyverse.org/)
 
 **Resources**
 * https://datascienceineducation.com/c07.html
