@@ -24,9 +24,17 @@ Depending on how these databases are set up, your system may check for errors au
 
 Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
+--
+
+Another example of why we might compare data frames is to compare column types before merging. Imagine we want to bind student data across years. If our grade level variable was a numeric variable last year, and we received a dataset with that same grade level variable again this year, in order to bind that data together we would need those variables to be the same type. We may want to compare our data frame columns before binding.
+
 ## Compare data frames
 
 *  [Compare data frames](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df.html)
+
+## Compare data frame columns
+
+* [Compare data frame columns](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df-columns.html)
 
 
 ***
