@@ -41,6 +41,8 @@ Another example of why we might compare data frames is to compare column types b
 
 **Main packages used in examples**  
 * [diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)
+* [janitor]
+* [tools]
 
 **Other packages referred to**
 * [readr](https://readr.tidyverse.org/)
