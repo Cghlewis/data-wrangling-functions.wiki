@@ -52,5 +52,6 @@ Example Entry 2 data file:
 https://www.howtogeek.com/363735/what-is-a-checksum-and-why-should-you-care/  
 https://stackoverflow.com/questions/43081791/in-r-find-whether-two-files-differ
 https://stackoverflow.com/questions/10592148/compare-if-two-dataframe-objects-in-r-are-equal
+https://unix.stackexchange.com/questions/616330/why-doesnt-changing-a-files-name-change-its-checksum
 https://www.rdocumentation.org/packages/SpaDES/versions/1.3.1/topics/checksums  
 https://stat.ethz.ch/R-manual/R-devel/library/tools/html/md5sum.html  
