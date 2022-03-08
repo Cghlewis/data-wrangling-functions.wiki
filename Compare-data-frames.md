@@ -42,6 +42,7 @@ Example Entry 2 data file:
 **Main packages used in examples**  
 * [diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)
 * [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)
+* [dplyr](https://dplyr.tidyverse.org/)
 
 **Other packages referred to**
 * [readr](https://readr.tidyverse.org/)
