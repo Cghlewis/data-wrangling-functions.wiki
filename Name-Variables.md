@@ -41,6 +41,7 @@ Common variable naming styles:
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)     
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
 * [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
+* [tibble](https://tibble.tidyverse.org/reference/enframe.html)
 
 **Resources**
 * http://kbroman.org/dataorg/pages/names.html
@@ -52,3 +53,4 @@ Common variable naming styles:
 * https://github.com/rstudio/cheatsheets/blob/master/strings.pdf
 * https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
 * https://www.mattroumaya.com/post/52-different-ways-to-rename-a-column-in-r/
+* https://tidyselect.r-lib.org/reference/faq-external-vector.html
