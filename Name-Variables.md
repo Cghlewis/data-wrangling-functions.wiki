@@ -42,7 +42,7 @@ Common variable naming styles:
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
 * [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
 
-**Variable naming resources**
+**Resources**
 * http://kbroman.org/dataorg/pages/names.html
 * https://twitter.com/allison_horst/status/1205702878544875521/photo/1
 * https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html#clean-data.frame-names-with-clean_names
