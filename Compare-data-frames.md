@@ -48,3 +48,4 @@ Example Entry 2 data file:
 
 **Resources**
 * https://link.springer.com/article/10.3758/s13428-019-01207-3
+* Although I decided against diving into checksums for these examples (they are too strict to solve the problems I have in these examples) I think it is worth reading about them and knowing how to create them: https://www.rdocumentation.org/packages/SpaDES/versions/1.3.1/topics/checksums
