@@ -51,5 +51,6 @@ Example Entry 2 data file:
 * Although I decided against diving into checksums for these examples (they are too strict to solve the problems I have in these examples) I think it is worth reading about them and knowing how to create them:   
 https://www.howtogeek.com/363735/what-is-a-checksum-and-why-should-you-care/  
 https://stackoverflow.com/questions/43081791/in-r-find-whether-two-files-differ
+https://stackoverflow.com/questions/10592148/compare-if-two-dataframe-objects-in-r-are-equal
 https://www.rdocumentation.org/packages/SpaDES/versions/1.3.1/topics/checksums  
 https://stat.ethz.ch/R-manual/R-devel/library/tools/html/md5sum.html  
