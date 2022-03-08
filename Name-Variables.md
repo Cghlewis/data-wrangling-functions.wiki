@@ -51,3 +51,4 @@ Common variable naming styles:
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
 * https://github.com/rstudio/cheatsheets/blob/master/strings.pdf
 * https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
+* https://www.mattroumaya.com/post/52-different-ways-to-rename-a-column-in-r/
