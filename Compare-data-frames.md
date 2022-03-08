@@ -24,7 +24,7 @@ Example Entry 2 data file:
 
 - Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
-2. 
+2. When someone makes a copy of your file and you simply want to see if the two files are identical or not.
 
 3. Another example of why we might compare data frames is to compare column types before merging. Imagine we want to bind student data across years. If our grade level variable was a numeric variable last year, and we received a dataset with that same grade level variable again this year, in order to bind that data together we would need those variables to be the same type. We may want to compare our data frame columns before binding.
 
