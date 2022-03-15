@@ -18,6 +18,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 
 **Main packages used in examples**
+* [fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 * [haven](https://haven.tidyverse.org/)
 * [readxl](https://readxl.tidyverse.org/)
