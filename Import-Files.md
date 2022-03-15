@@ -29,6 +29,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 **Other packages referred to**
 * [janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)
+* [stringr](https://stringr.tidyverse.org/)
 
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
