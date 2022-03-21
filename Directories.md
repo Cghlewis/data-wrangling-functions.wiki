@@ -11,9 +11,19 @@ And at a more functional level, working with packages/functions that interface w
 
 ## Create folders
 
+* [Create folders]()
+
 ## Rename files
 
+* [Rename files]()
+
 ## Copy files
+
+* [Copy files]()
+
+## Create, copy and rename files
+
+* [Create, copy and rename files]()
 
 ***
 
