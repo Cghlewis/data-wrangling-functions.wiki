@@ -21,9 +21,9 @@ And at a more functional level, working with packages/functions that interface w
 
 * [Copy files]()
 
-## Create, copy and rename files
+## Delete files
 
-* [Create, copy and rename files]()
+* [Delete files]()
 
 ***
 
