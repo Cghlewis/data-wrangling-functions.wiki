@@ -5,6 +5,16 @@ The examples here are all about working with your file system. Any time you are 
 
 And at a more functional level, working with packages/functions that interface with your file system allows you to programmatically work with objects in your system, rather than manually doing things like create folders, copy files, and rename files.
 
+Ex: Consider a scenario where I collect classroom observations every day.
+
+Each day I do the following: 
+1. Create a new folder for that day's observations (ex: "obs_YYYY-MM-DD").
+2. Drop all that days' observations into that file.
+3. Create some sort of summary file from those observations.
+4. Then copy that summary file into another folder (ex: "all_obs) that houses all the summary files from each day, and rename each summary file with a date attached (ex: "summary_obs_YYYY-MM-DD").
+
+We could programmatically do many of these steps including creating folders, copy files, and rename files.
+
 ## Review files
 
 * [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/directories/review-files.html)
