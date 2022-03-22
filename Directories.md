@@ -36,3 +36,4 @@ And at a more functional level, working with packages/functions that interface w
 **Resources
 * https://epirhandbook.com/en/directory-interactions.html
 * https://cfss.uchicago.edu/notes/safe-filepaths/
+* https://bash-intro.rsquaredacademy.com/
