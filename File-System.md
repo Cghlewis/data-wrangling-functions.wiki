@@ -3,7 +3,7 @@ The examples here are all about working with your file system. Any time you are 
 2. What is the path to my file?
 3. What files exist in my directory?
 
-And at a more functional level, working with packages/functions that interface with your directory allows you to programmatically work with your directory objects, rather than manually doing things like create folders, copy files, and rename files.
+And at a more functional level, working with packages/functions that interface with your file system allows you to programmatically work with objects in your system, rather than manually doing things like create folders, copy files, and rename files.
 
 ## Review files
 
