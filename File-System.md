@@ -7,7 +7,7 @@ And at a more functional level, working with packages/functions that interface w
 
 ## Review files
 
-* [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/directories/convert-variable-class.html)
+* [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/directories/review-files.html)
 
 ## Create folders
 
