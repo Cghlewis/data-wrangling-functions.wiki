@@ -11,25 +11,25 @@ And at a more functional level, working with packages/functions that interface w
 
 ## Create folders
 
-* [Create folders]()
+* [Create folders](https://cghlewis.github.io/data-wrangling-functions/directories/create-folders.html)
 
 ## Rename files
 
-* [Rename files]()
+* [Rename files](https://cghlewis.github.io/data-wrangling-functions/directories/rename-files.html)
 
 ## Copy files
 
-* [Copy files]()
+* [Copy files](https://cghlewis.github.io/data-wrangling-functions/directories/copy-files.html)
 
 ## Delete files
 
-* [Delete files]()
+* [Delete files](https://cghlewis.github.io/data-wrangling-functions/directories/delete-files.html)
 
 ***
 
 **Main packages used in examples**
-* [here]()
-* [fs]()
+* [here](https://here.r-lib.org/)
+* [fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)
 
 **Other packages utilized**
 
