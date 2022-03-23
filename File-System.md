@@ -44,6 +44,7 @@ We could programmatically do many of these steps including creating folders, cop
 **Other packages utilized**
 
 **Resources**
+* https://cran.r-project.org/web/packages/fs/vignettes/function-comparisons.html
 * https://epirhandbook.com/en/directory-interactions.html
 * https://cfss.uchicago.edu/notes/safe-filepaths/
 * https://bash-intro.rsquaredacademy.com/
