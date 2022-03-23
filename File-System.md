@@ -43,7 +43,7 @@ We could programmatically do many of these steps including creating folders, cop
 
 **Other packages utilized**
 
-**Resources
+**Resources**
 * https://epirhandbook.com/en/directory-interactions.html
 * https://cfss.uchicago.edu/notes/safe-filepaths/
 * https://bash-intro.rsquaredacademy.com/
