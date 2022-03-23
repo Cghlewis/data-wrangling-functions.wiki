@@ -17,23 +17,23 @@ We could programmatically do many of these steps including creating folders, cop
 
 ## Review files
 
-* [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/directories/review-files.html)
+* [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/file-system/review-files.html)
 
 ## Create folders
 
-* [Create folders](https://cghlewis.github.io/data-wrangling-functions/directories/create-folders.html)
+* [Create folders](https://cghlewis.github.io/data-wrangling-functions/file-system/create-folders.html)
 
 ## Rename files
 
-* [Rename files](https://cghlewis.github.io/data-wrangling-functions/directories/rename-files.html)
+* [Rename files](https://cghlewis.github.io/data-wrangling-functions/file-system/rename-files.html)
 
 ## Copy files
 
-* [Copy files](https://cghlewis.github.io/data-wrangling-functions/directories/copy-files.html)
+* [Copy files](https://cghlewis.github.io/data-wrangling-functions/file-system/copy-files.html)
 
 ## Delete files
 
-* [Delete files](https://cghlewis.github.io/data-wrangling-functions/directories/delete-files.html)
+* [Delete files](https://cghlewis.github.io/data-wrangling-functions/file-system/delete-files.html)
 
 ***
 
