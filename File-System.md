@@ -42,6 +42,7 @@ We could programmatically do many of these steps including creating folders, cop
 * [fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)
 
 **Other packages utilized**
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 
 **Resources**
 * https://cran.r-project.org/web/packages/fs/vignettes/function-comparisons.html
