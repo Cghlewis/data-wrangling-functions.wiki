@@ -7,7 +7,7 @@ And at a more functional level, working with packages/functions that interface w
 
 Consider a scenario where you collect classroom observations every day.
 
-Each day I do the following: 
+Each day you do the following: 
 1. Create a new folder for that day's observations (ex: "obs_YYYY-MM-DD").
 2. Drop that day's observations into that folder.
 3. Create a summary file from those observations.
