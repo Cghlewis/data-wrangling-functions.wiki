@@ -40,9 +40,12 @@ We could programmatically do many of these steps including creating folders, cop
 **Main packages used in examples**
 * [here](https://here.r-lib.org/)
 * [fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)
+* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
 
 **Other packages utilized**
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
+* [dplyr](https://dplyr.tidyverse.org/)
+* [readxl](https://readxl.tidyverse.org/)
+* [stringr](https://stringr.tidyverse.org/)
 
 **Resources**
 * https://cran.r-project.org/web/packages/fs/vignettes/function-comparisons.html
