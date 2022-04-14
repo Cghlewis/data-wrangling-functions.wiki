@@ -85,3 +85,4 @@ After (tidy):
 
 **Resources**
 * https://r4ds.had.co.nz/tidy-data.html
+* https://speakerdeck.com/yutannihilation/a-graphical-introduction-to-tidyrs-pivot-star
