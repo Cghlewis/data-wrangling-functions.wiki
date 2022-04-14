@@ -66,4 +66,19 @@ After (tidy):
 |schooly | 8                   |  68                   |
 
 
+## Restructure data
 
+* [Wide format]()
+* [Long format]
+
+***
+
+
+**Main packages used in examples**
+* [tidyr](https://tidyr.tidyverse.org/index.html)    
+
+**Other packages referred to**
+* [irr](https://rdrr.io/cran/irr/man/icc.html)  
+
+**Resources**
+* https://r4ds.had.co.nz/tidy-data.html
