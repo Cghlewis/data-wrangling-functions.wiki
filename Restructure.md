@@ -66,11 +66,11 @@ After (tidy):
 |schooly | 8                   |  68                   |
 
 
-## Restructure data into wide format
+## Into wide format
 
 * [Wide format]()
 
-## Restructure data into long format
+## Into long format
 
 * [Long format]()
 
