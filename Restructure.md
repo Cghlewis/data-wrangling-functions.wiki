@@ -23,7 +23,9 @@ Or the data could be structured in long format (where wave1 and wave2 are added 
 
 Oftentimes we don't have to plan far ahead for how we want our final data to look. We can pick one format to start with and if we change our minds, it is fairly simple to restructure the data to the other format.
 
-Another instance we might need to restructure is for specific statistical tests such as Intraclass Correlation Coefficient (ICC). If we collect an observation measure where to raters observe the same classroom for instance, we may want to see how reliable the ratings are. If we collect the ratings in a format where each rater has their own row, we may need to restructure the data to where each rater is their own column in order to run tests such as `irr::icc()`.
+---
+
+We may also need to restructure data for specific statistical tests such as Intraclass Correlation Coefficient (ICC). If we collect an observation measure where, for instance, two raters observe the same classroom, we may want to see how reliable the ratings are. If we enter the ratings in a format where each rater has their own row, we may need to restructure the data to where each rater is their own column in order to run tests such as `irr::icc()`.
 
 Before:
 
@@ -40,6 +42,8 @@ After:
 |-----------|----------|
 | 23       |  27       |
 | 18      |  20        |
+
+---
 
 And last, another (there are MANY more) reason for restructuring data is formatting data into a ["tidy format"](https://r4ds.had.co.nz/tidy-data.html) for ease of calculating descriptive statistics and creating visualizations. Having data in tidy format allows us to you tools such as `dplyr::group_by()`.
 
