@@ -66,9 +66,12 @@ After (tidy):
 |schooly | 8                   |  68                   |
 
 
-## Restructure data
+## Restructure data into wide format
 
 * [Wide format]()
+
+## Restructure data into long format
+
 * [Long format]()
 
 ***
