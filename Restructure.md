@@ -12,7 +12,7 @@ This data could be structured in wide format (where wave1 and wave2 are added as
 
 Or the data could be structured in long format (where wave1 and wave2 are added in a "wave" variable):
 
-|tch_id        | intervention      | wave |  w2_q1   |
+|tch_id        | intervention      | wave |  q1   |
 |--------------|-----------|--------|-----------------|
 |1234          | 0      |  1    |     5       |
 |1234          | 0      |  2 | 4 |
