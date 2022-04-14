@@ -45,7 +45,7 @@ After:
 
 ---
 
-And last, another (there are MANY more) reason for restructuring data is formatting data into a ["tidy format"](https://r4ds.had.co.nz/tidy-data.html) for ease of calculating descriptive statistics and creating visualizations. Having data in tidy format allows us to you tools such as `dplyr::group_by()`.
+And last, another (there are MANY more) reason for restructuring data is formatting data into a ["tidy format"](https://r4ds.had.co.nz/tidy-data.html) for ease of calculating descriptive statistics and creating visualizations. Having data in tidy format allows us to use tools such as `dplyr::group_by()`.
 
 Before (not tidy):
 
