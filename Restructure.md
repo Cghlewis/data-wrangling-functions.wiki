@@ -69,7 +69,7 @@ After (tidy):
 ## Restructure data
 
 * [Wide format]()
-* [Long format]
+* [Long format]()
 
 ***
 
