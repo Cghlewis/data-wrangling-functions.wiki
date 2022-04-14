@@ -86,3 +86,5 @@ After (tidy):
 **Resources**
 * https://r4ds.had.co.nz/tidy-data.html
 * https://speakerdeck.com/yutannihilation/a-graphical-introduction-to-tidyrs-pivot-star
+* https://www.pipinghotdata.com/posts/2021-08-27-a-tidyverse-pivot-approach-to-data-preparation-in-r/
+
