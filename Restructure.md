@@ -2,7 +2,7 @@ In longitudinal education research, we often need to structure our data into eit
 
 Say for example, a study collects data on one cohort of teachers over 2 waves of data collection (a fall data collection wave and a spring data collection wave) in one school year.
 
-This data could be structured in wide format (where wave1 and wave2 are added as prefixes in this case):
+This data could be structured in wide format (where wave1 and wave2 are added as prefixes in this case). All data collected on a unique participant will be in one row:
 
 |tch_id        | intervention      | w1_q1 |  w2_q1   |
 |--------------|-----------|--------|-----------------|
@@ -10,7 +10,7 @@ This data could be structured in wide format (where wave1 and wave2 are added as
 |2345          | 1        |4       | 4             |
 |3456          | 1       |2       | 5           |
 
-Or the data could be structured in long format (where wave1 and wave2 are added in a "wave" variable):
+Or the data could be structured in long format (where wave1 and wave2 are added in a "wave" variable). In long data, a unique participant will repeat in your dataset for each wave of data collected on them:
 
 |tch_id        | intervention      | wave |  q1   |
 |--------------|-----------|--------|-----------------|
