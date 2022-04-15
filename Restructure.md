@@ -83,6 +83,7 @@ After (tidy):
 **Other packages referred to**
 * [irr](https://rdrr.io/cran/irr/man/icc.html)   
 * [tidyselect](https://tidyselect.r-lib.org/reference/starts_with.html) 
+* [stringr](https://stringr.tidyverse.org/)
 
 **Resources**
 * https://r4ds.had.co.nz/tidy-data.html
