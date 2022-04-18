@@ -68,11 +68,11 @@ After (tidy):
 
 ## Into wide format
 
-* [Wide format]()
+* [Wide format]
 
 ## Into long format
 
-* [Long format]()
+* [Long format]
 
 ***
 
