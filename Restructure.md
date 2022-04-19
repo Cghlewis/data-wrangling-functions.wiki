@@ -68,11 +68,11 @@ After (tidy):
 
 ## Into wide format
 
-* [Wide format]
+* [Wide format](https://cghlewis.github.io/data-wrangling-functions/restructure/restructure-wide.html)
 
 ## Into long format
 
-* [Long format]
+* [Long format](https://cghlewis.github.io/data-wrangling-functions/restructure/restructure-long.html)
 
 ***
 
