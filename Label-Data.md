@@ -22,6 +22,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 ## Add variable labels
 
 * [Add variable labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-variable-labels.html)
+* [Add variable labels using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-variable-labels-dictionary.html)
 
 ## Review labelled data
 
