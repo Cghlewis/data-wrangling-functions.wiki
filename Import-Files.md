@@ -33,3 +33,4 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
+* https://dcl-prog.stanford.edu/purrr-extras.html
