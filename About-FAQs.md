@@ -193,7 +193,7 @@ Quotes are used around strings in R. You can typically use either double quotes 
 2. If you are referring to a string in a function. 
 
 Ex: The function `stringr::str_replace(string, pattern, replacement)`.   
-In this function, we do not need quotes for our string argument because we can use tidy evaluation to call our existing variable without using quotes. However, you will need to put quotes around the string pattern and the string replacement arguments.
+In this function, we do not need quotes for our *string* argument because we can use tidy evaluation to call our existing variable without using quotes. However, you will need to put quotes around the string *pattern* and the string *replacement* arguments.
 
 `df %>%`    
 &nbsp;&nbsp;`stringr::str_replace(Name, "Ms.", "")`
