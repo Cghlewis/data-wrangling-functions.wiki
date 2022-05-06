@@ -200,7 +200,7 @@ Ex: The function `stringr::str_replace(string, pattern, replacement)`
 There are also backticks which are used to refer to names and/or a combination of symbols that are not allowed in R. For example, variable names with spaces are not allowed. So you should use backticks to call those variables (or better yet, rename them with no spaces).  
 
 `df %>%`   
-&nbsp;&nbsp;`select(`Student Name`)`
+&nbsp;&nbsp;`select(\`Student Name\`)`
 
 https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes   
 https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to-double-quotes
