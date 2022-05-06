@@ -189,16 +189,21 @@ https://rlang.r-lib.org/reference/topic-data-mask.html
 
 Quotes are used around strings in R. You can typically use either double quotes (") or single quotes ('). For the most part, when you are working in the `tidyverse` you will not need quotes around variable names, as we discussed above in tidy evaluation. However there are times when quotes are needed. Here are a few examples.
 
-1. If your variable name has a space in it. `'Student Name'`
-2. If you are providing a character vector of names. Ex: c("Var1", "Var2", "Var3")
-3. If you are referring to a string in a function.   
+1. If you are providing a character vector of names. Ex: c("Var1", "Var2", "Var3")
+2. If you are referring to a string in a function. 
 
 Ex: The function `stringr::str_replace(string, pattern, replacement)`
 
 `df %>%`    
 &nbsp;&nbsp;`stringr::str_replace(Name, "Ms.", "")`
 
-https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes
+There are also backticks which are used to refer to names and/or a combination of symbols that are not allowed in R. For example, variable names with spaces are not allowed. So you should use backticks to call those variables (or better yet, rename them with no spaces).  
+
+`df %>%
+&nbsp;&nbsp;`select(``Student Name``)
+
+https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes   
+https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to-double-quotes
 
 ## Double colon (::)
 
