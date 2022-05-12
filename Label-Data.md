@@ -56,6 +56,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * [knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
 * [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
 * [openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
+* [purrr](https://purrr.tidyverse.org/)
 
 **Resources**
 * https://www.pipinghotdata.com/posts/2020-12-23-leveraging-labelled-data-in-r/
