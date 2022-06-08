@@ -107,7 +107,7 @@ https://www.quora.com/What-does-mean-in-R-7
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language  
 https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/
 
-## Pass the dots `...`
+## Ellipsis `...`
 
 If a function has the argument of ..., this means you are allowed to pass the dots, or pass additional unnamed arguments.  
 
