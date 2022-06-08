@@ -113,7 +113,7 @@ If a function has the argument of ..., this means you are allowed to pass the do
 
 In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-So instead of creating an anonymous function like we did to add `stringr::str_replace()`, we can pass the arguments using *...*.
+So instead of creating an anonymous function like we did to add `stringr::str_replace()` in the *.fn* argument, we can pass the arguments using *...*.
 
 * Using an anonymous function:  
 `dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
