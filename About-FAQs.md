@@ -109,7 +109,8 @@ https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/
 
 ## Pass the dots `...`
 
-If a function has the argument of ..., this means you are allowed to pass the dots, or pass additional unnamed arguments. 
+If a function has the argument of ..., this means you are allowed to pass the dots, or pass additional unnamed arguments.  
+
 In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
 So instead of creating an anonymous function like we did to add `stringr::str_replace()`, we can pass the arguments using *...*.
