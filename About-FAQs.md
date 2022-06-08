@@ -225,11 +225,12 @@ https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to
 
 ## Double colon (::)
 
-You will see the double colon used throughout the examples in this wiki. When you start a new R session, you always need to load the packages you plan to use in that session through `library("nameofpackage")`. This is still good practice. However, for the sake of these examples I also use this notation for every function, `package::functionname`, in order to both library the package and also to explicitly show which package I am calling the function from. There are times when multiple packages use the same function names and if you have overlapping packages loaded that have the same function names, it can cause errors. 
+You will see the double colon, also called a Namespace operator, used throughout the examples in this wiki. When you start a new R session, you always need to load the packages you plan to use in that session through `library("nameofpackage")`. This is still good practice. However, for the sake of these examples I also use this notation for every function, `package::functionname`, in order to both library the package and also to explicitly show which package I am calling the function from. There are times when multiple packages use the same function names and if you have overlapping packages loaded that have the same function names, it can cause errors. 
 
 Ex: `psych::describe()` vs `Hmisc::describe()`
 
-https://stackoverflow.com/questions/35240971/what-are-the-double-colons-in-r
+https://stackoverflow.com/questions/35240971/what-are-the-double-colons-in-r    
+https://r-pkgs.org/namespace.html
 
 ## Arguments
 
