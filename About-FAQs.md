@@ -89,16 +89,16 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
 ## Tilde `~`
 
-You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`) or *.f* (as in `purrr::map()`) with included anonymous functions (...).   
+You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`) or *.f* (as in `purrr::map()`). You use `~` to create an anonymous function/formula.   
 
 Consider this example:  
 `dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-For the *.fn* argument we are using `stringr::str_replace` and we use `~` to call the function.
+For the *.fn* argument we are using `stringr::str_replace()` and we use `~` to call the function and its arguments.
 
-**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you do not use the ~.
+**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you do not use the ~ to create an anonymous function.
 
 For example:   
 `dplyr::rename_with(df, toupper, .cols = everything())`  
@@ -106,6 +106,21 @@ For example:
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language  
 https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/
+
+## Pass the dots `...`
+
+If a function has the argument of ..., this means you are allowed to pass the dots, or pass additional unnamed arguments. 
+In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
+
+So instead of creating an anonymous function like we did to add `stringr::str_replace()`, we can pass the arguments using *...*.
+
+* Using an anonymous function:  
+`dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
+
+* Passing arguments to the dots:   
+`dplyr::rename_with(df, stringr::str_replace, pattern = "s_", replacement = "t_"), .cols = everything())`
+
+https://tidyeval.tidyverse.org/multiple.html   
 
 ## Dot notation `.`
 
