@@ -109,7 +109,7 @@ https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/
 
 ## Ellipsis `...`
 
-If a function has the argument of ..., this means you are allowed to pass the dots, or pass additional unnamed arguments.  
+If a function has the argument of ... (also called dot-dot-dot), this means you are allowed to pass the dots, or pass additional unnamed arguments.  
 
 In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
@@ -121,7 +121,8 @@ So instead of creating an anonymous function like we did to add `stringr::str_re
 * Passing arguments to the dots:   
 `dplyr::rename_with(df, stringr::str_replace, pattern = "s_", replacement = "t_"), .cols = everything())`
 
-https://tidyeval.tidyverse.org/multiple.html   
+https://tidyeval.tidyverse.org/multiple.html 
+https://adv-r.hadley.nz/functions.html  
 
 ## Dot notation `.`
 
