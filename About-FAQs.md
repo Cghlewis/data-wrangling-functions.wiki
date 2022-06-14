@@ -121,7 +121,7 @@ So instead of creating an anonymous function like we did to add `stringr::str_re
 * Passing arguments to the dots:   
 `dplyr::rename_with(df, stringr::str_replace, pattern = "s_", replacement = "t_"), .cols = everything())`
 
-https://tidyeval.tidyverse.org/multiple.html 
+https://tidyeval.tidyverse.org/multiple.html    
 https://adv-r.hadley.nz/functions.html  
 
 ## Dot notation `.`
