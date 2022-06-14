@@ -1,7 +1,7 @@
 Some of the most common variable classes you will encounter include:
 
 * Character
-* Numeric (double)
+* Numeric (Double)
 * Integer
 * Factor
 * Date
@@ -11,7 +11,7 @@ Some of the most common variable classes you will encounter include:
 And common data types include:
 
 * Character
-* Double
+* Numeric (Double)
 * Integer
 * Logical
 
