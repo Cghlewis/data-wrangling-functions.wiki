@@ -79,7 +79,7 @@ https://thomasadventure.blog/posts/understanding-nse-part1/
 
 ## c()
 
-Throughout the examples you will see the function c() used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
+Throughout the examples you will see the function `c()` used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
 Ex: c("Var1", "Var2", "Var3")
 
