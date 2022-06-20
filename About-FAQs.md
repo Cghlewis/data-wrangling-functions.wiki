@@ -176,7 +176,7 @@ Data masking is a type of NSE that simplifies your code even more and allows you
 
 *base R*
 
-`starwars[starwars$homeworld == "Naboo" & starwars$species == "Human", ,]`
+`starwars[starwars$homeworld == "Naboo" & starwars$species == "Human", ]`
 
 *tidyverse*
 
