@@ -274,3 +274,17 @@ Review the details of the argument to know how each function's arguments work.
 http://adv-r.had.co.nz/Functions.html   
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
+
+## any and all
+
+There are a two functions: `if_any()` and `if_all()`  
+And two selection helpers: `any_of()` and `all_of()`  
+
+Because these sound so familiar, it is easy to get confused. In a nutshell:
+
+`if_any()` and `if_all()` are used in replacement of `across()` in the `dplyr::filter()` function. They allow you to check filter criteria across many variables.
+
+`all_of` and `any_of` are considered selection helpers and are used in conjunction with `dplyr::select()` and are used when working with a character vector of names.
+
+https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
+https://tidyselect.r-lib.org/reference/all_of.html  
