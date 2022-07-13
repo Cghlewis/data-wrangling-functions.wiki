@@ -12,7 +12,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 * [Recode values](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)
 * [Reverse code values](https://cghlewis.github.io/data-wrangling-functions/recode-values/reverse-code-values.html)
 * [Recode NA](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html)
-* [Recode using a dictionary](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-dictionary.html)
+* [Recode using a packaged dictionary](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-dictionary.html)
 
 ## Collapse categories
 
