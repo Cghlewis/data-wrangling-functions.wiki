@@ -13,3 +13,5 @@ Visit the FAQs page for some background information regarding the examples used 
 **Note: There are almost endless ways to achieve these transformations. This guide just provides a few ideas of common ways I might solve a problem.**
 
 This is an ongoing project that will be updated as time allows.
+
+* Thank you to Joscelin Rocha-Hidalgo for inspiring me to build this wiki after seeing her [Learning R Resources wiki](https://github.com/Joscelinrocha/Learning-R-resources/wiki)
