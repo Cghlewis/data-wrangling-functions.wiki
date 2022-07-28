@@ -105,7 +105,8 @@ For example:
 
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language  
-https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/
+https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/  
+https://purrr.tidyverse.org/articles/other-langs.html
 
 ## Ellipsis `...`
 
