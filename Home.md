@@ -14,4 +14,4 @@ Visit the FAQs page for some background information regarding the examples used 
 
 This is an ongoing project that will be updated as time allows.
 
-* Thank you to Joscelin Rocha-Hidalgo for inspiring me to build this wiki after seeing her [Learning R Resources wiki](https://github.com/Joscelinrocha/Learning-R-resources/wiki)
+*Thank you to Joscelin Rocha-Hidalgo for inspiring me to build this wiki after seeing her [Learning R Resources wiki](https://github.com/Joscelinrocha/Learning-R-resources/wiki)
