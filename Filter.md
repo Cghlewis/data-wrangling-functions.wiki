@@ -23,7 +23,8 @@ Operators used to filter multiple columns:
 ## Filter rows
 
 * [Filter rows on one criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
-* [Filter rows on multiple criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple.html)  
+* [Filter rows on multiple criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple.html) 
+* [Filter rows based on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
 * [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
 
