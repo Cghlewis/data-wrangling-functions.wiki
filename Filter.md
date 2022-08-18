@@ -58,5 +58,7 @@ There are also filtering joins that can be used to filter your dataset based on 
 * https://kyleueyama.com/blog/2021-02-21-filtering-observations-with-dplyr/
 * https://www.marsja.se/how-to-use-in-in-r/
 * https://www.statmethods.net/management/operators.html  
-* https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti
+* https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti  
+* https://dplyr.tidyverse.org/reference/mutate-joins.html
+* https://dplyr.tidyverse.org/reference/filter-joins.html
 
