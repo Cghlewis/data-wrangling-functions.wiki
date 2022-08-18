@@ -64,5 +64,5 @@ There are also filtering joins that can be used to filter your dataset based on 
 * https://dplyr.tidyverse.org/reference/mutate-joins.html
 * https://dplyr.tidyverse.org/reference/filter-joins.html
 
-Thank you to TJ Mahr for suggesting to add examples of using filtering joins
+Thank you to TJ Mahr for suggesting to add examples of using filtering joins!
 
