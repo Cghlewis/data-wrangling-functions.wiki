@@ -15,6 +15,8 @@ Operators used to filter multiple columns:
 | ,      | AND             |
 | xor    | OR (not both)   |
 
+There are also filtering joins that can be used to filter your dataset based on the values in another dataset. I think a great example of this is using an anti_join to see who does not exist in both of two datasets (i.e. someone took a pre-test but not a post-test or vice-versa).
+
 ## Filter columns
 
 * [Filter columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns.html)
@@ -29,7 +31,7 @@ Operators used to filter multiple columns:
 * [Filter rows on NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
 * [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
-* [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html)
+* [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html) -- working on
 
 
 ***
