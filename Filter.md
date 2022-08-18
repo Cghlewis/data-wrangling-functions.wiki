@@ -33,7 +33,7 @@ There are also filtering joins that can be used to filter your dataset based on 
 * [Filter rows on NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
 * [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
-* [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html) -- working on
+* [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html)
 
 
 ***
