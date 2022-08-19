@@ -1,6 +1,10 @@
-Filtering rows (subsetting data) and filtering columns (selecting variables) is typically done using the `dplyr` package. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
+Here I cover both filtering rows (subsetting data) and filtering columns (selecting/removing variables).
 
-Filtering columns is generally straightforward using the `dplyr::select()` function. 
+Some common reasons we might want to filter/select columns are:
+1. We want to remove ancillary columns added by a survey platform that are unnecessary for our analysis
+2. We want to remove identifier variables in our dataset
+
+Filtering columns is generally straightforward using the `dplyr::select()` function. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
 
 However, filtering rows can be more complex. There is some terminology/functions to understand first.
 
