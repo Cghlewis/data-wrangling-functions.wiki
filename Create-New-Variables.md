@@ -13,10 +13,8 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 ## Add a new column/variable to a data frame
 
 * [Add a calculated column]
-* [Add a hand inputted column]
-
-# Revise an existing column
 * [Recode a column]
+* [Add a hand inputted column]
 
 ## Update existing column/variable in data frame
 
