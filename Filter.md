@@ -1,14 +1,8 @@
-Here I cover both filtering rows (subsetting data) and filtering columns (selecting/removing variables).
+Here I cover filtering rows (subsetting data).
 
-Some common reasons we might want to filter/select columns are:
-1. We want to remove columns added by a survey platform that are irrelevant for our analysis
-2. We want to remove identifier variables in our dataset
+* Note: I have moved filtering columns to the [Select Variables](https://github.com/Cghlewis/data-wrangling-functions/wiki/Select-Variables) section as it better suited there.
 
-Filtering columns is generally straightforward using the `dplyr::select()` function. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
-
-***
-
-However, filtering rows can be more complex. There is some terminology/functions to understand first.
+Filtering rows can be complex. There is some terminology/functions to understand first.
 
 Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`, `between`
 
@@ -24,12 +18,6 @@ Operators used to filter multiple columns:
 There are also filtering joins (`semi_join` and `anti_join`) that can be used to filter your dataset based on the values in another dataset.
 1. I think a great example of this is using a filtering join to see who does not exist in both of two datasets (i.e. someone took a pre-test but not a post-test or vice-versa).  
 2. Another common example is using a filtering join to narrow a dataset down to just those in your study using a roster dataset.
-
-## Filter columns
-
-* [Filter columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns.html)
-* [Filter empty columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-columns.html)
-* [Filter columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns-data-dictionary.html) --in progress
 
 ## Filter rows
 
@@ -47,8 +35,6 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 
 **Main packages used in examples**
 * [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
-* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
-* [janitor](https://lubridate.tidyverse.org/)
 * [tidyr](https://tidyr.tidyverse.org/)
 
 **Other packages referred to**
