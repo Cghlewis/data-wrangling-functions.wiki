@@ -29,6 +29,7 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 
 * [Filter columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns.html)
 * [Filter empty columns](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-columns.html)
+* [Filter columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-columns-data-dictionary.html)
 
 ## Filter rows
 
