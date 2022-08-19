@@ -13,3 +13,16 @@ Some common reasons we might want to filter/select columns are:
 * [Select columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns-dictionary.html)  
 * [Select columns within an operation](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns-operation.html)  
 
+***
+
+**Main packages used in examples**
+* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
+* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
+* [janitor](https://lubridate.tidyverse.org/)
+
+**Other packages referred to**
+* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
+
+**Resources:**
+* https://dplyr.tidyverse.org/reference/across.html
+
