@@ -8,8 +8,8 @@ Some common reasons we might want to filter/select columns are:
 
 ## Select columns
 
-* [Select columns](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns.html)
-* [Remove empty columns](https://cghlewis.github.io/data-wrangling-functions/select variables/filter-empty-columns.html)
-* [Select columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/select variables/filter-columns-dictionary.html)
-* [Select columns within an operation](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns-operation.html)
+* [Select columns](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns.html)  
+* [Remove empty columns](https://cghlewis.github.io/data-wrangling-functions/select variables/filter-empty-columns.html)  
+* [Select columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/select variables/filter-columns-dictionary.html)  
+* [Select columns within an operation](https://cghlewis.github.io/data-wrangling-functions/select-variables/filter-columns-operation.html)  
 
