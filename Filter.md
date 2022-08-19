@@ -6,6 +6,8 @@ Some common reasons we might want to filter/select columns are:
 
 Filtering columns is generally straightforward using the `dplyr::select()` function. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
 
+---
+
 However, filtering rows can be more complex. There is some terminology/functions to understand first.
 
 Filtering operators: `>`, `<`, `>=`, `<=`, `==`, `!=`, `%in%`, `between`
