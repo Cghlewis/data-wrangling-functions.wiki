@@ -283,7 +283,7 @@ And two selection helpers: `any_of()` and `all_of()`
 
 Because these sound so familiar, it is easy to get confused. In a nutshell:
 
-`if_any()` and `if_all()` are used in replacement of `across()` in the `dplyr::filter()` function. They allow you to check filter criteria across many variables.
+`if_any()` and `if_all()` are used in replacement of `across()` in the `dplyr::filter()` function. They allow you to check filter criteria across many variables. You may also see these used in applying logic to multiple variables in other situations like recoding variables. 
 
 `all_of` and `any_of` are considered selection helpers and are used in conjunction with `dplyr::select()` and are used when working with a character vector of names.
 
