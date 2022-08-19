@@ -25,10 +25,13 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 * [Filter rows on multiple criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple.html) 
 * [Filter rows on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
 * [Filter rows on criteria that apply to all variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
-* [Filter rows on NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
-* [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html)
 * [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html)
+
+## Filter rows on NA values
+
+* [Filter rows on NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
+* [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html) 
 
 
 ***
