@@ -1,7 +1,7 @@
 Here I cover both filtering rows (subsetting data) and filtering columns (selecting/removing variables).
 
 Some common reasons we might want to filter/select columns are:
-1. We want to remove ancillary columns added by a survey platform that are unnecessary for our analysis
+1. We want to remove columns added by a survey platform that are irrelevant for our analysis
 2. We want to remove identifier variables in our dataset
 
 Filtering columns is generally straightforward using the `dplyr::select()` function. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
