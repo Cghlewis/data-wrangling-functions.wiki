@@ -42,5 +42,10 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 ***
 
 **Main packages used in examples**
+
 * [tidyr](https://tidyr.tidyverse.org/)      
 * [dplyr](https://dplyr.tidyverse.org/index.html)
+
+**Resources**
+
+* https://dplyr.tidyverse.org/reference/rows.html
