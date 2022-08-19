@@ -1,6 +1,6 @@
 Here I cover filtering rows (subsetting data).
 
-* Note: I have moved filtering columns to the [Select Variables](https://github.com/Cghlewis/data-wrangling-functions/wiki/Select-Variables) section as it better suited there.
+* Note: I have moved filtering columns to the [Select Variables](https://github.com/Cghlewis/data-wrangling-functions/wiki/Select-Variables) section as it is better suited there.
 
 Filtering rows can be complex. There is some terminology/functions to understand first.
 
