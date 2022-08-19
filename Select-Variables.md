@@ -16,13 +16,17 @@ Some common reasons we might want to filter/select columns are:
 ***
 
 **Main packages used in examples**
-* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)
-* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)
-* [janitor](https://lubridate.tidyverse.org/)
+* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
+* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)  
+* [janitor](https://lubridate.tidyverse.org/)  
 
 **Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
 
 **Resources:**
-* https://dplyr.tidyverse.org/reference/across.html
+* https://dplyr.tidyverse.org/reference/across.html  
+* https://tidyselect.r-lib.org/reference/all_of.html  
+* https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
+* https://dplyr.tidyverse.org/reference/across.html  
+* https://datacornering.com/round-roundup-rounddown-trunc-in-r/  
 
