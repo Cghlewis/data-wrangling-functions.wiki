@@ -15,9 +15,9 @@ Operators used to filter multiple columns:
 | ,      | AND             |
 | xor    | OR (not both)   |
 
-There are also filtering joins that can be used to filter your dataset based on the values in another dataset.
-1. I think a great example of this is using an `anti_join` to see who does not exist in both of two datasets (i.e. someone took a pre-test but not a post-test or vice-versa).  
-2. Another common example is using a `semi_join` to narrow a dataset down to just those in your study using a roster dataset.
+There are also filtering joins (`semi_join` and `anti_join`) that can be used to filter your dataset based on the values in another dataset.
+1. I think a great example of this is using a filtering join to see who does not exist in both of two datasets (i.e. someone took a pre-test but not a post-test or vice-versa).  
+2. Another common example is using a filtering join to narrow a dataset down to just those in your study using a roster dataset.
 
 ## Filter columns
 
