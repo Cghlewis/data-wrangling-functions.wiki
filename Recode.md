@@ -5,7 +5,8 @@ These are functions used for recoding values. Recoding often happens in situatio
 * A value was coded wrong in a survey and needs to be recoded
 * A character variable needs to be recoded into a numeric variable
 * Survey participants were allowed to write in responses to a question and similar responses need to be collapsed into the same categories in order to standardize your variable
-* Several response categories need to be collapsed into a smaller number of categories
+* Several response categories need to be collapsed into a smaller number of categories  
+* A multiple choice question needs to be scored to correct or incorrect
 
 ## Recode values
 
