@@ -29,7 +29,6 @@ There has been some debate around which function is more efficient. Some people 
 ## Calculate row values
 
 * [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
-* [Calculate row sums or means when variables contain labelled NAs](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
 
 
