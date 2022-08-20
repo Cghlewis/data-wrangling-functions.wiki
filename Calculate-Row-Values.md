@@ -46,3 +46,4 @@ There has been some debate around which function is more efficient. Some people 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
 * https://cran.r-project.org/web/packages/dplyr/vignettes/rowwise.html
+* https://stackoverflow.com/questions/50646133/dplyr-if-else-vs-base-r-ifelse
