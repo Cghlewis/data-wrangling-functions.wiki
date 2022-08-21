@@ -66,4 +66,5 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * https://martinctc.github.io/blog/working-with-spss-labels-in-r/
 * https://joseph.larmarange.net/intro_labelled.html
 * http://larmarange.github.io/labelled/reference/var_label.html
-* https://raw.githubusercontent.com/rstudio/cheatsheets/main/labelled.pdf
+* https://raw.githubusercontent.com/rstudio/cheatsheets/main/labelled.pdf  
+* https://wlm.userweb.mwn.de/SPSS/wlmsmiss.htm 
