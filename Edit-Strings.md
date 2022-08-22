@@ -6,7 +6,7 @@ When working with education data, the following instances may occur where you ne
 
 ## Edit Strings
 
-* [Remove values from strings](https://cghlewis.github.io/data-wrangling-functions/edit-strings/remove-values.html)
+* [Remove values from strings]()
 
 ***
 
