@@ -7,3 +7,14 @@ When working with education data, the following instances may occur where you ne
 ## Edit Strings
 
 * [Remove values from strings](https://cghlewis.github.io/data-wrangling-functions/edit-strings/remove-values.html)
+
+***
+
+**Main packages used in examples**  
+* [stringr](https://stringr.tidyverse.org/)
+
+
+**Other packages referred to**
+
+
+**Resources**
