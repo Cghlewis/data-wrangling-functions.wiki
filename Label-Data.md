@@ -2,7 +2,7 @@ These are functions for adding metadata, such as variable and value labels, to y
 
 Almost all functions I cover here come from the `haven` or `labelled` package (with a brief dip into the `rio` and `sjPlot` package). I use `labelled` mainly because it works best for my workflow, where I typically import/export data using the `haven` package and it works well with the `%>%` operator as well. 
 
-However, I do not cover the `labelled::labelled_spss()` function in my examples because I find it has compatibility issues with other functions in the `labelled` package. You can read about it[here](https://github.com/Cghlewis/data-wrangling-functions/blob/main/labelling-data/labelled-spss.md) for more information.
+However, I do not cover the `labelled::labelled_spss()` function in my examples because I find it has compatibility issues with other functions in the `labelled` package. You can read about it [here](https://github.com/Cghlewis/data-wrangling-functions/blob/main/labelling-data/labelled-spss.md) for more information.
 
 The examples below can apply to SPSS, SAS, or Stata datasets. However the missing value functions I cover are SPSS specific. Functions for working with SAS and Stata missing values (such as tagged NAs) are not covered here but information on those functions can be found [here](https://larmarange.github.io/labelled/).
 
