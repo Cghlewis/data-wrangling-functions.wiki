@@ -26,3 +26,4 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 * [stringr](https://stringr.tidyverse.org/)
 
 **Resources**
+* https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
