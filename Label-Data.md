@@ -70,3 +70,4 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * http://larmarange.github.io/labelled/reference/var_label.html
 * https://raw.githubusercontent.com/rstudio/cheatsheets/main/labelled.pdf  
 * https://wlm.userweb.mwn.de/SPSS/wlmsmiss.htm 
+* https://stackoverflow.com/questions/43529972/set-missing-values-for-multiple-labelled-variables
