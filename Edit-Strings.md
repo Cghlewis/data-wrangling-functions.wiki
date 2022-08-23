@@ -2,7 +2,8 @@ When working with education data, the following instances may occur where you ne
 
 1. A string has purposefully been inserted into a variable but you want to remove it (ex: $ in salary)
 2. A string has accidentally been inserted into a variable (ex: spaces in a numeric variable) and you need to remove them
-3. A string has been used but you want to replace it with a better string (ex: school name is spelled wrong and you want to replace it with the correct spelling)
+3. A string has been used but you want to replace it with a better string (ex: school name is spelled wrong and you want to replace it with the correct spelling)  
+4. Strings need to be combined (ex: a prefix needs to be added variable names)
 
 ## Edit Strings
 
