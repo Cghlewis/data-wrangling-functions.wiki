@@ -19,3 +19,4 @@ When working with education data, the following instances may occur where you ne
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
+* http://edrub.in/CheatSheets/cheatSheetStringr.pdf
