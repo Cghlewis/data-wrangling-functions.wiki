@@ -40,14 +40,14 @@ Example Entry 2 data file:
 ***
 
 **Main functions used in examples**  
-|Packages|Functions|
+|Package|Functions|
 |--------|---------|
 |[diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)|diffdf()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|compare_df_cols()|
 |[dplyr](https://dplyr.tidyverse.org/)|all_equal()|
 
 **Other functions used**
-|Packages|Functions|
+|Package|Functions|
 |--------|---------|
 |[readr](https://readr.tidyverse.org/)| read_csv()|
 
