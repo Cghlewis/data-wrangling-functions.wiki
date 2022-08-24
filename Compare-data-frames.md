@@ -43,7 +43,7 @@ Example Entry 2 data file:
 |Packages|Functions|
 |--------|---------|
 |[diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)|diffdf()|
-|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)||
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|compare_df_cols()|
 |[dplyr](https://dplyr.tidyverse.org/)|all_equal()|
 
 **Other packages used**
