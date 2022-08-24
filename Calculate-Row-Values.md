@@ -36,15 +36,18 @@ I also want to note, that as someone who works with a lot of .sav files and user
 
 ***
 
-**Main packages used in examples**  
+**Main functions used in examples**  
 |Package|Functions|
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise() |
 |[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
 
-**Other packages referred to**
-* [tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
+**Other functions referred to**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across() |
+|[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| |
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
