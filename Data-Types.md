@@ -33,7 +33,7 @@ And common data types include:
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
 |[lubridate](https://lubridate.tidyverse.org/)| |
 |[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| |
-|[tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)| |
+|[tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)| glimpse() |
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)| |
 
 **Other functions used in examples**
