@@ -40,12 +40,16 @@ Example Entry 2 data file:
 ***
 
 **Main packages used in examples**  
-* [diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)
+|Packages|Functions|
+|--------|---------|
+|[diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)|all_equal()|
 * [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)
 * [dplyr](https://dplyr.tidyverse.org/)
 
-**Other packages referred to**
-* [readr](https://readr.tidyverse.org/)
+**Other packages used**
+|Packages|Functions|
+|--------|---------|
+|[readr](https://readr.tidyverse.org/)| read_csv()|
 
 **Resources**
 * https://link.springer.com/article/10.3758/s13428-019-01207-3
