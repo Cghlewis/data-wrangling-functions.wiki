@@ -26,17 +26,21 @@ And common data types include:
 
 ***
 
-**Main packages used in examples**
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
-* [utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)
-* [lubridate](https://lubridate.tidyverse.org/)  
-* [forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)
-* [tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)
-* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)
+**Main functions used in examples**
+|Package|Function|
+|-------|--------|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| |
+|[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)| |
+|[lubridate](https://lubridate.tidyverse.org/)| |
+|[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| |
+|[tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)| |
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)| |
 
-**Other packages utilized**
-* [dplyr](https://dplyr.tidyverse.org/)  
-* [purrr](https://purrr.tidyverse.org/)
+**Other functions used in examples**
+|Package|Function|
+|-------|--------|
+|[dplyr](https://dplyr.tidyverse.org/)| |
+|[purrr](https://purrr.tidyverse.org/)| |
 
 **Resources
 * https://tibble.tidyverse.org/articles/types.html
