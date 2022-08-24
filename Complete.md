@@ -42,13 +42,13 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 ***
 
 **Main functions used in examples**
-|Packages|Functions|
+|Package|Functions|
 |--------|---------|
 |[tidyr](https://tidyr.tidyverse.org/)|fill(); complete() |   
 |[dplyr](https://dplyr.tidyverse.org/index.html)|coalesce(); rows_update()|
 
 **Other functions used in examples**
-|Packages|Functions|
+|Package|Functions|
 |--------|---------| 
 |[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange(); mutate()|
 
