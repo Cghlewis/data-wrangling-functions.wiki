@@ -27,7 +27,7 @@ And common data types include:
 ***
 
 **Main functions used in examples**
-|Package|Function|
+|Package|Functions|
 |-------|--------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof(); as.factor(); as.numeric(); as.character()|
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
@@ -37,7 +37,7 @@ And common data types include:
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|excel_numeric_to_date() |
 
 **Other functions used in examples**
-|Package|Function|
+|Package|Functions|
 |-------|--------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
 |[dplyr](https://dplyr.tidyverse.org/)| mutate(); across()|
