@@ -29,7 +29,7 @@ And common data types include:
 **Main functions used in examples**
 |Package|Function|
 |-------|--------|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof(); as.factor|
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
 |[lubridate](https://lubridate.tidyverse.org/)| |
 |[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| as_factor()|
@@ -40,7 +40,7 @@ And common data types include:
 |Package|Function|
 |-------|--------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
-|[dplyr](https://dplyr.tidyverse.org/)| |
+|[dplyr](https://dplyr.tidyverse.org/)| mutate()|
 |[purrr](https://purrr.tidyverse.org/)|map() |
 
 **Resources
