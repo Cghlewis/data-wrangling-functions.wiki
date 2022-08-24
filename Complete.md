@@ -45,12 +45,12 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 |Packages|Functions|
 |--------|---------|
 |[tidyr](https://tidyr.tidyverse.org/)|fill(); complete() |   
-|[dplyr](https://dplyr.tidyverse.org/index.html)||
+|[dplyr](https://dplyr.tidyverse.org/index.html)|coalesce()|
 
 **Other functions used in examples**
 |Packages|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange(); mutate()|
 
 **Resources**
 
