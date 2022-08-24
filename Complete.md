@@ -41,11 +41,16 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 
 ***
 
-**Main packages used in examples**
+**Main functions used in examples**
 |Packages|Functions|
 |--------|---------|
-|[tidyr](https://tidyr.tidyverse.org/)| |   
+|[tidyr](https://tidyr.tidyverse.org/)|fill() |   
 |[dplyr](https://dplyr.tidyverse.org/index.html)||
+
+**Other functions used in examples**
+|Packages|Functions|
+|--------|---------| 
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup()|
 
 **Resources**
 
