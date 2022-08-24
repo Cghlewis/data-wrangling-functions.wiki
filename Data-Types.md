@@ -29,16 +29,17 @@ And common data types include:
 **Main functions used in examples**
 |Package|Function|
 |-------|--------|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof(); attributes() |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof()|
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
 |[lubridate](https://lubridate.tidyverse.org/)| |
-|[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| |
+|[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| as_factor()|
 |[tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)| glimpse() |
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)| |
 
 **Other functions used in examples**
 |Package|Function|
 |-------|--------|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
 |[dplyr](https://dplyr.tidyverse.org/)| |
 |[purrr](https://purrr.tidyverse.org/)|map() |
 
