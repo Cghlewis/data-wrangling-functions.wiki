@@ -26,8 +26,9 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 **Other functions used in examples**
 |Package|Function|
 |------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select()|
-|[stringr](https://stringr.tidyverse.org/) | |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select(); if_else()|
+|[stringr](https://stringr.tidyverse.org/) | str_count()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
