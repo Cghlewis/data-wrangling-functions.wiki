@@ -41,17 +41,19 @@ We could programmatically do many of these steps including creating folders, cop
 
 |Package|Functions|
 |-------|---------|
-|[here](https://here.r-lib.org/)| |
-|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)| |
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| |
+|[here](https://here.r-lib.org/)|here() |
+|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls(); file_info(); dir_create(); file_move(); file_copy(); file_delete()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|basename() |
 
 **Other functions used in examples**
 
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/)| |
-|[readxl](https://readxl.tidyverse.org/)| |
-|[stringr](https://stringr.tidyverse.org/)| |
+|[dplyr](https://dplyr.tidyverse.org/)|select(); slice(); arrange(); slice_head(); pull() |
+|[readxl](https://readxl.tidyverse.org/)|read_excel() |
+|[stringr](https://stringr.tidyverse.org/)| str_replace(); str_subset(); str_extract_all(); str_replace()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|which.max(); paste0(); as.character(); length()|
+|[lubridate](https://lubridate.tidyverse.org/)|today()|
 
 **Resources**
 * https://cran.r-project.org/web/packages/fs/vignettes/function-comparisons.html
