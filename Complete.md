@@ -45,7 +45,7 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 |Packages|Functions|
 |--------|---------|
 |[tidyr](https://tidyr.tidyverse.org/)|fill(); complete() |   
-|[dplyr](https://dplyr.tidyverse.org/index.html)|coalesce()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|coalesce(); rows_update()|
 
 **Other functions used in examples**
 |Packages|Functions|
