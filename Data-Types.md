@@ -21,7 +21,10 @@ And common data types include:
 
 ## Convert variable class
 
-* [Convert variable class](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class.html)
+* [Convert variable class to numeric](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-numeric.html)  
+* [Convert variable class to character](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-character.html)  
+* [Convert variable class to factor](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-factor.html)   
+* [Convert variable class to date](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-date.html)
 
 
 ***
