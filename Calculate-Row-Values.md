@@ -37,12 +37,11 @@ I also want to note, that as someone who works with a lot of .sav files and user
 ***
 
 **Main packages used in examples**  
-* [dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)
-1. rowSums()
-2. rowMeans()
-
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)  
-* [janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)
+|Package|Functions|
+|-------|---------|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| |
+|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)| |
 
 **Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
