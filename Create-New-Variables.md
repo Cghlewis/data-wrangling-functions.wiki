@@ -19,12 +19,12 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 ***
 
 **Main functions used in examples**  
-|Package|Function|
+|Package|Functions|
 |------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
 
 **Other functions used in examples**
-|Package|Function|
+|Package|Functions|
 |------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select(); if_else()|
 |[stringr](https://stringr.tidyverse.org/) | str_count()|
