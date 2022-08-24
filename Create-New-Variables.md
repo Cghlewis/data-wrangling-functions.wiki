@@ -26,7 +26,7 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 **Other functions used in examples**
 |Package|Function|
 |------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select()|
 |[stringr](https://stringr.tidyverse.org/) | |
 
 **Resources**
