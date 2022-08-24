@@ -18,12 +18,16 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 
 ***
 
-**Main packages used in examples**  
-* [dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  
+**Main functions used in examples**  
+|Package|Function|
+|------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
 
-
-**Other packages referred to**
-* [stringr](https://stringr.tidyverse.org/)
+**Other functions used in examples**
+|Package|Function|
+|------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when()|
+|[stringr](https://stringr.tidyverse.org/) | |
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
