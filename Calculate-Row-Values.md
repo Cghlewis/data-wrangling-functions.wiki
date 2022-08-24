@@ -43,7 +43,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise() |
 |[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
 
-**Other functions referred to**
+**Other functions used in examples**
 |Package|Functions|
 |-------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select() |
