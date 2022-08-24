@@ -46,8 +46,8 @@ I also want to note, that as someone who works with a lot of .sav files and user
 **Other functions referred to**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across() |
-|[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select() |
+|[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
