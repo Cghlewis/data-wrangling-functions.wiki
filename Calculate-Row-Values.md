@@ -40,8 +40,8 @@ I also want to note, that as someone who works with a lot of .sav files and user
 |Package|Functions|
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| |
-|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)| |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise() |
+|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
 
 **Other packages referred to**
 * [tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)
