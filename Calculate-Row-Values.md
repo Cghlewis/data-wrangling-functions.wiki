@@ -48,6 +48,8 @@ I also want to note, that as someone who works with a lot of .sav files and user
 |-------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select() |
 |[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| round()|
+|[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
