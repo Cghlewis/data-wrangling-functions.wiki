@@ -42,9 +42,9 @@ Example Entry 2 data file:
 **Main packages used in examples**  
 |Packages|Functions|
 |--------|---------|
-|[diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)|all_equal()|
-* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)
-* [dplyr](https://dplyr.tidyverse.org/)
+|[diffdf](https://www.rdocumentation.org/packages/diffdf/versions/1.0.4/topics/diffdf)|diffdf()|
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)||
+|[dplyr](https://dplyr.tidyverse.org/)|all_equal()|
 
 **Other packages used**
 |Packages|Functions|
