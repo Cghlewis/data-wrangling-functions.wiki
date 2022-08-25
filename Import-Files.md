@@ -19,20 +19,24 @@ Note: There are *many* other packages that can be used to import data. For most 
 **Main functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)| |
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile()|
+|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls() |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile(); list.files()|
 |[haven](https://haven.tidyverse.org/)| read_sav()|
-|[readxl](https://readxl.tidyverse.org/)| read_excel()|
+|[readxl](https://readxl.tidyverse.org/)| read_excel(); excel_sheets()|
 |[readr](https://readr.tidyverse.org/)|read_csv(); read_tsv()|
-|[purrr](https://purrr.tidyverse.org/)|
-|[here](https://github.com/jennybc/here_here) | 
+|[purrr](https://purrr.tidyverse.org/)|(map_dfr(); map()|
+|[here](https://github.com/jennybc/here_here) | here()|
 |[curl](https://jeroen.cran.dev/curl/)|curl_download()|
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
 |[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|
-|[stringr](https://stringr.tidyverse.org/)|
+|[stringr](https://stringr.tidyverse.org/)|str_subset()|
+|[here](https://here.r-lib.org/)| here()|
+|[utils](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/00Index.html#H) |head()|
+|[dplyr](https://dplyr.tidyverse.org/)|select(); pull()|
+|[purrr](https://purrr.tidyverse.org/)|set_names()|
 
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
