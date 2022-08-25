@@ -23,15 +23,24 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 ***
 
-**Main packages used in examples**
-* [dplyr](https://dplyr.tidyverse.org/reference/recode.html)  
-* [tidyr](https://tidyr.tidyverse.org/index.html)  
-* [gendercoder](https://github.com/ropenscilabs/gendercoder)
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/recode.html)| recode(); recode_factor(); case_when(); na_if(); if_else()|  
+|[tidyr](https://tidyr.tidyverse.org/index.html) | replace_na()| 
+|[gendercoder](https://github.com/ropenscilabs/gendercoder)|recode_gender()|
+|[forcats](https://forcats.tidyverse.org/)|fct_recode()|
 
-**Other packages utilized**
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)    
-* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)  
-* [stringr](https://stringr.tidyverse.org/)
+**Other functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/recode.html)| mutate(); across(); if_any(); if_all(); rename_with(); tolower()|  
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2) | as.numeric(); levels(); paste0(); table(); is.numeric()|
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html) | tabyl()|
+|[stringr](https://stringr.tidyverse.org/)|str_detect()|
+|[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)|val_labels()|
+|[tidyselect](https://tidyselect.r-lib.org/)|everything()|
+|[purrr](https://purrr.tidyverse.org/)|map()|
 
 **Resources**
 * https://datascienceineducation.com/c07.html
