@@ -48,10 +48,10 @@ There is another package `sjlabelled` that has similar label adding functions bu
 **Main functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[haven](https://haven.tidyverse.org/)| 
+|[haven](https://haven.tidyverse.org/)| read_sav(); write_sav()|
 |[labelled](http://larmarange.github.io/labelled/)|set_value_labels(); val_labels(); add_value_labels(); labelled(); set_na_values(); na_values; set_variable_labels(); var_label(); look_for(); copy_labels_from()|
 |[sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)| view_df()|
-|[rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html)| 
+|[rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html)| characterize()|
 
 **Other functions used in examples**
 |Package|Functions|
@@ -59,9 +59,9 @@ There is another package `sjlabelled` that has similar label adding functions bu
 |[dplyr](https://dplyr.tidyverse.org/)|across(); mutate(); filter(); select()|
 |[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)| to_sentence_case()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); everything()|
-|[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)   
+|[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)| kable()|   
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| as.list()|    
-|[openxlsx](https://ycphs.github.io/openxlsx/reference/index.html)    
+|[openxlsx](https://ycphs.github.io/openxlsx/reference/index.html) | write.xlsx()|  
 |[purrr](https://purrr.tidyverse.org/)|map()|
 |[stringr](https://stringr.tidyverse.org/)|str_replace_all()|
 |[tibble](https://tibble.tidyverse.org/)|deframe()|
