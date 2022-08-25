@@ -10,7 +10,6 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 * [Import a single file from a directory](https://cghlewis.github.io/data-wrangling-functions/import-data/import-single-file.html)
 * [Import a single file from a url](https://cghlewis.github.io/data-wrangling-functions/import-data/import-from-url.html)
-* [Import a Google Sheet]()
 
 ## Import multiple files
 
@@ -21,15 +20,17 @@ Note: There are *many* other packages that can be used to import data. For most 
 |Package|Functions|
 |-------|---------|
 |[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)| |
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|
-|[haven](https://haven.tidyverse.org/)|
-|[readxl](https://readxl.tidyverse.org/)|
-|[readr](https://readr.tidyverse.org/)|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile()|
+|[haven](https://haven.tidyverse.org/)| read_sav()|
+|[readxl](https://readxl.tidyverse.org/)| read_excel()|
+|[readr](https://readr.tidyverse.org/)|read_csv(); read_tsv()|
 |[purrr](https://purrr.tidyverse.org/)|
 |[here](https://github.com/jennybc/here_here) | 
-|[curl](https://jeroen.cran.dev/curl/)|
+|[curl](https://jeroen.cran.dev/curl/)|curl_download()|
 
 **Other functions used in examples**
+|Package|Functions|
+|-------|---------|
 |[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|
 |[stringr](https://stringr.tidyverse.org/)|
 
