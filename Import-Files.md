@@ -17,19 +17,21 @@ Note: There are *many* other packages that can be used to import data. For most 
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
 
 
-**Main packages used in examples**
-* [fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)
-* [haven](https://haven.tidyverse.org/)
-* [readxl](https://readxl.tidyverse.org/)
-* [readr](https://readr.tidyverse.org/)
-* [purrr](https://purrr.tidyverse.org/)
-* [here](https://github.com/jennybc/here_here)  
-* [curl](https://jeroen.cran.dev/curl/)
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)| |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|
+|[haven](https://haven.tidyverse.org/)|
+|[readxl](https://readxl.tidyverse.org/)|
+|[readr](https://readr.tidyverse.org/)|
+|[purrr](https://purrr.tidyverse.org/)|
+|[here](https://github.com/jennybc/here_here) | 
+|[curl](https://jeroen.cran.dev/curl/)|
 
-**Other packages referred to**
-* [janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)
-* [stringr](https://stringr.tidyverse.org/)
+**Other functions used in examples**
+|[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|
+|[stringr](https://stringr.tidyverse.org/)|
 
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
