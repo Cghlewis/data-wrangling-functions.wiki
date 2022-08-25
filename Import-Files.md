@@ -31,7 +31,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|
+|[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|compare_df_cols()|
 |[stringr](https://stringr.tidyverse.org/)|str_subset()|
 |[here](https://here.r-lib.org/)| here()|
 |[utils](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/00Index.html#H) |head()|
