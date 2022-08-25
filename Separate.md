@@ -41,12 +41,15 @@ Or you can split Toppings into rows (long data)
 
 ***
 
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[tidyr](https://tidyr.tidyverse.org/)   | separate(); separate_rows()|
 
-**Main packages used in examples**
-* [tidyr](https://tidyr.tidyverse.org/)   
-
-**Other packages referred to** 
-* [dplyr](https://dplyr.tidyverse.org/reference/select.html)
+**Other functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://dplyr.tidyverse.org/reference/select.html)|select()
 
 **Resources**
 * https://garrettgman.github.io/tidying/
