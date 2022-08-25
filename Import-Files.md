@@ -15,6 +15,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 
 * [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
 
+***
 
 **Main functions used in examples**
 |Package|Functions|
