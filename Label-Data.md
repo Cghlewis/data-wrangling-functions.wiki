@@ -54,6 +54,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 |[rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html)| 
 
 **Other functions used in examples**
+|Package|Functions|
+|-------|---------|
 |[dplyr](https://dplyr.tidyverse.org/)|across(); mutate(); filter(); select()|
 |[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)| to_sentence_case()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); everything()|
