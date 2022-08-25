@@ -15,13 +15,19 @@ Some common reasons we might want to filter/select columns are:
 
 ***
 
-**Main packages used in examples**
-* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
-* [expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)  
-* [janitor](https://lubridate.tidyverse.org/)  
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  | select(); across()|
+|[expss](https://www.rdocumentation.org/packages/expss/versions/0.10.7)  |drop_empty_columns()|
+|[janitor](https://lubridate.tidyverse.org/)  |remove_empty()|
 
-**Other packages referred to**
-* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)
+**Other functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  | filter(); pull(); mutate(); if_all(); case_when()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); contains(); matches(); all_of()|
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|is.numeric(); ncol(); round()|
 
 **Resources:**
 * https://dplyr.tidyverse.org/reference/across.html  
