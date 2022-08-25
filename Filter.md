@@ -40,12 +40,11 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 |Package|Functions|
 |-------|---------|
 |[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)|filter(); semi_join(); anti_join() |
-|[tidyr](https://tidyr.tidyverse.org/)| |
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)| |
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|everything() |
 |[lubridate](https://lubridate.tidyverse.org/)|as_date(); year() |
 |[stringr](https://stringr.tidyverse.org/)| str_detect(); |
 |[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)|count(); case_when(); rowwise(); if_any(); if_all(); between() |
