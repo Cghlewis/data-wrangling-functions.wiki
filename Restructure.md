@@ -77,14 +77,16 @@ After (tidy):
 ***
 
 
-**Main packages used in examples**
-* [tidyr](https://tidyr.tidyverse.org/index.html)    
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[tidyr](https://tidyr.tidyverse.org/index.html)  | pivot_wider(); pivot_longer()|
 
-**Other packages referred to**
-* [irr](https://rdrr.io/cran/irr/man/icc.html)   
-* [tidyselect](https://tidyselect.r-lib.org/reference/starts_with.html) 
-* [stringr](https://stringr.tidyverse.org/)
-* [dplyr](https://dplyr.tidyverse.org/)
+**Other functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[tidyselect](https://tidyselect.r-lib.org/reference/starts_with.html) | matches()|
+|[dplyr](https://dplyr.tidyverse.org/)|select()|
 
 **Resources**
 * https://r4ds.had.co.nz/tidy-data.html
