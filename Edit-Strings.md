@@ -7,7 +7,9 @@ When working with education data, the following instances may occur where you ne
 
 ## Edit Strings
 
-* Remove values from strings
+* [Remove values from strings]
+* [Replace strings]
+* [Combine strings]
 
 ***
 
