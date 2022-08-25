@@ -20,17 +20,17 @@ Note: There are *many* other packages that can be used to import data. For most 
 |Package|Functions|
 |-------|---------|
 |[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls() |
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile(); list.files()|
 |[haven](https://haven.tidyverse.org/)| read_sav()|
 |[readxl](https://readxl.tidyverse.org/)| read_excel(); excel_sheets()|
 |[readr](https://readr.tidyverse.org/)|read_csv(); read_tsv()|
-|[purrr](https://purrr.tidyverse.org/)|(map_dfr(); map()|
-|[here](https://github.com/jennybc/here_here) | here()|
-|[curl](https://jeroen.cran.dev/curl/)|curl_download()|
+|[purrr](https://purrr.tidyverse.org/)|map_dfr(); map()|
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
+|[curl](https://jeroen.cran.dev/curl/)|curl_download()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile(); list.files()|
+|[here](https://github.com/jennybc/here_here) | here()|
 |[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|compare_df_cols()|
 |[stringr](https://stringr.tidyverse.org/)|str_subset()|
 |[here](https://here.r-lib.org/)| here()|
