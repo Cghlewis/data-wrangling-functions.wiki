@@ -33,16 +33,21 @@ Common variable naming styles:
 
 ***
 
-**Main packages used in examples**
-* [purrr](https://purrr.tidyverse.org/)  
-* [dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  
-* [janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)   
+**Main functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[purrr](https://purrr.tidyverse.org/) | set_names()|
+|[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8) | rename()|
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)   
 
-**Other packages utilized**
-* [base](https://www.rdocumentation.org/packages/base/versions/3.6.2)     
-* [tidyselect](https://tidyselect.r-lib.org/reference/language.html)    
-* [stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
-* [tibble](https://tibble.tidyverse.org/reference/enframe.html)
+**Other functions used in examples**
+|Package|Functions|
+|-------|---------|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2) | names()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html) |all_of()|  
+|[stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) 
+|[tibble](https://tibble.tidyverse.org/reference/enframe.html)|deframe()|
+|[readxl](https://readxl.tidyverse.org/)|read_excel()|
 
 **Resources**
 * http://kbroman.org/dataorg/pages/names.html
