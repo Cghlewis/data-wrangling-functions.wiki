@@ -24,7 +24,7 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 * [Filter rows on one criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
 * [Filter rows on multiple criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple.html) 
 * [Filter rows on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
-* [Filter rows on criteria that apply to all variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
+* [Filter rows on criteria that apply to all or a selection of variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
 * [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html)
 
