@@ -14,6 +14,7 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 
 * [Add a calculated column]
 * [Add a recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column.html) 
+* [Add dummy coded columns]()
 * [Add a hand inputted column]
 
 ***
