@@ -23,6 +23,7 @@ The other function I will demonstrate in this section is `tibble::add_column()` 
 |Package|Functions|
 |------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
+|[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
 
 **Other functions used in examples**
 |Package|Functions|
