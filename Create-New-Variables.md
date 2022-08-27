@@ -6,9 +6,7 @@ There are endless reasons why you may need to create a new variable. Some exampl
 * Calculate a rowwise summary score
 * Recoding or collapsing categories of existing variables into a new variable
 
-The most common function for creating new (and updating existing) variables in a `tidyverse` fashion is `dplyr::mutate()`. You will see examples of this function being used throughout almost all scenarios in this resource. Almost any time you recode, create, change class, etc., you will be using the `dplyr::mutate()` function.
-
-The other function I will demonstrate in this section is `tibble::add_column()` for when you want to hand input values into a column.
+The most common function for creating new (and updating existing) variables in a `tidyverse` fashion is `dplyr::mutate()`. You will see examples of this function being used throughout almost all scenarios in this resource. Almost any time you recode, create, change class, etc., you will be using the `dplyr::mutate()` function. Although there are a few other ways I will demonstrate to add columns.
 
 ## Add a new column/variable to a data frame
 
