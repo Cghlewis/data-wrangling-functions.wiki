@@ -89,7 +89,7 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
 ## Tilde `~`
 
-You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`) or *.f* (as in `purrr::map()`). You use `~` to create an anonymous function/formula (unnamed function).   
+You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`), *.f* (as in `purrr::map()`) or *.fns* (as in `dplyr::across()`). You use `~` to create an anonymous function/formula (unnamed function).   
 
 Consider this example:  
 `dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
