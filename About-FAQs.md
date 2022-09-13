@@ -102,7 +102,7 @@ If we are using R 4.1 or newer we could use `\(.)` instead.
 
 `dplyr::rename_with(df, \(.) stringr::str_replace(., "s_", "t_"), .cols = everything())`
 
-**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you can simply name the function and do not use the ~ to create an anonymous function.
+**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you can simply name the function and you do not need to use the ~ to create an anonymous function.
 
 For example:   
 `dplyr::rename_with(df, toupper, .cols = everything())`  
