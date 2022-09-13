@@ -89,7 +89,7 @@ https://monashbioinformaticsplatform.github.io/r-intro/start.html
 
 ## Tilde `~`
 
-You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`), *.f* (as in `purrr::map()`) or *.fns* (as in `dplyr::across()`). You use `~` to create an anonymous function/formula (unnamed function).   
+You will see the tilde (~) used in some of the examples as well. You can read it as “as a function of”. It may be used any time a function has an argument *.fn* (as in `dplyr::rename_with()`), *.f* (as in `purrr::map()`) or *.fns* (as in `dplyr::across()`). You use `~` to create an anonymous function/formula (unnamed function). In R 4.1 or newer the ~ can be replaced with \(.).   
 
 Consider this example:  
 `dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
@@ -98,7 +98,11 @@ In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data,
 
 For the *.fn* argument we are using `stringr::str_replace()` and we use `~` to call the function and its arguments.
 
-**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you do not use the ~ to create an anonymous function.
+If we are using R 4.1 or newer we could use `\(.)` instead.
+
+`dplyr::rename_with(df, \(.) stringr::str_replace(., "s_", "t_"), .cols = everything())`
+
+**If however**, the *.fn* function you call does not have any arguments of its own, such as `base::toupper()`, you can simply name the function and do not use the ~ to create an anonymous function.
 
 For example:   
 `dplyr::rename_with(df, toupper, .cols = everything())`  
@@ -107,6 +111,9 @@ https://www.quora.com/What-does-mean-in-R-7
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language  
 https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/  
 https://purrr.tidyverse.org/articles/other-langs.html
+https://bitcoden.com/answers/why-use-purrrmap-instead-of-lapply
+https://towardsdatascience.com/the-new-pipe-and-anonymous-function-syntax-in-r-54d98861014c
+https://github.com/rstudio/cheatsheets/blob/main/purrr.pdf
 
 ## Ellipsis `...`
 
