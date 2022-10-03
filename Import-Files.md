@@ -31,7 +31,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 |Package|Functions|
 |-------|---------|
 |[curl](https://jeroen.cran.dev/curl/)|curl_download()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile(); list.files();list2env()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|tempfile(); list.files(); list2env()|
 |[here](https://github.com/jennybc/here_here) | here()|
 |[janitor](https://rdrr.io/cran/janitor/man/compare_df_cols.html)|compare_df_cols()|
 |[stringr](https://stringr.tidyverse.org/)|str_subset(); str_remove()|
