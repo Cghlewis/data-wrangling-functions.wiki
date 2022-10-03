@@ -12,8 +12,9 @@ Note: There are *many* other packages that can be used to import data. For most 
 * [Import a single file from a url](https://cghlewis.github.io/data-wrangling-functions/import-data/import-from-url.html)
 
 ## Import multiple files
-
-* [Import multiple files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)
+* [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/import-data/review-files-directory.html)  
+* [Import multiple files and bind them](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)  
+* [Import multiple files and create separate data frames](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files-separate.html)
 
 ***
 
