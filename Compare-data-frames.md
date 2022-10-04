@@ -32,9 +32,9 @@ Example Entry 2 data file:
 
 *  [Compare data frames](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df.html)
 
-## Compare data frame columns
+## Compare data frame columns types for binding
 
-* [Compare data frame columns](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df-columns.html)
+* [Compare data frame column types](https://cghlewis.github.io/data-wrangling-functions/compare-data-frames/compare-df-columns.html)
 
 
 ***
