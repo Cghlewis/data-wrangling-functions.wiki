@@ -26,7 +26,7 @@ Some common reasons we might want to filter/select columns are:
 |Package|Functions|
 |-------|---------|
 |[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  | filter(); pull(); mutate(); if_all(); case_when()|
-|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); contains(); matches(); all_of()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); contains(); matches(); all_of(); last_col(); where()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|is.numeric(); ncol(); round()|
 
 **Resources:**
