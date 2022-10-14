@@ -2,7 +2,8 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 ## Reorder variables
 
-* [Reorder variables](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-variables.html)
+* [Reorder variables](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-variables.html)  
+* [Reorder variables using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-variables-data-dict.html)
 
 ## Reorder values
 
@@ -27,8 +28,8 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 |-------|---------|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|levels()|
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str()|
-|[dplyr](https://dplyr.tidyverse.org/index.html)|mutate()|    
-|[tidyselect](https://tidyselect.r-lib.org/reference/language.html) | everything()| 
+|[dplyr](https://dplyr.tidyverse.org/index.html)|mutate(); pull()|    
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html) | everything(); all_of()| 
 
 **Resources**
 * https://www.tidyverse.org/blog/2020/03/dplyr-1-0-0-select-rename-relocate/
