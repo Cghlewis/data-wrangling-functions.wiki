@@ -30,7 +30,7 @@ The most common function for creating new (and updating existing) variables in a
 |[stringr](https://stringr.tidyverse.org/) | str_count()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|  
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|clean_names()|  
-|[lubridate]|(https://lubridate.tidyverse.org/)|interval()|  
+|[lubridate](https://lubridate.tidyverse.org/)|interval()|  
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|months(); round(); ceiling(); as.numeric()|
 
 **Resources**
