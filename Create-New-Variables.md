@@ -29,7 +29,9 @@ The most common function for creating new (and updating existing) variables in a
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select(); if_else()|
 |[stringr](https://stringr.tidyverse.org/) | str_count()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|  
-|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|clean_names()|
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|clean_names()|  
+|[lubridate]|(https://lubridate.tidyverse.org/)|interval()|  
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|months(); round(); ceiling(); as.numeric()|
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
