@@ -16,10 +16,7 @@ The most common function for creating new (and updating existing) variables in a
 
 * [Add one recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
 * [Add multiple recoded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
-
-## Add a dummy coded column
-
-* [Add dummy coded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
+* [Create dummy coded columns from a single column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
 
 ## Add a hand inputed column
 
