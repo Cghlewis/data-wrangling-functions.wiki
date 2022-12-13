@@ -10,7 +10,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Add a calculated column
 
-* [Add an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
+* [Calculate an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
 
 ## Add a recoded column
 
