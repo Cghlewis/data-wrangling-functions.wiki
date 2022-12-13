@@ -8,11 +8,21 @@ There are endless reasons why you may need to create a new variable. Some exampl
 
 The most common function for creating new (and updating existing) variables in a `tidyverse` fashion is `dplyr::mutate()`. You will see examples of this function being used throughout almost all scenarios in this resource. Almost any time you recode, create, change class, etc., you will be using the `dplyr::mutate()` function. Although there are a few other ways I will demonstrate to add columns.
 
-## Add a new column/variable to a data frame
+## Add a calculated column
 
-* [Add a calculated column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
-* [Add a recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
+* [Add an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
+
+## Add a recoded column
+
+* [Add one recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
+* [Add multiple recoded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
+
+## Add a dummy coded column
+
 * [Add dummy coded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
+
+## Add a hand inputed column
+
 * [Add a hand inputted column]
 
 ***
