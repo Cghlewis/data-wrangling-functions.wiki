@@ -10,7 +10,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Add a new column/variable to a data frame
 
-* [Add a calculated column]
+* [Add a calculated column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
 * [Add a recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
 * [Add dummy coded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
 * [Add a hand inputted column]
