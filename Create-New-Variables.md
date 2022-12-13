@@ -10,7 +10,8 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Add an ID column
 
-* [Add an ID column]
+* [Add a random ID column]
+* [Add an existing ID column]
 
 ## Add a calculated column
 
