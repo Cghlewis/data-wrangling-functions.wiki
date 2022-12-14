@@ -34,7 +34,7 @@ The most common function for creating new (and updating existing) variables in a
 |------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
-|[tibble]|(https://tibble.tidyverse.org/)|add_column()|
+|[tibble](https://tibble.tidyverse.org/)|add_column()|
 
 **Other functions used in examples**
 |Package|Functions|
