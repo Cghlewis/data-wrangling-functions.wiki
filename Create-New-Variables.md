@@ -10,7 +10,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Add an ID column
 
-* [Add a random ID column]
+* [Add a random ID column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-random-id-column.html) 
 * [Add an existing ID column]
 
 ## Add a calculated column
@@ -25,7 +25,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Add a constant value column
 
-* [Add a constant value column]
+* [Add a constant value column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-hand-input-column.html) 
 
 ***
 
@@ -34,6 +34,7 @@ The most common function for creating new (and updating existing) variables in a
 |------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
+|[tibble]|(https://tibble.tidyverse.org/)|add_column()|
 
 **Other functions used in examples**
 |Package|Functions|
@@ -43,7 +44,7 @@ The most common function for creating new (and updating existing) variables in a
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|  
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|clean_names()|  
 |[lubridate](https://lubridate.tidyverse.org/)|interval()|  
-|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|months(); round(); ceiling(); as.numeric()|
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|months(); round(); ceiling(); as.numeric(); set.seed(); sample(); length()|
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
