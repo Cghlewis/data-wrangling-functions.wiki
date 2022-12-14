@@ -57,4 +57,5 @@ And common data types include:
 * https://www.youtube.com/watch?v=_rPde-SPDVE
 * https://www.youtube.com/watch?v=OEweA4yVAuI
 * https://www.r-bloggers.com/2013/08/date-formats-in-r/
-* https://rdrr.io/cran/janitor/man/excel_numeric_to_date.html
+* https://rdrr.io/cran/janitor/man/excel_numeric_to_date.html  
+* https://epirhandbook.com/en/working-with-dates.html
