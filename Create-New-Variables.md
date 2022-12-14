@@ -8,24 +8,23 @@ There are endless reasons why you may need to create a new variable. Some exampl
 
 The most common function for creating new (and updating existing) variables in a `tidyverse` fashion is `dplyr::mutate()`. You will see examples of this function being used throughout almost all scenarios in this resource. Almost any time you recode, create, change class, etc., you will be using the `dplyr::mutate()` function. Although there are a few other ways I will demonstrate to add columns.
 
-## Add an ID column
+## Create a randomly generated column
 
-* [Add a random ID column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-random-id-column.html) 
-* [Add an existing ID column]
+* [Add a random ID variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-random-id-column.html) 
 
-## Add a calculated column
+## Create a calculated column
 
 * [Calculate an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
 
-## Add a recoded column
+## Recode existing variables into new columns
 
-* [Add one recoded a column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
-* [Add multiple recoded columns](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-columns-recode.html) 
-* [Create dummy coded columns from a single column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
+* [Create a score variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
+* [Create multiple score variables](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-columns-recode.html) 
+* [Create dummy coded variables from a single variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
 
-## Add a constant value column
+## Create a constant value column
 
-* [Add a constant value column](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-hand-input-column.html) 
+* [Create a constant value variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-hand-input-column.html) 
 
 ***
 
