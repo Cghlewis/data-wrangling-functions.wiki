@@ -8,10 +8,10 @@ There are many situations in education research where you may need to randomly s
 * [Randomly sample from groups](https://cghlewis.github.io/data-wrangling-functions/randomize/randomize-cases.html) 
 
 ## Randomize a variable
-* [Randomly assign a treatment value](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Randomly assign a treatment value](https://cghlewis.github.io/data-wrangling-functions/randomize/randomize-variable.html) 
 
 ## Assign a random ID variable
-* [Create a random ID variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-random-id-column.html) 
+* [Create a random ID variable](https://cghlewis.github.io/data-wrangling-functions/randomize/add-random-id-column.html) 
 
 
 ***
