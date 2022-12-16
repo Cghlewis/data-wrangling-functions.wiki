@@ -25,7 +25,7 @@ There are many situations in education research where you may need to randomly s
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/)| mutate() |
+|[dplyr](https://dplyr.tidyverse.org/)| mutate(); group_by()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl() |
 
 **Resources**
