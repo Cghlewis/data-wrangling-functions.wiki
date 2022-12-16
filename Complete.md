@@ -50,7 +50,7 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange(); mutate()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange(); mutate(); na_if(); across()|
 
 **Resources**
 
