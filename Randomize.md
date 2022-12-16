@@ -5,7 +5,7 @@ There are many situations in education research where you may need to randomly s
 3. Randomly assigning unique identifiers to participants
 
 ## Randomly sample
-* [Randomly sample from groups](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Randomly sample from groups](https://cghlewis.github.io/data-wrangling-functions/randomize/randomize-cases.html) 
 
 ## Randomize a variable
 * [Randomly assign a treatment value](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
