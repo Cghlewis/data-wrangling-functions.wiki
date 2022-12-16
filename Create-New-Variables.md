@@ -54,4 +54,5 @@ The most common function for creating new (and updating existing) variables in a
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
 * https://data.library.virginia.edu/working-with-dates-and-time-in-r-using-the-lubridate-package/
 * https://r4ds.had.co.nz/dates-and-times.html
-* https://cran.r-project.org/web/packages/lubridate/vignettes/lubridate.html
+* https://cran.r-project.org/web/packages/lubridate/vignettes/lubridate.html  
+* https://www.tidyverse.org/blog/2019/06/rlang-0-4-0/
