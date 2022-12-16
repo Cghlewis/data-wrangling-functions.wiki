@@ -20,12 +20,13 @@ There are many situations in education research where you may need to randomly s
 |Package|Functions|
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sample(); set.seed(); length()|
+|[dplyr](https://dplyr.tidyverse.org/)| slice_sample() |
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate() |
-|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|tabyl() |
+|[dplyr](https://dplyr.tidyverse.org/)| mutate() |
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl() |
 
 **Resources**
 
