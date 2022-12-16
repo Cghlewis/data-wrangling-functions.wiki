@@ -25,7 +25,7 @@ The most common function for creating new (and updating existing) variables in a
 ## Create indicator variables
 
 * [Create a preassigned treatment variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-treatment.html)
-* [Create an at-risk variable]()
+* [Create an at-risk indicator variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-indicator.html)
 
 ## Create a constant value column
 
