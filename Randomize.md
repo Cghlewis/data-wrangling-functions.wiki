@@ -19,17 +19,13 @@ There are many situations in education research where you may need to randomly s
 **Main functions used in examples**  
 |Package|Functions|
 |-------|---------|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise() |
-|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sample(); set.seed(); length()|
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select() |
-|[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();round(); ifelse()|
-|[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate() |
+|[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|tabyl() |
 
 **Resources**
 
