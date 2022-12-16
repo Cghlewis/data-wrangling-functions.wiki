@@ -10,7 +10,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Create a randomly generated column
 
-* Add a random ID variable (See [Randomize](https://github.com/Cghlewis/data-wrangling-functions/wiki/Randomize)) 
+* Add a random ID variable (See [Randomize](https://cghlewis.github.io/data-wrangling-functions/randomize/add-random-id-column.html)) 
 
 ## Create a calculated column
 
