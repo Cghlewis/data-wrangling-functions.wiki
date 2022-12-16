@@ -5,13 +5,13 @@ There are many situations in education research where you may need to randomly s
 3. Randomly assigning unique identifiers to participants
 
 ## Randomly sample
-* [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Randomly sample from groups](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
 
 ## Randomize a variable
-* [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Randomly assign a treatment value](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
 
 ## Assign a random ID variable
-* [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Create a random ID variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-random-id-column.html) 
 
 
 ***
