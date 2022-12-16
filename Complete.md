@@ -51,6 +51,7 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 |Package|Functions|
 |--------|---------| 
 |[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); ungroup(); arrange(); mutate(); na_if(); across()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|  
 
 **Resources**
 
