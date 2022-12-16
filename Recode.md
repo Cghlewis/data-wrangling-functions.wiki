@@ -10,7 +10,8 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 ## Recode values
 
-* [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)
+* [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)  
+* [Recode factors](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-factors.html)  
 * [Recode same values for multiple variables](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values-multiple.html)
 * [Reverse code values](https://cghlewis.github.io/data-wrangling-functions/recode-values/reverse-code-values.html)
 * [Recode NA](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html)
