@@ -2,7 +2,7 @@ Dates can be tricky to work with for many reasons including time zones, daylight
 
 ## Convert a character or numeric variable to a date
 
-* Convert a variable to a date (See [Data Types](https://cghlewis.github.io/data-wrangling-functions/randomize/add-random-id-column.html)) 
+* Convert a variable to a date (See [Data Types](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-date.html)) 
 
 ***
 
