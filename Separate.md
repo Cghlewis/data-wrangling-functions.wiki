@@ -49,7 +49,9 @@ Or you can split Toppings into rows (long data)
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/select.html)|select()
+|[dplyr](https://dplyr.tidyverse.org/reference/select.html)|select()|
+|[stringr]()|str_split()|
+|[tidyr](https://tidyr.tidyverse.org/) |unnest()|
 
 **Resources**
 * https://garrettgman.github.io/tidying/
