@@ -2,17 +2,17 @@ Because R has unexpected behavior when rounding, I thought it was worth covering
 
 First, it is important for everyone to know that R does not round in the normal way many of us think of rounding, like this:
 
-1.5 -> 2
-2.5 -> 3
-3.6 -> 4
-4.2 -> 4
+1.5 -> 2  
+2.5 -> 3  
+3.6 -> 4  
+4.2 -> 4  
 
 Instead it uses bankers rounding, and rounds like this
 
-1.5 -> 2
-2.5 -> 2
-3.6 -> 4
-4.2 -> 4
+1.5 -> 2  
+2.5 -> 2  
+3.6 -> 4  
+4.2 -> 4  
 
 So you'll notice, everything looks as expected except at 2.5. And this is because at .5, R rounds to the even number, rather than always rounding up.
 
