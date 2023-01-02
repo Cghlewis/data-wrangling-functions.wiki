@@ -29,7 +29,7 @@ So in the example below, we explore the way R rounds, and show an alternative wa
 |Package|Functions|
 |-------|---------|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|round()|
-
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html) | round_half_up()|
 
 
 **Other functions used in examples**
@@ -40,4 +40,4 @@ So in the example below, we explore the way R rounds, and show an alternative wa
 
 
 **Resources**
-https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Round
+* https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Round
