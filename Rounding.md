@@ -21,7 +21,7 @@ So in the example below, we explore the way R rounds, and show an alternative wa
 
 ## Round values
 
-* [Round values](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-variables.html)  
+* [Round values](https://cghlewis.github.io/data-wrangling-functions/rounding/rounding.html)  
 
 ***
 
