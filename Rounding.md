@@ -7,7 +7,7 @@ First, it is important for everyone to know that R does not round in the normal 
 3.6 -> 4  
 4.2 -> 4  
 
-Instead it uses bankers rounding, and rounds like this
+Instead it uses banker's rounding, and rounds like this
 
 1.5 -> 2  
 2.5 -> 2  
