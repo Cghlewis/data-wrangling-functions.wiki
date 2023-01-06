@@ -36,6 +36,7 @@ I want to note that you do not *have* to use the `%>%` operator. It is totally o
 
 `df_new <- filter(df_new, Var1 ==2)`
 
+https://r4ds.had.co.nz/pipes.html  
 https://magrittr.tidyverse.org/reference/pipe.html  
 https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
