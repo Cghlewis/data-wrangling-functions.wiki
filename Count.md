@@ -4,8 +4,8 @@ While counting seems like it should be a fairly straightforward task, it can som
 
 * [Count all cases](https://cghlewis.github.io/data-wrangling-functions/count/count-values.html)
 * [Count cases per group](https://cghlewis.github.io/data-wrangling-functions/count/count-values-groups.html)
-* [Count distinct groups](https://cghlewis.github.io/data-wrangling-functions/complete/count-distinct-groups.html)
-* [Count duplicates](https://cghlewis.github.io/data-wrangling-functions/complete/count-duplicates.html)
+* [Count distinct groups](https://cghlewis.github.io/data-wrangling-functions/count/count-distinct-groups.html)
+* [Count duplicates](https://cghlewis.github.io/data-wrangling-functions/count/count-duplicates.html)
 
 ***
 
