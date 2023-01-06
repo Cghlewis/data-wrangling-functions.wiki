@@ -20,3 +20,7 @@ While counting seems like it should be a fairly straightforward task, it can som
 |[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups()|
 
 **Resources**
+
+* https://dplyr.tidyverse.org/reference/group_data.html  
+* https://dplyr.tidyverse.org/reference/count.html  
+* https://dplyr.tidyverse.org/reference/n_distinct.html
