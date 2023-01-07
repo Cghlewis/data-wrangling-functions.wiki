@@ -12,12 +12,12 @@ While counting seems like it should be a fairly straightforward task, it can som
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[dplyr](https://dplyr.tidyverse.org/index.html)|count(); n_distinct()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|count()|
 
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups(); n_distinct()|
 
 **Resources**
 
