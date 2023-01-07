@@ -10,6 +10,7 @@ When working with education data, the following instances may occur where you ne
 * [Remove values from strings]
 * [Replace strings]
 * [Combine strings]
+* [Extract strings]
 
 ***
 
