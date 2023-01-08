@@ -16,8 +16,8 @@ When working with education data, the following instances may occur where you ne
 
 ## Combine strings
 
-* [Combine strings in long data]
-* [Combine strings in wide data]
+* [Combine strings in long data](https://cghlewis.github.io/data-wrangling-functions/strings/combine-values-long.html)
+* [Combine strings in wide data](https://cghlewis.github.io/data-wrangling-functions/strings/combine-values-wide.html)
 
 ## Locate strings
 
