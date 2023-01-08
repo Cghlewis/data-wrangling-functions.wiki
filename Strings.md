@@ -16,7 +16,8 @@ When working with education data, the following instances may occur where you ne
 
 ## Combine strings
 
-* [Combine strings]
+* [Combine strings in long data]
+* [Combine strings in wide data]
 
 ## Locate strings
 
