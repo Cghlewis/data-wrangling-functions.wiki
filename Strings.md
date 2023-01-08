@@ -23,7 +23,7 @@ When working with education data, the following instances may occur where you ne
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim()|
+|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish()|
 
 **Other functions used in examples**
 |Package|Functions|
