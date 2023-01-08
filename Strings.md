@@ -5,10 +5,16 @@ When working with education data, the following instances may occur where you ne
 3. A string has been used but you want to replace it with a better string (ex: school name is spelled wrong and you want to replace it with the correct spelling)  
 4. Strings need to be combined (ex: a prefix needs to be added variable names)
 
-## Edit Strings
+## Remove values strings
 
+* [Remove spaces from strings]
 * [Remove values from strings]
+
+## Replace values in strings
+
 * [Replace strings]
+
+
 * [Combine strings]
 * [Extract strings]
 
