@@ -1,4 +1,4 @@
-These are functions to complete your data using values available elsewhere in your data.
+These are functions to complete your data using values available elsewhere in your data or from external data sources.
 
 **Long Data**
 
@@ -22,7 +22,7 @@ It also includes functions to make implicit missing values into explicit missing
 
 **Wide Data**
 
-As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years.
+As well as functions to complete wide data, such as filling in missing *gender* from the 19-20 school year, with gender reported from previous years or external datasets.
 
 |stu_id        | gender_1718 |gender_1819  |gender_1920 |
 |--------------|-------------|-------------|------------|
