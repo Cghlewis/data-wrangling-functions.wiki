@@ -7,16 +7,25 @@ When working with education data, the following instances may occur where you ne
 
 ## Remove values strings
 
-* [Remove spaces from strings]
-* [Remove values from strings]
+* [Remove spaces from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
+* [Remove values from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-values.html)
 
 ## Replace values in strings
 
-* [Replace strings]
+* [Replace strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
 
+## Combine strings
 
 * [Combine strings]
-* [Extract strings]
+
+## Locate strings
+
+## Count strings
+
+## Extract values in strings
+
+* [Extract values by location](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-location.html)
+* [Extract values by pattern](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-pattern.html)
 
 ***
 
