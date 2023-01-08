@@ -41,8 +41,8 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 
 ## Complete data by recoding
 
-* Fill NA (See [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html))
-* Fill missing dates (See [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-dates.html))
+* Fill NA with chosen values (See [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-na.html))
+* Fill missing dates with median value (See [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-dates.html))
 ***
 
 **Main functions used in examples**
