@@ -52,7 +52,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 |--------|---------|
 |[dplyr](https://dplyr.tidyverse.org/)|mutate();summarize()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
-|[base]()|paste()|
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste()|
 
 
 **Resources**
