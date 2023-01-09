@@ -45,12 +45,13 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect(); separate()|
+|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect()|
+|[tidyr](https://tidyr.tidyverse.org/)   | separate(); separate_rows()|
 
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[dplyr](https://dplyr.tidyverse.org/)|mutate();summarize()|
+|[dplyr](https://dplyr.tidyverse.org/)|mutate();summarize(); rename_with(); filter(); case_when()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste()|
 
