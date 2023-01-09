@@ -27,7 +27,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 
 ## Split strings
 
-* [Split strings](See [Separate](https://cghlewis.github.io/data-wrangling-functions/name-variables/modify-names.html))
+* [Split strings](See [Separate](https://github.com/Cghlewis/data-wrangling-functions/wiki/Separate))
 
 ## Count strings
 
