@@ -18,7 +18,7 @@ When working with education data, the following instances may occur where you ne
 
 * [Combine strings in long data](https://cghlewis.github.io/data-wrangling-functions/strings/combine-values-long.html)
 * [Combine strings in wide data](https://cghlewis.github.io/data-wrangling-functions/strings/combine-values-wide.html)
-* [Combine strings in variable names](See [Name Variables]())
+* [Combine strings in variable names](See [Name Variables](https://cghlewis.github.io/data-wrangling-functions/name-variables/concatenate-names.html))
 
 ## Locate strings
 
