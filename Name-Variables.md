@@ -45,9 +45,9 @@ Common variable naming styles:
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2) | names(); paste0(); toupper(); tolower()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html) |all_of(); contains()|  
-|[stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) | str_replace(); str_remove(); str_to_upper()|
+|[stringr](https://www.rdocumentation.org/packages/stringr/versions/1.4.0) | str_replace(); str_remove(); str_to_upper(); str_c()|
 |[tibble](https://tibble.tidyverse.org/reference/enframe.html)|deframe()|
-|[readxl](https://readxl.tidyverse.org/)|read_excel()|
+|[readxl](https://readxl.tidyverse.org/)|read_excel()|; 
 
 **Resources**
 * http://kbroman.org/dataorg/pages/names.html
