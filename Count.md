@@ -9,7 +9,7 @@ While counting seems like it should be a fairly straightforward task, it can som
 
 ## Count strings
 
-* [Count values in strings]
+* [Count values in strings]([See Strings](https://cghlewis.github.io/data-wrangling-functions/strings/count-values.html))
 
 ***
 
