@@ -13,6 +13,7 @@ When working with education data, the following instances may occur where you ne
 ## Replace values in strings
 
 * [Replace strings](https://cghlewis.github.io/data-wrangling-functions/strings/replace-values.html)
+* [Replace strings in variable names](See [Name Variables]())
 
 ## Combine strings
 
