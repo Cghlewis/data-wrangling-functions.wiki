@@ -25,9 +25,13 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 
 ## Locate strings
 
+## Split strings
+
+* [Split strings](See [Separate](https://cghlewis.github.io/data-wrangling-functions/name-variables/modify-names.html))
+
 ## Count strings
 
-* * [Count strings](https://cghlewis.github.io/data-wrangling-functions/strings/count-values.html)
+* [Count strings](https://cghlewis.github.io/data-wrangling-functions/strings/count-values.html)
 
 ## Extract values in strings
 
