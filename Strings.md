@@ -5,6 +5,8 @@ When working with education data, the following instances may occur where you ne
 3. A string has been used but you want to replace it with a better string (ex: school name is spelled wrong and you want to replace it with the correct spelling)  
 4. Strings need to be combined (ex: a prefix needs to be added variable names)
 
+Regular expressions (regex) are a huge part of matching patterns when working with strings. It is important to get familiar with regex language: https://stat.ethz.ch/R-manual/R-devel/library/base/html/regex.html
+
 ## Remove values strings
 
 * [Remove spaces from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
