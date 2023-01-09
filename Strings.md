@@ -45,7 +45,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect()|
+|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect(); separate()|
 
 **Other functions used in examples**
 |Package|Functions|
