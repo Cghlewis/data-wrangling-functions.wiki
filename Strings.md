@@ -25,7 +25,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 
 ## Locate strings
 
-* [Detect patterns in strings](See [Filter](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html))
+* [Detect patterns in strings](See [Filter](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html) and [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html))
 
 ## Split strings
 
