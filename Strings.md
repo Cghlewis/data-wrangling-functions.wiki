@@ -23,6 +23,8 @@ When working with education data, the following instances may occur where you ne
 
 ## Count strings
 
+* * [Count strings](https://cghlewis.github.io/data-wrangling-functions/strings/count-values.html)
+
 ## Extract values in strings
 
 * [Extract values by location](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-location.html)
