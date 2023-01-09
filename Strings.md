@@ -45,11 +45,14 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish()|
+|[stringr](https://stringr.tidyverse.org/)|str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect()|
 
 **Other functions used in examples**
 |Package|Functions|
-|--------|---------| 
+|--------|---------|
+|[dplyr](https://dplyr.tidyverse.org/)|mutate();summarize()|
+|[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
+|[base]()|paste()|
 
 
 **Resources**
