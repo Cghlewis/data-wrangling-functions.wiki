@@ -12,7 +12,7 @@ When working with education data, the following instances may occur where you ne
 
 ## Replace values in strings
 
-* [Replace strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
+* [Replace strings](https://cghlewis.github.io/data-wrangling-functions/strings/replace-values.html)
 
 ## Combine strings
 
