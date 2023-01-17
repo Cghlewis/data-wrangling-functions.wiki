@@ -6,7 +6,8 @@ Most of the examples in this wiki are `tidyverse` focused. That is what I am mos
 
 The `tidyverse` version I use in my examples is 1.3.1
 
-https://www.tidyverse.org/
+https://www.tidyverse.org/  
+https://dplyr.tidyverse.org/articles/base.html
 
 ## Pipe operator `%>%`
 
