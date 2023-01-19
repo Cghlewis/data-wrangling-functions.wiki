@@ -60,4 +60,5 @@ We could programmatically do many of these steps including creating folders, cop
 * https://epirhandbook.com/en/directory-interactions.html
 * https://cfss.uchicago.edu/notes/safe-filepaths/
 * https://bash-intro.rsquaredacademy.com/
-* http://jenrichmond.rbind.io/post/how-to-use-the-here-package/
+* http://jenrichmond.rbind.io/post/how-to-use-the-here-package/  
+* https://www.anyamemensah.com/blog/check-for-file
