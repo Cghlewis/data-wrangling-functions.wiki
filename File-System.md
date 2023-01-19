@@ -31,6 +31,10 @@ We could programmatically do many of these steps including creating folders, cop
 
 * [Copy files](https://cghlewis.github.io/data-wrangling-functions/file-system/copy-files.html)
 
+## Check files exist
+
+* [Check files exists](https://cghlewis.github.io/data-wrangling-functions/file-system/check-files.html)
+
 ## Delete files
 
 * [Delete files](https://cghlewis.github.io/data-wrangling-functions/file-system/delete-files.html)
