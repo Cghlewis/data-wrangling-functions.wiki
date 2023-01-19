@@ -13,7 +13,7 @@ Each day you do the following:
 3. Create a summary file from those observations.
 4. Then copy that summary file into another folder (ex: "all_obs) that houses all the summary files from each day, and rename each summary file with a date attached (ex: "summary_obs_YYYY-MM-DD").
 
-We could programmatically do many of these steps including creating folders, copy files, and rename files.
+We could programmatically do many of these steps including creating folders, copying files, and renaming files.
 
 ## Review files
 
