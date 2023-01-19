@@ -6,7 +6,7 @@ This section is about working with duplicate cases in your data. In education re
 
 ## Work with duplicates
 
-* [Find duplicates](https://cghlewis.github.io/data-wrangling-functions/duplicates/count-values-groups.html)
+* [Review duplicates](https://cghlewis.github.io/data-wrangling-functions/duplicates/count-values-groups.html)
 * [Count duplicates](See [Count](https://cghlewis.github.io/data-wrangling-functions/count/count-duplicates.html))
 * [Remove duplicates](https://cghlewis.github.io/data-wrangling-functions/duplicates/count-values-groups.html)
 
