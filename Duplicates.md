@@ -3,7 +3,7 @@ This section is about working with duplicate cases in your data. In education re
 1. Finding and remove duplicates.
 2. Counting duplicates in your data.
 
-## Work with duplicates
+## Review and remove duplicates
 
 * [Find and remove duplicates](https://cghlewis.github.io/data-wrangling-functions/duplicates/find-duplicates.html)
 * [Count duplicates](See [Count](https://cghlewis.github.io/data-wrangling-functions/count/count-duplicates.html))
