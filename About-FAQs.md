@@ -290,7 +290,7 @@ https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
 There are a two functions: `if_any()` and `if_all()` from the `dplyr` package  
 And two selection helpers: `any_of()` and `all_of()` from the `tidyselect` package
 
-Because these sound so familiar, it is easy to get confused. In a nutshell:
+Because these sound so similar, it is easy to get confused. In a nutshell:
 
 `if_any()` and `if_all()` are used in replacement of `across()` in the `dplyr::filter()` function. They allow you to check filter criteria across many variables. You may also see these used in applying logic to multiple variables in other situations like recoding variables. 
 
