@@ -287,7 +287,7 @@ https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
 
 ## any and all
 
-There are a two functions: `if_any()` and `if_all()` from the `dplyr` package
+There are a two functions: `if_any()` and `if_all()` from the `dplyr` package  
 And two selection helpers: `any_of()` and `all_of()` from the `tidyselect` package
 
 Because these sound so familiar, it is easy to get confused. In a nutshell:
