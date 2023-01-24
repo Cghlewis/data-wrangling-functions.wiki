@@ -39,6 +39,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 |[utils](https://stat.ethz.ch/R-manual/R-devel/library/utils/html/00Index.html#H) |head()|
 |[dplyr](https://dplyr.tidyverse.org/)|select(); pull()|
 |[purrr](https://purrr.tidyverse.org/)|set_names()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|
 
 **Resources**
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
