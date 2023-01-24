@@ -12,6 +12,7 @@ Some common reasons we might want to filter/select columns are:
 * [Remove empty columns](https://cghlewis.github.io/data-wrangling-functions/select-vars/filter-empty-columns.html)  
 * [Select columns using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/select-vars/filter-columns-data-dictionary.html)  
 * [Select columns within an operation](https://cghlewis.github.io/data-wrangling-functions/select-vars/filter-columns-operation.html)  
+* [Select columns from each data frame in a list](see [Import Files](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files-separate.html)
 
 ***
 
