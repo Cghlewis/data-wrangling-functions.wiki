@@ -29,6 +29,12 @@ Some common reasons we might want to filter/select columns are:
 |[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)  | filter(); pull(); mutate(); if_all(); case_when()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); contains(); matches(); all_of(); last_col(); where()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|is.numeric(); ncol(); round()|
+|[purrr](https://purrr.tidyverse.org/)|map()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|list.files()|
+|[stringr](https://stringr.tidyverse.org/)|str_remove()|
+|[here](https://github.com/jennybc/here_here) | here()|
+|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls() |
+|[readxl](https://readxl.tidyverse.org/)| read_excel()|
 
 **Resources:**
 * https://dplyr.tidyverse.org/reference/across.html  
