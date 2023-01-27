@@ -10,19 +10,7 @@ Dates can be tricky to work with for many reasons including time zones, daylight
 
 ***
 
-**Main functions used in examples**  
-|Package|Functions|
-|------|---------|
-|[lubridate](https://lubridate.tidyverse.org/)|mdy();as_datetime(); as_date(); interval()| 
-|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|excel_numeric_to_date()|  
-
-**Other functions used in examples**
-|Package|Functions|
-|------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
-|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|class(); as.numeric(); months(); ceiling(); round()|
-
 **Resources**
 
-
+* https://r4ds.had.co.nz/dates-and-times.html
 
