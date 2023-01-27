@@ -15,7 +15,7 @@ This section is about working with duplicate cases in your data. In education re
 |Package|Functions|
 |--------|---------|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|get_dupes() |   
-|[dplyr](https://dplyr.tidyverse.org/index.html)|count(); distinct()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|distinct()|
 
 **Other functions used in examples**
 |Package|Functions|
