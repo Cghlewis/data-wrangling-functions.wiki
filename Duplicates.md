@@ -20,6 +20,6 @@ This section is about working with duplicate cases in your data. In education re
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); arrange()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|arrange()|
 
 **Resources**
