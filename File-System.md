@@ -58,6 +58,7 @@ We could programmatically do many of these steps including creating folders, cop
 |[stringr](https://stringr.tidyverse.org/)| str_replace(); str_subset(); str_extract_all(); str_replace()|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|which.max(); paste0(); as.character(); length()|
 |[lubridate](https://lubridate.tidyverse.org/)|today()|
+|[purrr](https://purrr.tidyverse.org/)|map_dfr()|
 
 **Resources**
 * https://cran.r-project.org/web/packages/fs/vignettes/function-comparisons.html
