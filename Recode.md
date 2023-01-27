@@ -8,6 +8,14 @@ These are functions used for recoding values. Recoding often happens in situatio
 * Several response categories need to be collapsed into a smaller number of categories  
 * A multiple choice question needs to be scored to correct or incorrect
 
+---
+
+A few things to know about specific functions:
+
+1. `dplyr::if_else()` will evaluate in order, so proceed from most specific to most general. The function will not write over a previous evaluation even if something meets a new criteria. I’ll show an example of that in Collapse Categories below.
+
+2. dplyr::if_else() will not evaluate NAs as TRUE or FALSE and therefore will return NAs. If you want to specifically evaluate NAs you will need to call out NAs.
+
 ## Recode values
 
 * [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)  
