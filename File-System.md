@@ -47,7 +47,7 @@ We could programmatically do many of these steps including creating folders, cop
 |-------|---------|
 |[here](https://here.r-lib.org/)|here() |
 |[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls(); file_info(); dir_create(); file_move(); file_copy(); file_delete()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|basename() |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|basename(); length() |
 
 **Other functions used in examples**
 
