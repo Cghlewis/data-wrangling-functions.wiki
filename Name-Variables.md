@@ -18,6 +18,12 @@ Common variable naming styles:
 * camelCase
 * kebab-case
 
+---
+
+A few things to know about specific functions:
+
+* The `dplyr::rename()` formula is *new value=old value*, this is opposite of `dplyr::recode()`.
+
 ## Name variables
 
 * [Set all variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/set-variable-names.html)
