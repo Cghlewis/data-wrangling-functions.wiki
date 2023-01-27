@@ -55,6 +55,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 |[dplyr](https://dplyr.tidyverse.org/)|mutate(); summarize(); rename_with(); filter(); case_when(); if_else(); count()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste()|
+|[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl()|
 
 
 **Resources**
