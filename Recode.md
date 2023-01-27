@@ -12,7 +12,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 A few things to know about specific functions:
 
-1. `dplyr::case_when()` will evaluate in order, so proceed from most specific to most general. The function will not write over a previous evaluation even if something meets a new criteria. I’ll show an example of that in Collapse Categories below.
+1. `dplyr::case_when()` will evaluate in order, so proceed from most specific to most general. The function will not write over a previous evaluation even if something meets a new criteria. I’ll show an example of that in Collapse Categories below. Tricky examples of work with NA values in `dplyr::case_when()` can be found in [Create Variables](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-columns-recode.html).
 
 2. `dplyr::if_else()` will not evaluate NAs as TRUE or FALSE and therefore will return NAs. If you want to specifically evaluate NAs you will need to call out NAs. I’ll show an example of that in Collapse Categories below.
 
