@@ -8,17 +8,6 @@ These are functions used for recoding values. Recoding often happens in situatio
 * Several response categories need to be collapsed into a smaller number of categories  
 * A multiple choice question needs to be scored to correct or incorrect
 
----
-
-A few things to know about specific functions:
-
-3. The `dplyr::recode()` formula is: old value=new value, this is opposite of `dplyr::rename()`.
-
-4. The `dplyr::recode_factor()` formula is: old value=new value, this is opposite of `dplyr::rename()`
-
-5. The `forcats::fct_recode()` formula is: new value=old value, this is opposite of `dplyr::recode()` but the same as `dplyr::rename()`
-
-
 ## Recode values
 
 * [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)  
