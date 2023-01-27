@@ -18,6 +18,8 @@ A few things to know about specific functions:
 
 3. The `dplyr::recode()` formula is: old value=new value, this is opposite of `dplyr::rename()`.
 
+4. The `forcats::fct_recode()` formula is: new value=old value, this is opposite of `dplyr::recode()` but the same as `dplyr::rename()`
+
 ## Recode values
 
 * [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)  
