@@ -45,7 +45,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[stringr](https://stringr.tidyverse.org/)|str_remove(); str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect()|
+|[stringr](https://stringr.tidyverse.org/)|str_remove(); str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect(); str_replace()|
 |[tidyr](https://tidyr.tidyverse.org/)   | extract()|
 |[readr](https://readr.tidyverse.org/reference/parse_number.html)|parse_number()|
 
@@ -53,9 +53,9 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 |Package|Functions|
 |--------|---------|
 |[stringr](https://stringr.tidyverse.org/)|str_to_lower()|
-|[dplyr](https://dplyr.tidyverse.org/)|mutate(); across(); summarize(); rename_with(); filter(); case_when(); if_else(); count()|
+|[dplyr](https://dplyr.tidyverse.org/)|mutate(); across(); group_by(); summarize(); rename_with(); filter(); case_when(); if_else(); count()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
-|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste(); basename(); list2env(); ls()|
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste(); paste0(); basename(); list2env(); ls()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl()|
 |[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls()|
 |[here](https://here.r-lib.org/)|here()|
