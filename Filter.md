@@ -19,6 +19,10 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 1. I think a great example of this is using a filtering join to see who does not exist in both of two datasets (i.e. someone took a pre-test but not a post-test or vice-versa).  
 2. Another common example is using a filtering join to narrow a dataset down to just those in your study using a roster dataset.
 
+----
+A warning about working with the `dplyr::filter()` function:
+-  It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a certain variable, it will not only filter out the values you request but it will also **drop any row that has NA** for that variable. The reason is that most of the filtering operators used are logical operators (`==`, `!=`) that produce a TRUE/FALSE value. NA cannot be evaluated and is therefore dropped. We may not necessarily want that. Ways of working around this are discussed in the examples below.
+
 ## Filter rows
 
 * [Filter rows on one criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
