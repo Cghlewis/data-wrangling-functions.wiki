@@ -1,6 +1,6 @@
 Selecting/removing columns is typically done using the dplyr package. However I do cover a few alternative packages to use, specifically when you want to drop empty rows or columns.
 
-Some common reasons we might want to filter/select columns are:
+Some common reasons we might want to select columns are:
 1. We want to remove columns added by a survey platform that are irrelevant for our analysis
 2. We want to remove identifier variables in our dataset
 3. We want to select certain variables to perform an operation on
