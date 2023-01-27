@@ -53,7 +53,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 |Package|Functions|
 |--------|---------|
 |[stringr](https://stringr.tidyverse.org/)|str_to_lower()|
-|[dplyr](https://dplyr.tidyverse.org/)|mutate(); across(); group_by(); summarize(); rename_with(); filter(); case_when(); if_else(); count()|
+|[dplyr](https://dplyr.tidyverse.org/)|mutate(); across(); group_by(); summarize()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste(); paste0(); basename(); list2env(); ls()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl()|
