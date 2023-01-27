@@ -15,6 +15,14 @@ Several Notes:
 
 There is another package `sjlabelled` that has similar label adding functions but do not update the variable class. The `sjlabelled` package can be a great one for adding labels for the purposes of plotting, when you don't necessarily want to change your variable classes. More information on `sjlabelled` can be found [here](https://www.rdocumentation.org/packages/sjlabelled/versions/1.1.7).
 
+----
+
+**A word of warning.** There are times when the ordering of how you apply labels may matter. Every once in a while I have labels disappear (say if I apply the variable labels first and then later apply the value labels, my variable labels may disappear, I’m not sure why). If you have issues with labels disappearing, consider applying them in this order to preserve information:  
+1. value labels
+2. na values
+3. variable labels
+
+
 ## Add value labels
 
 * [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
