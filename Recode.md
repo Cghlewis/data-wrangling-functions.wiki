@@ -16,6 +16,8 @@ A few things to know about specific functions:
 
 2. `dplyr::if_else()` will not evaluate NAs as TRUE or FALSE and therefore will return NAs. If you want to specifically evaluate NAs you will need to call out NAs. I’ll show an example of that in Collapse Categories below.
 
+3. The `dplyr::recode()` formula is: old value=new value, this is opposite of `dplyr::rename()`.
+
 ## Recode values
 
 * [Recode values for one variable](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values.html)  
