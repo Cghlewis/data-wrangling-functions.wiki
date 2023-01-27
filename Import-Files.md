@@ -15,6 +15,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 * [Review files in a directory](https://cghlewis.github.io/data-wrangling-functions/import-data/review-files-directory.html)  
 * [Import multiple files and bind them](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files.html)  
 * [Import multiple files and create separate data frames](https://cghlewis.github.io/data-wrangling-functions/import-data/import-multiple-files-separate.html)
+* [Import multiple files, create separate data frames, and modify the data frame names during import](See [Strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-values.html))
 
 ## Import sheets from one file
 * [Import multiple sheets from one Excel spreadsheet and create separate data frames](https://cghlewis.github.io/data-wrangling-functions/import-data/import-sheet-separate.html)
