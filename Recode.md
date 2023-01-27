@@ -14,7 +14,7 @@ A few things to know about specific functions:
 
 1. `dplyr::if_else()` will evaluate in order, so proceed from most specific to most general. The function will not write over a previous evaluation even if something meets a new criteria. I’ll show an example of that in Collapse Categories below.
 
-2. dplyr::if_else() will not evaluate NAs as TRUE or FALSE and therefore will return NAs. If you want to specifically evaluate NAs you will need to call out NAs.
+2. `dplyr::if_else()` will not evaluate NAs as TRUE or FALSE and therefore will return NAs. If you want to specifically evaluate NAs you will need to call out NAs.
 
 ## Recode values
 
