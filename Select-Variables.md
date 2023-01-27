@@ -32,9 +32,6 @@ Some common reasons we might want to filter/select columns are:
 |[purrr](https://purrr.tidyverse.org/)|map()|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|list.files()|
 |[stringr](https://stringr.tidyverse.org/)|str_remove()|
-|[here](https://github.com/jennybc/here_here) | here()|
-|[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls() |
-|[readxl](https://readxl.tidyverse.org/)| read_excel()|
 
 **Resources:**
 * https://dplyr.tidyverse.org/reference/across.html  
