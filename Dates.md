@@ -6,7 +6,7 @@ Dates can be tricky to work with for many reasons including time zones, daylight
 
 ## Calculate a difference between dates
 
-* Calculate the number of months between two dates(See [Data Types](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html))
+* Calculate the number of months between two dates (See [Data Types](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html))
 
 ***
 
