@@ -46,7 +46,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 |Package|Functions|
 |--------|---------|
 |[stringr](https://stringr.tidyverse.org/)|str_remove(); str_c(); str_count(); str_length(); str_sub(); str_extract(); str_trim(); str_squish(); str_detect()|
-|[tidyr](https://tidyr.tidyverse.org/)   | separate(); separate_rows(); extract()|
+|[tidyr](https://tidyr.tidyverse.org/)   | extract()|
 |[readr](https://readr.tidyverse.org/reference/parse_number.html)|parse_number()|
 
 **Other functions used in examples**
