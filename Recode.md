@@ -21,7 +21,6 @@ These are functions used for recoding values. Recoding often happens in situatio
 ## Collapse categories
 
 * [Collapse categories](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html)
-* [Collapsing categories when you want to keep NA values](See [Create Variables](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-columns-recode.html))
 
 
 ***
