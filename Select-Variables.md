@@ -5,6 +5,8 @@ Some common reasons we might want to select columns are:
 2. We want to remove identifier variables in our dataset
 3. We want to select certain variables to perform an operation on (such as filter, recode, or calculate)
 
+Examples of selecting variables by names, as well as selecting variables using `tidyselect` selection helpers such as `starts_with()` are provided below.
+
 
 ## Select columns
 
