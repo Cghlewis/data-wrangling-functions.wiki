@@ -3,7 +3,7 @@ Selecting/removing columns is typically done using the dplyr package. However I 
 Some common reasons we might want to select columns are:
 1. We want to remove columns added by a survey platform that are irrelevant for our analysis
 2. We want to remove identifier variables in our dataset
-3. We want to select certain variables to perform an operation on
+3. We want to select certain variables to perform an operation on (such as filter, recode or calculate)
 
 
 ## Select columns
