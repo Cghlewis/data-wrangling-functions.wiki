@@ -21,7 +21,14 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 
 ----
 A warning about working with the `dplyr::filter()` function:
--  It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a certain variable, it will not only filter out the values you request but it will also **drop any row that has NA** for that variable. The reason is that most of the filtering operators used are logical operators (`==`, `!=`) that produce a TRUE/FALSE value. NA cannot be evaluated and is therefore dropped. We may not necessarily want that. Ways of working around this are discussed in the examples below.
+-  It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a specific variable, it will not only filter out the values you request but it will also **drop any row that has NA** for that variable. The reason is that most of the filtering operators used are logical operators (`==`, `!=`) that produce a TRUE/FALSE value. NA cannot be evaluated and is therefore dropped. We may not necessarily want that. Ways of working around this are discussed in the examples below. For example, df %>% filter(var1 !=5) would return only the third row, not both the 2nd and 3rd row.
+
+|var1|var2        |
+|--------|-----------------|
+| 5   | 2       |
+|  NA    | 1            |
+|3    | 4 |
+
 
 ## Filter rows
 
