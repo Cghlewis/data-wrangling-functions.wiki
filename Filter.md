@@ -39,16 +39,22 @@ Ways of working around this are discussed in the examples below (specifically in
 
 ## Filter rows
 
-* [Filter rows on one criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
-* [Filter rows on multiple criteria](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple.html) 
+* [Filter rows based on one criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
+* [Filter rows based on multiple criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one-multiple.html)
+* [Filter rows based on one criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-one.html)   
+* [Filter rows on multiple criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-multiple.html)  
 * [Filter rows on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
-* [Filter rows on criteria that apply to all or a selection of variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
+* [Filter rows on based on criteria that applies to all variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
+* [Filter rows based on matching variables values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-matching.html)
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
+
+## Filter rows using another data frame
+
 * [Filter rows using joins](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-joins.html)
 
 ## Filter rows on NA values
 
-* [Filter rows on NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
+* [Filter rows that contain NA values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-na.html)   
 * [Filter empty rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-empty-rows.html) 
 
 
