@@ -1,4 +1,4 @@
-When working with education data, the following instances may occur where you need to edit strings in variables:
+When working with education data, the following are a few examples of why you may need to edit strings in variables:
 
 1. A string has purposefully been inserted into a variable but you want to remove it (ex: $ in salary)
 2. A string has accidentally been inserted into a variable (ex: spaces in a numeric variable) and you need to remove them
