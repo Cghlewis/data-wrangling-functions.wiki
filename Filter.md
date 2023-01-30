@@ -75,6 +75,7 @@ Ways of working around this are discussed in the examples below (specifically in
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html) | class()|
 
 **Resources:**
+* https://cran.r-project.org/web/packages/dplyr/vignettes/colwise.html
 * https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
 * https://suzan.rbind.io/2018/02/dplyr-tutorial-3/
 * https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
