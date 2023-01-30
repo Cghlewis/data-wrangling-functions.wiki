@@ -21,8 +21,8 @@ Common variable naming styles:
 ## Name variables
 
 * [Set all variable names](https://cghlewis.github.io/data-wrangling-functions/name-variables/set-variable-names.html)
-* [Rename select variables](https://cghlewis.github.io/data-wrangling-functions/name-variables/rename-variables.html)
-* [Rename select variables in a select statement](https://cghlewis.github.io/data-wrangling-functions/name-variables/rename-variables-select.html)  
+* [Rename specified variables](https://cghlewis.github.io/data-wrangling-functions/name-variables/rename-variables.html)
+* [Rename variables in a select statement](https://cghlewis.github.io/data-wrangling-functions/name-variables/rename-variables-select.html)  
 * [Name variables using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/name-variables/name-variables-using-data-dict.html)
 
 ## Modify existing variable names
