@@ -28,7 +28,7 @@ The reason is that most of the filtering operators used are logical operators (`
 `df %>% filter(var1 !=5)` 
 would return only the third row, not both the 2nd and 3rd row.
 
-Ways of working around this are discussed in the examples below. 
+Ways of working around this are discussed in the examples below (specifically in `Filter rows with NA values`).
 
 |var1|var2        |
 |--------|-----------------|
