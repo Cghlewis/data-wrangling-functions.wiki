@@ -21,7 +21,7 @@ While counting seems like it should be a fairly straightforward task, it can som
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups(); n_distinct()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups(); n_distinct(); n()|
 
 **Resources**
 
