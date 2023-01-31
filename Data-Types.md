@@ -36,8 +36,8 @@ And common data types include:
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
 |[lubridate](https://lubridate.tidyverse.org/)|as_date(); as_datetime(); mdy() |
 |[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| as_factor(); fct_relevel()|
-|[tibble](https://www.rdocumentation.org/packages/tibble/versions/3.0.4/topics/glimpse)| glimpse() |
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|excel_numeric_to_date() |
+|[dplyr](https://dplyr.tidyverse.org/)| glimpse()|
 
 **Other functions used in examples**
 |Package|Functions|
