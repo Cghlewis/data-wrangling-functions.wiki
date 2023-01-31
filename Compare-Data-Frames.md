@@ -20,13 +20,13 @@ Example Entry 2 data file:
 |12346            |   2      |1     | 4           |
 |12347           | 1       |5       | 2             |
 
-- Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.
+     - Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.
 
-- Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
+     - Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
-2. When someone makes a copy of your file and you simply want to see if the two files are identical or not.
+2. Another example is when someone makes a copy of your file and you simply want to see if the two files are identical or not.
 
-3. Another example of why we might compare data frames is to compare column types before merging. Imagine we want to bind student data across years. If our grade level variable was a numeric variable last year, and we received a dataset with that same grade level variable again this year, in order to bind that data together we would need those variables to be the same type. We may want to compare our data frame columns before binding.
+3. And yet, another example of why we might compare data frames is to compare column types before merging. Imagine we want to bind student data across years. If our grade level variable was a numeric variable last year, and we received a dataset with that same grade level variable again this year, in order to bind that data together we would need those variables to be the same type. We may want to compare our data frame columns before binding.
 
 ## Compare data frames
 
