@@ -1,4 +1,4 @@
-Dates can be tricky to work with for many reasons including time zones, daylight savings, leap years, and more. Below are a few examples of working with date and times in R.
+Dates can be tricky to work with for many reasons including time zones, daylight savings, leap years, and more. Below are a few examples of working with dates and times in R.
 
 ## Convert a character or numeric variable to a date
 
