@@ -15,6 +15,7 @@ The most common function for creating new (and updating existing) variables in a
 ## Create a calculated column
 
 * [Calculate an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
+* [Calculate a row sum or mean score](See [Calculate Row Values](https://github.com/Cghlewis/data-wrangling-functions/wiki/Calculate-Row-Values))
 
 ## Recode existing variables into indicator columns
 
