@@ -26,7 +26,7 @@ or
 
 There has been some debate around which function is more efficient. Some people have said that `rowwise` is less efficient and will slow you down because it essentially is a `dplyr::group_by()` for every row in your data. However, others have said that `rowwise` has been reinvigorated and is the preferred method now. Both work well so I say take your pick.
 
-I also want to note, that as someone who works with a lot of .sav files and users who use SPSS, **I have also included an example of how to calculate row values when your variables contain labelled NA values** (as used often in SPSS). R does not recognize labelled NA (like -999 as user-defined missing value) as an NA value in rowwise calculations. Therefore I have included an example of how you may want to work with these types of variables.
+I also want to note, that as someone who works with a lot of .sav files and users who use SPSS, **I have also included an example of how to calculate row values when your variables contain labelled NA values** (as used often in SPSS). R does not recognize labelled NA (like -999 as user-defined missing value) as an NA value in rowwise calculations. Therefore I have included an example, in [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) of how you may want to work with these types of variables.
 
 ## Calculate row values
 
