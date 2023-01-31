@@ -37,10 +37,13 @@ Ways of working around this are discussed in the examples below (specifically in
 |3    | 4 |
 
 
-## Filter rows
+## Filter rows using one variable
 
 * [Filter rows based on one criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one.html)  
 * [Filter rows based on multiple criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one-multiple.html)
+
+## Filter rows using multiple variables
+* [Filter rows using if_any or if_all](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-if.html)
 * [Filter rows based on one criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-one.html)   
 * [Filter rows on multiple criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-multiple.html)  
 * [Filter rows on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
@@ -76,12 +79,12 @@ Ways of working around this are discussed in the examples below (specifically in
 
 **Resources:**
 * https://cran.r-project.org/web/packages/dplyr/vignettes/colwise.html
+* https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/
 * https://blog.exploratory.io/filter-data-with-dplyr-76cf5f1a258e
 * https://suzan.rbind.io/2018/02/dplyr-tutorial-3/
 * https://dplyr.tidyverse.org/articles/colwise.html#-if-at-all
 * https://dplyr.tidyverse.org/reference/across.html
 * https://dplyr.tidyverse.org/reference/filter.html
-* https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/
 * https://statisticsglobe.com/remove-rows-with-na-using-dplyr-package-in-r
 * https://kyleueyama.com/blog/2021-02-21-filtering-observations-with-dplyr/
 * https://www.marsja.se/how-to-use-in-in-r/
