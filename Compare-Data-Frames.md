@@ -3,6 +3,8 @@ There are several use cases for comparing data frames.
 1. The first one that comes to mind in education research is when you need to double enter data.
      - Say for example you collect survey data from students using a paper form. After you collect that paper survey, you need to enter the responses into a database for analysis. It is best practice to double enter that data in order to minimize errors in your data. 
      - Typically this looks like two individuals entering all the surveys into two separate entry files, and then rectifying any discrepancies between those two files. While this doesn't account for ALL possible errors that can be made, it does greatly minimize entry errors that occur when the data is entered only one time into one file.
+     - Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.  
+     - Notice, in our example below, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
 Example Entry 1 data file:
 
@@ -20,9 +22,6 @@ Example Entry 2 data file:
 |12346            |   2      |1     | 4           |
 |12347           | 1       |5       | 2             |
 
-     - Depending on how these databases are set up, your system may check for errors automatically. However, you may want to import the data into a program like R, to check for errors across the entry files.
-
-     - Notice, in our example above, if we compared our two data frames, we would find errors in *q1* for stu_id=12345 and we would find errors in *q2* for stu_id=12346. We would need to go back to the original forms to see what the correct response should be and fix the error in the appropriate entry file.
 
 2. Another example is when someone makes a copy of your file and you simply want to see if the two files are identical or not.
 
