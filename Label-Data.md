@@ -50,6 +50,10 @@ There is another package `sjlabelled` that has similar label adding functions bu
 
 * [Import/export labelled data](https://cghlewis.github.io/data-wrangling-functions/labelling-data/import-export-labelled-data.html)
 
+## Calculating variables with labelled NA
+
+* [Calculate row sums or means with labelled NA values](See [Calculate Row Values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html))
+
 
 ***
 
