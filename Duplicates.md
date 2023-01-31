@@ -1,7 +1,7 @@
-This section is about working with duplicate cases in your data. In education research duplicate data may occur for reasons such as a participant completed a survey twice. Most often we only want one record for each case so we want to be able to find and remove duplicate records.
+This section is about working with duplicate cases in your data. In education research duplicate data may occur for reasons such as a participant completed a survey twice. In the cases of duplicates, there are often two things we wan to do:
 
-1. Finding and remove duplicates.
-2. Counting duplicates in your data.
+1. Find and remove duplicates.
+2. Count duplicates in your data.
 
 ## Review and remove duplicates
 
