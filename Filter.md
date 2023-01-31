@@ -20,7 +20,7 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 2. Another common example is using a filtering join to narrow a dataset down to just those in your study using a roster dataset.
 
 ----
-A warning about working with the `dplyr::filter()` function:
+A warning:
 
 It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a specific variable, it will not only filter out the values you request but it will also **drop any row that has NA** for that variable. 
 
