@@ -19,7 +19,7 @@ The most common function for creating new (and updating existing) variables in a
 
 ## Recode existing variables into indicator columns
 
-* [Create a score variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
+* [Create a correct/incorrect score variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode.html) 
 * [Create multiple score variables](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-columns-recode.html) 
 * [Create dummy coded variables from a single variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-dummy.html) 
 * [Create a preassigned treatment variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-treatment.html)
