@@ -43,7 +43,7 @@ Ways of working around this are discussed in the examples below (specifically in
 * [Filter rows based on multiple criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one-multiple.html)
 
 ## Filter rows using multiple variables
-* [Filter rows using if_any or if_all](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-if.html)
+* [Filter rows using if_any or if_all](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-if.html)
 * [Filter rows based on one criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-one.html)   
 * [Filter rows on multiple criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-multiple.html)  
 * [Filter rows on variable type](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-type.html) 
