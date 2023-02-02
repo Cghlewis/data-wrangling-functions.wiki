@@ -23,6 +23,9 @@ Note: There are *many* other packages that can be used to import data. For most 
 * [Import multiple sheets from one Excel spreadsheet and bind them](https://cghlewis.github.io/data-wrangling-functions/import-data/import-sheets-bind.html)
 * [Import multiple sheets from one Excel spreadsheet and create separate data frames](https://cghlewis.github.io/data-wrangling-functions/import-data/import-sheets-separate.html)
 
+## Import Google Sheets
+* Forthcoming
+
 
 
 ***
