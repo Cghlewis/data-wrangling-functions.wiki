@@ -141,12 +141,18 @@ https://adv-r.hadley.nz/functions.html
 
 ## Dot notation `.`
 
-You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns.
+You may see the dot notation `.` used within a function as a place holder. There are two types of dots.
+
+There is `.` and there is `.x`.
+
+The `.` is a way to denote that we are referring from the value coming from the previous pipe (such as a data frame).
+
+The `.x` is the value of something used in an anonymous function. The first parameter is `.x` and if there is a second, it is `.y`. A shortcut for the first parameter is simply using just `.`.
 
 Consider the nested function calls below.  
 
 `df %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
+&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
 
 ----
 
@@ -156,18 +162,18 @@ Since we put `d2 %>%` before the function, we can simply add `.` to refer to the
 
 Otherwise, if we kept the data within the function, our formula would look like this:  
 
-`dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
+`dplyr::rename_with(df, ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
 
 ----
 
-Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
+Next, `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
-We also use the dot notation `.` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
+We also use the dot notation `.x` (or simply`.`) in the *str_replace()* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
 
 We could also modify the *.cols* default and change our code to select certain columns:
 
 `df %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(., "s_", "t_"), .cols = tidyselect::contains("var"))`
+&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(.x, "s_", "t_"), .cols = tidyselect::contains("var"))`
 
 ----
 
@@ -179,7 +185,8 @@ The simplified version of the original code above would be:
 &nbsp;&nbsp;`dplyr::rename_with(~ stringr::str_replace(., "s_", "t_"))`
 
 https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions   
-https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r
+https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r  
+https://stackoverflow.com/questions/56532119/dplyr-piping-data-difference-between-and-x
 
 ## Tidy Evaluation
 
