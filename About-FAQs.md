@@ -282,7 +282,7 @@ The *.fns* argument allows us to create an anonymous function using the `~` (see
 
 Here is `dplyr::across()` used in an example.
 
-`df %>%`
+`df %>%`  
 &nbsp;&nbsp;`dplyr::mutate(dplyr::across(Var1:Var2, ~stringr::str_replace(., "x", "y"))` 
 
 https://dplyr.tidyverse.org/reference/across.html
