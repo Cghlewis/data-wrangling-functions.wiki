@@ -128,10 +128,10 @@ If a function has the argument of ... (also called dot-dot-dot), this means you 
 
 In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-So instead of creating an anonymous function like we did to add `stringr::str_replace()` in the *.fn* argument, we can pass the arguments using *...*.
+So instead of creating an anonymous function like we did to add `stringr::str_replace()` in the *.fn* argument, we can pass the `str_replace()` arguments using *...*.
 
 * Using an anonymous function:  
-`dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
+`dplyr::rename_with(df, ~ stringr::str_replace(string = ., pattern = "s_", replacement = "t_"), .cols = everything())`
 
 * Passing arguments to the dots:   
 `dplyr::rename_with(df, stringr::str_replace, pattern = "s_", replacement = "t_"), .cols = everything())`
