@@ -294,9 +294,9 @@ https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
 
 The `dplyr::across()` function will be used frequently throughout these examples. It is a function that allows us to select multiple variables and apply the same transformation across all variables.
 
-It's 2 main arguments are across *.cols* and *.fns*. 
+It's 2 main arguments (there are more) are *.cols* and *.fns*. 
 
-The *.cols* argument allows us to select columns using tidy-selection (see [tidy-selection](#tidyselect) above).
+The *.cols* argument allows us to select columns using tidy-selection (see `tidy-selection` under [Tidy Evalution](https://github.com/Cghlewis/data-wrangling-functions/wiki/About-FAQs#tidy-evaluation) above).
 The *.fns* argument allows us to create an anonymous function using the `~` (see `Tilde ~` above).
 
 Here is `dplyr::across()` used in an example.
@@ -308,16 +308,21 @@ https://dplyr.tidyverse.org/reference/across.html
 
 ## if_any and if_all
 
+Using `dplyr::across()` in a filter statement is deprecated. `dplyr::if_any()` and `dplyr::if_all()` are predicate functions used to select columns within a filtering or logic statement. 
+
+These functions are available in version 1.0.5 of dplyr. 
+
+`dplyr::if_any()` returns a true when the statement is true for any of the variables. `dplyr::if_all()` returns a true when the statement is true for all of the variables. 
+
+Like `dplyr::across()` the 2 main arguments are across *.cols* and *.fns* and they are used in the same manner as mentioned above.
+
+https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/
+
 ## any and all
 
-There are a two functions: `if_any()` and `if_all()` from the `dplyr` package  
-And two selection helpers: `any_of()` and `all_of()` from the `tidyselect` package
+There are 2 selection helpers: `any_of()` and `all_of()` from the `tidyselect` package
 
-Because these sound so similar, it is easy to get confused. In a nutshell:
-
-`if_any()` and `if_all()` are used in replacement of `across()` in the `dplyr::filter()` function. They allow you to check filter criteria across many variables. You may also see these used in applying logic to multiple variables in other situations like recoding variables. 
-
-`all_of` and `any_of` are considered selection helpers and are used in conjunction with `dplyr::select()` and are used when working with a character vector of names.
+`all_of` and `any_of` are considered selection helpers and are used in conjunction with `dplyr::select()` and are used when you are wanting to select an **external** character vector of names (outside of your data frame).
 
 https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
 https://tidyselect.r-lib.org/reference/all_of.html  
