@@ -207,7 +207,7 @@ Data masking is a type of NSE that simplifies your code even more and allows you
 
 Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
 
-**Tidy selection**{#tidselect}
+**Tidy selection**
 
 Tidy selection is a complementary tool to data masking that makes it even easier to work with dataset columns.
 
