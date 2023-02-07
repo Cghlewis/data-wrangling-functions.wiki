@@ -145,9 +145,9 @@ You may see the dot notation `.` used within a function as a place holder. There
 
 There is `.` and there is `.x`.
 
-The `.` is a way to denote that we are referring from the value coming from the previous pipe (such as a data frame).
+The `.` is a way to denote that we are referring to the value coming from the previous pipe (such as a data frame).
 
-The `.x` is the value of something used in an anonymous function. The first parameter is `.x` and if there is a second, it is `.y`. A shortcut for the first parameter is simply using just `.`.
+The `.x` is the value of something used in an anonymous function (see [Tidle ~](https://github.com/Cghlewis/data-wrangling-functions/wiki/About-FAQs#tilde-) above). The first parameter is `.x` and if there is a second, it is `.y`. A shortcut for the first parameter is simply using just `.`.
 
 Consider the nested function calls below.  
 
@@ -158,7 +158,7 @@ Consider the nested function calls below.
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-Since we put `d2 %>%` before the function, we can simply add `.` to refer to the outside data *d2* for the *.data* argument. 
+Since we put `df %>%` before the function, we can simply add `.` to refer to the outside data *df* for the *.data* argument. 
 
 Otherwise, if we kept the data within the function, our formula would look like this:  
 
