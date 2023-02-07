@@ -122,23 +122,6 @@ https://bitcoden.com/answers/why-use-purrrmap-instead-of-lapply
 https://towardsdatascience.com/the-new-pipe-and-anonymous-function-syntax-in-r-54d98861014c
 https://github.com/rstudio/cheatsheets/blob/main/purrr.pdf
 
-## Ellipsis `...`
-
-If a function has the argument of ... (also called dot-dot-dot), this means you are allowed to pass the dots, or pass additional unnamed arguments.  
-
-In the example above, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
-
-So instead of creating an anonymous function like we did to add `stringr::str_replace()` in the *.fn* argument, we can pass the `str_replace()` arguments using *...*.
-
-* Using an anonymous function:  
-`dplyr::rename_with(df, ~ stringr::str_replace(string = ., pattern = "s_", replacement = "t_"), .cols = everything())`
-
-* Passing arguments to the dots:   
-`dplyr::rename_with(df, stringr::str_replace, pattern = "s_", replacement = "t_"), .cols = everything())`
-
-https://tidyeval.tidyverse.org/multiple.html    
-https://adv-r.hadley.nz/functions.html  
-
 ## Dot notation `.`
 
 You may see the dot notation `.` used within a function as a place holder. There are two types of dots.
@@ -213,7 +196,7 @@ Tidy selection is a complementary tool to data masking that makes it even easier
 
 The `tidyselect` package is referred to throughout this wiki. This package allows selection of variables based on their name or properties. This package underlies all functions that use tidy selection. 
 
-*Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html
+*Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html and here https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html
 
 Ex: 
 
@@ -271,9 +254,9 @@ Or
 Would both show you the arguments and defaults of `dplyr::rename_with()` which are:   
 `rename_with(.data, .fn, .cols = everything(), ...)`
 
----
+** Ellipsis `...`
 
-You'll notice that the arguments here include a special argument `...`, called an ellipsis or a dots argument. The dots argument allows an arbitrary number of arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
+You'll notice that the arguments above include a special argument `...`, called an ellipsis, dots, dot-dot-dot, or three-dots argument. The dots argument allows an arbitrary number of unnamed arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
 
 ---
 
@@ -287,15 +270,14 @@ Where we don't need to add the argument *.cols = everything()* because we are de
 
 Or it may look like this where we modify the *.cols* argument:
 
-`dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var.1, var.2))`
-
-* Notice here that we don't need quotes around variable names in our *.cols* argument. This is because the `rename_with()` *.cols* argument uses `tidy-select` which doesn't require quotations. And if you select more than one variable, you need to use `tidyselect` operators or selection helpers, such as `c()`, `|`, `starts_with()`, `all_of()`, and many more. https://tidyselect.r-lib.org/reference/language.html
+`dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var1, var2))`
 
 Review the details of the argument to know how each function's arguments work.
 
-http://adv-r.had.co.nz/Functions.html   
+https://adv-r.hadley.nz/functions.html#fun-dot-dot-dot  
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
+
 
 ## across
 
