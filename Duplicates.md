@@ -20,6 +20,9 @@ This section is about working with duplicate cases in your data. In education re
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|arrange()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|arrange(); pick()|
 
 **Resources**
+
+* https://dplyr.tidyverse.org/reference/distinct.html
+* https://dplyr.tidyverse.org/reference/pick.html
