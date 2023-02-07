@@ -262,17 +262,9 @@ You'll notice that the arguments above include a special argument `...`, called 
 
 Using the function and arguments above, if we wanted our function to apply to all columns, our code may look like this:
 
-`dplyr::rename_with(df, ~ stringr::str_replace(.x, "\\.", "_"))`
+`dplyr::rename_with(df, ~ stringr::str_replace(string = .x, pattern = "\\.", replacement = "_"), .cols = everything())`
 
-Where we don't need to add the argument *.cols = everything()* because we are deferring to the default. However, we do utilize the `...` argument by passing the arguments necessary for the `stringr::str_replace()` function.
-
----
-
-Or it may look like this where we modify the *.cols* argument:
-
-`dplyr::rename_with(df, ~ stringr::str_replace(., "\\.", "_"), .cols=c(var1, var2))`
-
-Review the details of the argument to know how each function's arguments work.
+You can see here, that even though all of our `str_replace()` arguments are not listed in `rename_with()` arguments, we can pass the arguments using `...`.
 
 https://adv-r.hadley.nz/functions.html#fun-dot-dot-dot  
 https://data-flair.training/blogs/r-arguments-introduction/  
