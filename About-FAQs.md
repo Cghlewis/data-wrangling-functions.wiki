@@ -139,7 +139,7 @@ https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to
 
 ## c()
 
-Throughout the examples you will see the function `c()` used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
+Throughout the examples you will see the `base` function `c()` used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
 Ex: c("Var1", "Var2", "Var3") or c(Var1, Var2, Var3) depending if you are using tidy selection or not.
 
