@@ -200,7 +200,7 @@ Data masking is a type of NSE that simplifies your code even more and allows you
 
 Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
 
-**Tidy selection**
+**Tidy selection**{#tidselect}
 
 Tidy selection is a complementary tool to data masking that makes it even easier to work with dataset columns.
 
@@ -296,7 +296,7 @@ The `dplyr::across()` function will be used frequently throughout these examples
 
 It's 2 main arguments are across *.cols* and *.fns*. 
 
-The *.cols* argument allows us to select columns using tidy-selection (see [tidy-selection](#if) above).
+The *.cols* argument allows us to select columns using tidy-selection (see [tidy-selection](#tidyselect) above).
 The *.fns* argument allows us to create an anonymous function using the `~` (see `Tilde ~` above).
 
 Here is `dplyr::across()` used in an example.
@@ -306,7 +306,7 @@ Here is `dplyr::across()` used in an example.
 
 https://dplyr.tidyverse.org/reference/across.html
 
-## if_any and if_all {#if}
+## if_any and if_all
 
 ## any and all
 
