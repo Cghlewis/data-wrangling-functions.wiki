@@ -79,11 +79,69 @@ You **cannot** however call `Species` using `iris$var`, because while above we c
 https://win-vector.com/2019/04/02/standard-evaluation-versus-non-standard-evaluation-in-r/  
 https://thomasadventure.blog/posts/understanding-nse-part1/
 
+## Tidy Evaluation
+
+Tidy evaluation, used in the `tidyverse`, uses two forms non-standard evaluation, data masking or tidy selection. The information below is a very simplified summary of the "need to know to get by" points from the [programming with dplyr](https://dplyr.tidyverse.org/articles/programming.html) vignette. See the vignette for more detailed information.
+
+**Data masking** 
+
+Data masking is a type of NSE that simplifies your code even more and allows you to only call your data once, rather than multiple times like you would in base R. With data masking you can refer to your data-variables as is, rather than attaching a prefix to your variable name (`data$`).
+
+*base R*
+
+`starwars[starwars$homeworld == "Naboo" & starwars$species == "Human", ]`
+
+*tidyverse*
+
+`starwars %>%`    
+&nbsp;&nbsp;`filter(homeworld == "Naboo", species == "Human")`
+
+Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
+
+**Tidy selection**
+
+Tidy selection is a complementary tool to data masking that makes it even easier to work with dataset columns.
+
+The `tidyselect` package is referred to throughout this wiki. This package allows selection of variables based on their name or properties. This package underlies all functions that use tidy selection. 
+
+*Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html and here https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html
+
+Ex: 
+
+`select(df, starts_with("a"))` selects all columns from *df* that start with "a"
+
+Examples of functions that use data tidy selection include: `across()`, `relocate()`, `rename()`, `select()`, and `pull()`.
+
+https://dplyr.tidyverse.org/articles/programming.html   
+https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html    
+https://rlang.r-lib.org/reference/topic-data-mask.html
+
+## Quotes
+
+Quotes are used around strings in R. You can typically use either double quotes (") or single quotes ('). Here are a few examples.
+
+1. If you are providing a character vector of names. Ex: c("Var1", "Var2", "Var3")
+2. If you are referring to a string in a function. 
+
+Ex: The function `stringr::str_replace(string, pattern, replacement)`.   
+In this function, we do not need quotes for our *string* argument because we can use tidy evaluation/tidy selection to call our existing variable without using quotes. However, you will need to put quotes around the string *pattern* and the string *replacement* arguments.
+
+`df %>%`    
+&nbsp;&nbsp;`stringr::str_replace(Name, "Ms.", "")`
+
+There are also backticks which are used to refer to names and/or a combination of symbols that are not allowed in R. For example, variable names with spaces are not allowed. So you should use backticks to call those variables (or better yet, rename them with no spaces).  
+
+`df %>%`   
+&nbsp;&nbsp;`` select(`Student Name`) ``
+
+https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes   
+https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to-double-quotes
+
 ## c()
 
 Throughout the examples you will see the function `c()` used, which stands for *combine*. Oftentimes we are combining variables (column names) into a vector to do some sort of selection/manipulation on. 
 
-Ex: c("Var1", "Var2", "Var3")
+Ex: c("Var1", "Var2", "Var3") or c(Var1, Var2, Var3) depending if you are using tidy selection or not.
 
 https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/c  
 https://libraryguides.mcgill.ca/c.php?g=699776&p=4968546  
@@ -171,64 +229,6 @@ https://stackoverflow.com/questions/9652943/usage-of-dot-period-in-r-functions
 https://stackoverflow.com/questions/51562671/what-do-the-dot-and-the-tilde-represent-in-r  
 https://stackoverflow.com/questions/56532119/dplyr-piping-data-difference-between-and-x
 
-## Tidy Evaluation
-
-Tidy evaluation, used in the `tidyverse`, uses two forms non-standard evaluation, data masking or tidy selection. The information below is a very simplified summary of the "need to know to get by" points from the [programming with dplyr](https://dplyr.tidyverse.org/articles/programming.html) vignette. See the vignette for more detailed information.
-
-**Data masking** 
-
-Data masking is a type of NSE that simplifies your code even more and allows you to only call your data once, rather than multiple times like you would in base R. With data masking you can refer to your data-variables as is, rather than attaching a prefix to your variable name (`data$`).
-
-*base R*
-
-`starwars[starwars$homeworld == "Naboo" & starwars$species == "Human", ]`
-
-*tidyverse*
-
-`starwars %>%`    
-&nbsp;&nbsp;`filter(homeworld == "Naboo", species == "Human")`
-
-Examples of functions that use data masking include: `arrange()`, `count()`, `filter()`, `group_by()`, `mutate()`, and `summarise()`.
-
-**Tidy selection**
-
-Tidy selection is a complementary tool to data masking that makes it even easier to work with dataset columns.
-
-The `tidyselect` package is referred to throughout this wiki. This package allows selection of variables based on their name or properties. This package underlies all functions that use tidy selection. 
-
-*Selection helpers* and *operators* in the `tidyselect` package can be found here: https://tidyselect.r-lib.org/reference/language.html and here https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html
-
-Ex: 
-
-`select(df, starts_with("a"))` selects all columns from *df* that start with "a"
-
-Examples of functions that use data tidy selection include: `across()`, `relocate()`, `rename()`, `select()`, and `pull()`.
-
-https://dplyr.tidyverse.org/articles/programming.html   
-https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html    
-https://rlang.r-lib.org/reference/topic-data-mask.html
-
-## Quotes
-
-Quotes are used around strings in R. You can typically use either double quotes (") or single quotes ('). Here are a few examples.
-
-1. If you are providing a character vector of names. Ex: c("Var1", "Var2", "Var3")
-2. If you are referring to a string in a function. 
-
-Ex: The function `stringr::str_replace(string, pattern, replacement)`.   
-In this function, we do not need quotes for our *string* argument because we can use tidy evaluation to call our existing variable without using quotes. However, you will need to put quotes around the string *pattern* and the string *replacement* arguments.
-
-`df %>%`    
-&nbsp;&nbsp;`stringr::str_replace(Name, "Ms.", "")`
-
-There are also backticks which are used to refer to names and/or a combination of symbols that are not allowed in R. For example, variable names with spaces are not allowed. So you should use backticks to call those variables (or better yet, rename them with no spaces).  
-
-`df %>%`   
-&nbsp;&nbsp;`` select(`Student Name`) ``
-
-https://www.rdocumentation.org/packages/base/versions/3.6.2/topics/Quotes   
-https://stackoverflow.com/questions/62094504/when-are-backticks-used-compared-to-double-quotes
-
 ## Double colon (::)
 
 You will see the double colon, also called a Namespace operator, used throughout the examples in this wiki. When you start a new R session, you always need to load the packages you plan to use in that session through `library("nameofpackage")`. This is still good practice. However, for the sake of these examples I also use this notation for every function, `package::functionname`, in order to both library the package and also to explicitly show which package I am calling the function from. There are times when multiple packages use the same function names and if you have overlapping packages loaded that have the same function names, it can cause errors. 
@@ -254,9 +254,9 @@ Or
 Would both show you the arguments and defaults of `dplyr::rename_with()` which are:   
 `rename_with(.data, .fn, .cols = everything(), ...)`
 
-** Ellipsis `...`
+**Ellipsis `...`**
 
-You'll notice that the arguments above include a special argument `...`, called an ellipsis, dots, dot-dot-dot, or three-dots argument. The dots argument allows an arbitrary number of unnamed arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
+You'll notice that the arguments above include a special argument `...`, called an ellipsis, dots, dot-dot-dot, or three-dots argument. The dots argument allows an arbitrary number of unnamed arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `dplyr::rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
 
 ---
 
