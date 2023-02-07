@@ -43,6 +43,7 @@ Ways of working around this are discussed in the examples below (specifically in
 * [Filter rows based on multiple criteria for one variable](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-one-multiple.html)
 
 ## Filter rows using multiple variables
+
 * [Filter rows using if_any or if_all](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-if.html)
 * [Filter rows based on one criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-one.html)   
 * [Filter rows on multiple criteria that applies to multiple variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-multiple-multiple.html)  
@@ -50,6 +51,10 @@ Ways of working around this are discussed in the examples below (specifically in
 * [Filter rows on based on criteria that applies to all variables](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-all.html)  
 * [Filter rows based on matching variables values](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-matching.html)
 * [Conditionally filter rows](https://cghlewis.github.io/data-wrangling-functions/filter-data/conditional-filtering.html)
+
+## Filter based on row sums or means
+
+* [Filter based on row sums or means](https://cghlewis.github.io/data-wrangling-functions/filter-data/filter-rows-rowsums.html)
 
 ## Filter rows using another data frame
 
@@ -74,8 +79,8 @@ Ways of working around this are discussed in the examples below (specifically in
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|everything(); starts_with() |
 |[lubridate](https://lubridate.tidyverse.org/)|as_date(); year() |
 |[stringr](https://stringr.tidyverse.org/)| str_detect(); |
-|[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)|count(); case_when(); rowwise(); if_any(); if_all(); between() |
-|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html) | class()|
+|[dplyr](https://www.rdocumentation.org/packages/dplyr/versions/0.7.8)|count(); case_when(); rowwise(); if_any(); if_all(); between(); across()|
+|[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html) | class(); rowSums(); rowMeans(); is.na()|
 
 **Resources:**
 * https://cran.r-project.org/web/packages/dplyr/vignettes/colwise.html
