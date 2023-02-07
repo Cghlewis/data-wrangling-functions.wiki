@@ -152,26 +152,26 @@ Consider the nested function calls below.
 
 In this example, `dplyr::rename_with()` has the arguments of `rename_with(.data, .fn, .cols = everything(), ...)`
 
-Since we put `d2 %>%` before the function, we can simply add `.x` to refer to the outside data *d2* for the *.data* argument. 
+Since we put `d2 %>%` before the function, we can simply add `.` to refer to the outside data *d2* for the *.data* argument. 
 
 Otherwise, if we kept the data within the function, our formula would look like this:  
 
-`dplyr::rename_with(df, ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
+`dplyr::rename_with(df, ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
 
 ----
 
 Also `stringr::str_replace()` has the arguments of `str_replace(string, pattern, replacement)`
 
-We also use the dot notation `.x` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
+We also use the dot notation `.` in the *string* argument to refer to all columns. This defers to the outside `dplyr::rename_with()` *.cols* argument, where we are currently using the default, *.cols = everything()*. 
 
 We could also modify the *.cols* default and change our code to select certain columns:
 
 `df %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "s_", "t_"), .cols = tidyselect::contains("var"))`
+&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(., "s_", "t_"), .cols = tidyselect::contains("var"))`
 
 ----
 
-Again, `.x` can be simplified to `.` and there are cases when you are referring to outside parameters when you do not need to explicitly call `.x`. See this article for more information: https://magrittr.tidyverse.org/reference/pipe.html#arguments
+There are cases when you are referring to outside parameters when you do not need to explicitly call `.`. See this article for more information: https://magrittr.tidyverse.org/reference/pipe.html#arguments
 
 The simplified version of the original code above would be:
     
@@ -296,7 +296,7 @@ The `dplyr::across()` function will be used frequently throughout these examples
 
 It's 2 main arguments are across *.cols* and *.fns*. 
 
-The *.cols* argument allows us to select columns using tidy-selection (see `tidy-selection` above).
+The *.cols* argument allows us to select columns using tidy-selection (see [tidy-selection](#if) above).
 The *.fns* argument allows us to create an anonymous function using the `~` (see `Tilde ~` above).
 
 Here is `dplyr::across()` used in an example.
@@ -304,7 +304,9 @@ Here is `dplyr::across()` used in an example.
 `df %>%`
 &nbsp;&nbsp;`dplyr::mutate(dplyr::across(Var1:Var2, ~stringr::str_replace(., "x", "y"))` 
 
-## if_any and if_all
+https://dplyr.tidyverse.org/reference/across.html
+
+## if_any and if_all {#if}
 
 ## any and all
 
