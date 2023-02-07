@@ -254,13 +254,13 @@ Or
 Would both show you the arguments and defaults of `dplyr::rename_with()` which are:   
 `rename_with(.data, .fn, .cols = everything(), ...)`
 
+---
+
 **Ellipsis `...`**
 
 You'll notice that the arguments above include a special argument `...`, called an ellipsis, dots, dot-dot-dot, or three-dots argument. The dots argument allows an arbitrary number of unnamed arguments in a function and allows passing arguments on to other functions nested within your function ([burns statistics](https://www.burns-stat.com/the-three-dots-construct-in-r/)). So for example, when we add a function into the argument `.fn` above, we can pass all necessary arguments into that function, even though they aren't explicitly listed in our `dplyr::rename_with()` arguments. Tom Mock talks about this in his "Building R packages" presentation where he discusses, "passing the dots". https://www.youtube.com/watch?v=EpTkT6Rkgbs
 
----
-
-Using the function and arguments above, if we wanted our function to apply to all columns, our code may look like this:
+Using the function and arguments from above, if we wanted to replace a pattern in all of our variable names, our code may look like this:
 
 `dplyr::rename_with(df, ~ stringr::str_replace(string = .x, pattern = "\\.", replacement = "_"), .cols = everything())`
 
