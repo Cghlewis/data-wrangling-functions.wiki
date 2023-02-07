@@ -109,6 +109,11 @@ If we are using R 4.1 or newer we could use `\(.)` instead.
 For example:   
 `dplyr::rename_with(df, toupper, .cols = everything())`  
 
+Last, if we pull the data frame out of the function in order to use our pipe operator (see `pipe operator` above), we can use a `.` as a place holder for that argument (to reference the data we previously called). See `dot notation` below.
+
+`df %>%`
+&nbsp;&nbsp;`dplyr::rename_with(., toupper, .cols = everything())`  
+
 https://www.quora.com/What-does-mean-in-R-7  
 https://stackoverflow.com/questions/14976331/use-of-tilde-in-r-programming-language  
 https://coolbutuseless.github.io/2019/03/13/anonymous-functions-in-r-part-1/  
@@ -136,12 +141,12 @@ https://adv-r.hadley.nz/functions.html
 
 ## Dot notation `.`
 
-You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns. You can use `.x` or simplify it to `.`.
+You may see the dot notation `.` used within a function as a place holder. It may used as a function argument to reference outside parameters. It may also be used to denote the number of rows or columns.
 
 Consider the nested function calls below.  
 
 `df %>%`   
-&nbsp;&nbsp;`dplyr::rename_with(.x, ~ stringr::str_replace(.x, "s_", "t_"), .cols = everything())`
+&nbsp;&nbsp;`dplyr::rename_with(., ~ stringr::str_replace(., "s_", "t_"), .cols = everything())`
 
 ----
 
@@ -284,6 +289,22 @@ Review the details of the argument to know how each function's arguments work.
 http://adv-r.had.co.nz/Functions.html   
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
+
+## across
+
+The `dplyr::across()` function will be used frequently throughout these examples. It is a function that allows us to select multiple variables and apply the same transformation across all variables.
+
+It's 2 main arguments are across *.cols* and *.fns*. 
+
+The *.cols* argument allows us to select columns using tidy-selection (see `tidy-selection` above).
+The *.fns* argument allows us to create an anonymous function using the `~` (see `Tilde ~` above).
+
+Here is `dplyr::across()` used in an example.
+
+`df %>%`
+&nbsp;&nbsp;`dplyr::mutate(dplyr::across(Var1:Var2, ~stringr::str_replace(., "x", "y"))` 
+
+## if_any and if_all
 
 ## any and all
 
