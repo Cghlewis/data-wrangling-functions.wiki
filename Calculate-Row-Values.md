@@ -31,6 +31,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 ## Calculate row values
 
 * [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
+* [Calculate row occurrences of strings](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-strings.html) 
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
 
 
