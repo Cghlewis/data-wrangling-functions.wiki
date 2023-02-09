@@ -45,7 +45,7 @@ And common data types include:
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
 |[dplyr](https://dplyr.tidyverse.org/)| mutate(); across()|
 |[purrr](https://purrr.tidyverse.org/)|map() |
-|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)| everything()|
+|[tidyselect](https://tidyselect.r-lib.org/reference/language.html)| everything(); where()|
 
 **Resources**
 * https://tibble.tidyverse.org/articles/types.html
