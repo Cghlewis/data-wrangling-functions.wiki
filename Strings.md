@@ -34,7 +34,7 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 ## Count strings
 
 * [Count strings](https://cghlewis.github.io/data-wrangling-functions/strings/count-values.html)
-* [Sum row occurrences of strings]([Calculate Row Values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-strings.html))
+* [Sum row occurrences of strings](See [Calculate Row Values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-strings.html))
 
 ## Extract values in strings
 
