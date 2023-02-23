@@ -67,4 +67,5 @@ Here is a helpful regular expression editor: https://rubular.com/
 
 **Resources**
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
-* http://edrub.in/CheatSheets/cheatSheetStringr.pdf
+* http://edrub.in/CheatSheets/cheatSheetStringr.pdf  
+* https://luisdva.github.io/RLadiesSTLregex/#/title-slide
