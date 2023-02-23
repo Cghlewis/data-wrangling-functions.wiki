@@ -7,6 +7,8 @@ When working with education data, the following are a few examples of why you ma
 
 Regular expressions (regex) are a huge part of matching patterns when working with strings. It is important to get familiar with regex language: https://stat.ethz.ch/R-manual/R-devel/library/base/html/regex.html
 
+Here is a helpful regular expression editor: https://rubular.com/
+
 ## Remove values strings
 
 * [Remove spaces from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
