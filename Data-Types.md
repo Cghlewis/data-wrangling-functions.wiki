@@ -34,7 +34,7 @@ And common data types include:
 |-------|--------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|class(); typeof(); as.factor(); as.numeric(); as.character()|
 |[utils](https://www.rdocumentation.org/packages/utils/versions/3.6.2)|str() |
-|[lubridate](https://lubridate.tidyverse.org/)|as_date(); as_datetime(); mdy() |
+|[lubridate](https://lubridate.tidyverse.org/)|as_date(); as_datetime(); mdy(); parse_date_time() |
 |[forcats](https://forcats.tidyverse.org/reference/fct_relevel.html)| as_factor(); fct_relevel()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|excel_numeric_to_date() |
 |[dplyr](https://dplyr.tidyverse.org/)| glimpse()|
