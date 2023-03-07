@@ -45,10 +45,12 @@ https://bioconnector.github.io/workshops/r-dplyr-yeast.html#the_pipe:_%%
 
 Consider the word *variable*. In R it has two meanings:
 
-* env-variables (environment variables) are programming variables that live in an environment (usually created with the assignment operator `<-`)
+* env-variables (environment variables) are programming variables that live in an environment  
+> These variables are usually created with the assignment operator `<-` or less commonly with the super assignment operator `<<-` 
 * data-variables are variables that live in a data frame (columns), they usually come from files like a .csv  
 
-Source: https://dplyr.tidyverse.org/articles/programming.html
+https://dplyr.tidyverse.org/articles/programming.html
+https://saral.club/qna?id=0cde7703-d341-4fbb-ac93-5899f1eee73d&lang=r
 
 In base R, you can extract a data-variable (column) using `[[` or `$`.
 
@@ -269,7 +271,7 @@ You can see here, that even though all of our `str_replace()` arguments are not 
 https://adv-r.hadley.nz/functions.html#fun-dot-dot-dot  
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
-
+https://rlang.r-lib.org/reference/topic-data-mask-programming.html
 
 ## across
 
@@ -309,3 +311,14 @@ https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/
 https://tidyselect.r-lib.org/reference/all_of.html  
 
 ## {{}}
+
+The embrace operator is often used when writing functions to forward an argument in a data-masked context or in tidy-selection. You can use {{}} to denote that you are referring to data frame variable, not an environment variables.
+
+https://rlang.r-lib.org/reference/topic-data-mask-programming.html
+
+## :=
+
+Assignment by reference, or the walrus operator, allows us to dynamically create and name new variables in functions.
+You can see an example here: https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-indicator.html
+
+https://rdatatable.gitlab.io/data.table/reference/assign.html
