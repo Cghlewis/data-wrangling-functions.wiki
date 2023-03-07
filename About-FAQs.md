@@ -49,7 +49,7 @@ Consider the word *variable*. In R it has two meanings:
 > These variables are usually created with the assignment operator `<-` or less commonly with the super assignment operator `<<-` 
 * data-variables are variables that live in a data frame (columns), they usually come from files like a .csv  
 
-https://dplyr.tidyverse.org/articles/programming.html
+https://dplyr.tidyverse.org/articles/programming.html  
 https://saral.club/qna?id=0cde7703-d341-4fbb-ac93-5899f1eee73d&lang=r
 
 In base R, you can extract a data-variable (column) using `[[` or `$`.
