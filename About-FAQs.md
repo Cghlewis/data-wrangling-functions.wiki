@@ -299,7 +299,7 @@ Like `dplyr::across()` the 2 main arguments are across *.cols* and *.fns* and th
 
 https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/
 
-## any and all
+## any_of and all_of
 
 There are 2 selection helpers: `any_of()` and `all_of()` from the `tidyselect` package
 
@@ -307,3 +307,5 @@ There are 2 selection helpers: `any_of()` and `all_of()` from the `tidyselect` p
 
 https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
 https://tidyselect.r-lib.org/reference/all_of.html  
+
+## {{}}
