@@ -22,7 +22,7 @@ There are also filtering joins (`semi_join` and `anti_join`) that can be used to
 ----
 A warning:
 
-It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a specific variable, it will not only filter out the values you request but it will also **drop any row that has NA** for that variable. 
+It is important to be aware that when working with the `dplyr::filter()` function, if you filter on a specific variable, it will keep rows that produce a value of true for your condition/s but if any value is NA and not explicitly evaluated, the function will **drop any row that has NA** for that variable. 
 
 The reason is that most of the filtering operators used are logical operators (`==`, `!=`) that produce a TRUE/FALSE value. NA cannot be evaluated and is therefore dropped. We may not necessarily want that. For example, for the data frame below, 
 `df %>% filter(var1 !=5)` 
