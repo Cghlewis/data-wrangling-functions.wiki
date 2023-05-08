@@ -9,6 +9,10 @@ Regular expressions (regex) are a huge part of matching patterns when working wi
 
 Here is a helpful regular expression editor: https://rubular.com/
 
+## Truncate strings
+
+* [Truncate strings]()
+
 ## Remove values strings
 
 * [Remove spaces from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
