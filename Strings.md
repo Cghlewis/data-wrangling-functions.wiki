@@ -11,7 +11,7 @@ Here is a helpful regular expression editor: https://rubular.com/
 
 ## Truncate strings
 
-* [Truncate strings]()
+* [Truncate strings](https://cghlewis.github.io/data-wrangling-functions/strings/truncate-strings.html)
 
 ## Remove values strings
 
