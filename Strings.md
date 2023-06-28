@@ -61,7 +61,7 @@ Here is a helpful regular expression editor: https://rubular.com/
 |--------|---------|
 |[stringr](https://stringr.tidyverse.org/)|str_to_lower()|
 |[dplyr](https://dplyr.tidyverse.org/)|mutate(); across(); group_by(); summarize()|
-|[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
+|[tidyr](https://tidyr.tidyverse.org/)|pivot_wider(), unite()|
 |[base](https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html)|paste(); paste0(); basename(); list2env(); ls(); nchar(); max(); lapply()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl()|
 |[fs](https://www.tidyverse.org/blog/2018/01/fs-1.0.0/)|dir_ls()|
