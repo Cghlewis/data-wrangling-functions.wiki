@@ -312,7 +312,7 @@ https://tidyselect.r-lib.org/reference/all_of.html
 
 ## {{}}
 
-The embrace operator is often used when writing functions to forward an argument in a data-masked context or in tidy-selection. You can use {{}} to denote that you are referring to data frame variable, not an environment variables.
+The embrace operator is often used when writing functions to forward an argument in a data-masked context or in tidy-selection. You can use {{}} to denote that you are referring to a data frame variable, not an environment variable.
 
 https://rlang.r-lib.org/reference/topic-data-mask-programming.html  
 https://rlang.r-lib.org/reference/topic-data-mask.html  
