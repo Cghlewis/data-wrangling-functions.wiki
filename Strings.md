@@ -31,7 +31,7 @@ Here is a helpful regular expression editor: https://rubular.com/
 
 ## Locate strings
 
-* [Detect patterns in strings](See several examples throughout [Filter](https://github.com/Cghlewis/data-wrangling-functions/wiki/Filter), and [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html))
+* [Detect patterns in strings](See several examples throughout [Filter](https://github.com/Cghlewis/data-wrangling-functions/wiki/Filter) and [Recode](https://cghlewis.github.io/data-wrangling-functions/recode-values/collapse-categories.html))
 
 ## Split strings
 
