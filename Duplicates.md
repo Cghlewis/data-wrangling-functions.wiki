@@ -5,7 +5,7 @@ This section is about working with duplicate cases in your data. In education re
 
 ## Review and remove duplicates
 
-* [Find and remove duplicates](https://cghlewis.github.io/data-wrangling-functions/duplicates/find-duplicates.html)
+* [Find and remove duplicates](https://cghlewis.github.io/data-wrangling-functions/Duplicates/find-duplicates.html)
 * [Count duplicates](See [Count](https://cghlewis.github.io/data-wrangling-functions/count/count-duplicates.html))
 
 
