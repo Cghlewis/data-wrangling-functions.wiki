@@ -33,6 +33,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 * [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html) 
 * [Sum row occurrences of strings](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-strings.html) 
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
+* [Calculate percent agreement per pair](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-percent-reliable.html)
 
 
 ***
@@ -47,9 +48,9 @@ I also want to note, that as someone who works with a lot of .sav files and user
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select() |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); group_by(); summarise()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();round(); ifelse()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();round(); ifelse(); diff()|
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 
 **Resources**
