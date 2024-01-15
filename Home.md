@@ -18,3 +18,7 @@ Visit the FAQs page for some background information regarding the examples used 
 This is an ongoing project that will be updated as time allows.
 
 *Thank you to Joscelin Rocha-Hidalgo for inspiring me to build this wiki after seeing her [Learning R Resources wiki](https://github.com/Joscelinrocha/Learning-R-resources/wiki)
+
+<br>
+
+If you find this resource helpful, I will always welcome a coffee as thank you. <link href="https://fonts.googleapis.com/css?family=Cookie" rel="stylesheet"><a class="bmc-button" target="_blank" href="https://www.buymeacoffee.com/cghlewis"><img src="https://cdn.buymeacoffee.com/buttons/bmc-new-btn-logo.svg" alt="Buy me a coffee"><span style="margin-left:5px;font-size:28px !important;">Buy me a coffee</span></a>
