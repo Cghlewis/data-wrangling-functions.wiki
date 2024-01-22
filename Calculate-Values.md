@@ -35,6 +35,9 @@ I also want to note, that as someone who works with a lot of .sav files and user
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
 * [Calculate percent agreement per pair](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-percent-reliable.html)
 
+## Calculate column values
+
+* [Calculate column sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs.html) 
 
 ***
 
