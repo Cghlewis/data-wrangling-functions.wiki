@@ -52,9 +52,9 @@ I also want to note, that as someone who works with a lot of .sav files and user
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); group_by(); summarise()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); group_by(); n()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();round(); ifelse(); diff()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();mean(); round(); ifelse(); diff()|
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 |[tidyr](https://tidyr.tidyverse.org/) | pivot_longer() |
 
