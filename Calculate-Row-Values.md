@@ -35,28 +35,23 @@ I also want to note, that as someone who works with a lot of .sav files and user
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
 * [Calculate percent agreement per pair](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-percent-reliable.html)
 
-## Calculate column values
-
-* [Calculate column sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs.html) 
-* [Calculate percent adherence across instances](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs-percent-adhere.html) 
-
 ***
 
 **Main functions used in examples**  
 |Package|Functions|
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise(); summarise() |
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise()|
 |[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
 
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); group_by(); n()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); case_when(); summarise(); group_by()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();mean(); round(); ifelse(); diff()|
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
-|[tidyr](https://tidyr.tidyverse.org/) | pivot_longer() |
+|[stringr](https://stringr.tidyverse.org/)|str_detect()|
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
