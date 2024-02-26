@@ -25,10 +25,12 @@ There are many situations in education research where you may need to randomly s
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| set.seed(); length()|
-|[dplyr](https://dplyr.tidyverse.org/)| mutate(); group_by(); pull(); filter(); n()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| set.seed()|
+|[dplyr](https://dplyr.tidyverse.org/)| mutate(); across(); group_by(); pull(); filter(); n(); left_join(); distinct()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl() |
 |[tibble](https://tibble.tidyverse.org/) | tibble()|
+|[stringr](https://stringr.tidyverse.org/)|str_to_title()|
+|tidyr(https://tidyr.tidyverse.org/)|nest()
 
 **Resources**
 
