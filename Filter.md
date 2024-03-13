@@ -97,7 +97,6 @@ Ways of working around this are discussed in the examples below (specifically in
 * https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti  
 * https://dplyr.tidyverse.org/reference/mutate-joins.html
 * https://dplyr.tidyverse.org/reference/filter-joins.html  
-* https://kyleueyama.com/blog/2021-02-21-filtering-observations-with-dplyr/
 
 Thank you to TJ Mahr for suggesting to add examples of using filtering joins!
 
