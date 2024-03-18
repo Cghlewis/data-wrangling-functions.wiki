@@ -46,6 +46,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)|val_labels()|
 |[tidyselect](https://tidyselect.r-lib.org/)|everything(); all_of()|
 |[purrr](https://purrr.tidyverse.org/)|map()|
+|[tibble](https://tibble.tidyverse.org/reference/enframe.html)|deframe()|
 
 **Resources**
 * https://datascienceineducation.com/c07.html
