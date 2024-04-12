@@ -46,6 +46,7 @@ Here is a helpful regular expression editor: https://rubular.com/
 
 * [Extract values by location](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-location.html)
 * [Extract values by pattern](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-pattern.html)
+* [Extract and combine values](https://cghlewis.github.io/data-wrangling-functions/strings/extract-values-combine.html)
 
 ***
 
