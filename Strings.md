@@ -74,3 +74,4 @@ Here is a helpful regular expression editor: https://rubular.com/
 * https://cran.r-project.org/web/packages/stringr/vignettes/regular-expressions.html
 * http://edrub.in/CheatSheets/cheatSheetStringr.pdf  
 * https://luisdva.github.io/RLadiesSTLregex/#/title-slide
+* https://stackoverflow.com/questions/68978199/if-any-string-values-in-a-character-vector-are-in-a-column-of-a-data-frame-retu
