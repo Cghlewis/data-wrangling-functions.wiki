@@ -16,15 +16,17 @@ While counting seems like it should be a fairly straightforward task, it can som
 **Main functions used in examples**
 |Package|Functions|
 |--------|---------|
-|[dplyr](https://dplyr.tidyverse.org/index.html)|count()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|count(); n()|
 
 **Other functions used in examples**
 |Package|Functions|
 |--------|---------| 
-|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups(); n_distinct(); n()|
+|[dplyr](https://dplyr.tidyverse.org/index.html)|group_by(); summarize(); distinct(); n_groups(); n_distinct(); reframe()|
+|base|round(); nrow()|
 
 **Resources**
 
 * https://dplyr.tidyverse.org/reference/group_data.html  
 * https://dplyr.tidyverse.org/reference/count.html  
 * https://dplyr.tidyverse.org/reference/n_distinct.html
+* https://dplyr.tidyverse.org/reference/reframe.html
