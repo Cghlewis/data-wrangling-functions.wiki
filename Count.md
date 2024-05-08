@@ -6,6 +6,7 @@ While counting seems like it should be a fairly straightforward task, it can som
 * [Count cases per group](https://cghlewis.github.io/data-wrangling-functions/count/count-values-groups.html)
 * [Count distinct groups](https://cghlewis.github.io/data-wrangling-functions/count/count-distinct-groups.html)
 * [Count duplicates](https://cghlewis.github.io/data-wrangling-functions/count/count-duplicates.html)
+* [Calculate percent per group](https://cghlewis.github.io/data-wrangling-functions/count/percent-groups.html)
 
 ## Count strings
 
