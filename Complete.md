@@ -60,3 +60,4 @@ As well as functions to complete wide data, such as filling in missing *gender* 
 **Resources**
 
 * https://dplyr.tidyverse.org/reference/rows.html
+* https://rlang.r-lib.org/reference/splice-operator.html
