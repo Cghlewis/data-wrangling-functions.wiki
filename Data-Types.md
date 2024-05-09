@@ -28,7 +28,7 @@ And common data types include:
 
 ## Convert variable class using a dictionary
 
-*[Convert variable class using a dictionary](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-data-dictionary.html)
+* [Convert variable class using a dictionary](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-data-dictionary.html)
 
 
 ***
