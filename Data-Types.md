@@ -26,6 +26,10 @@ And common data types include:
 * [Convert variable class to factor](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-factor.html)   
 * [Convert variable class to date](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-date.html)
 
+## Convert variable class using a dictionary
+
+*[Convert variable class using a dictionary](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-data-dictionary.html)
+
 
 ***
 
@@ -43,7 +47,7 @@ And common data types include:
 |Package|Functions|
 |-------|--------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
-|[dplyr](https://dplyr.tidyverse.org/)| mutate(); across()|
+|[dplyr](https://dplyr.tidyverse.org/)| mutate(); across(); all_of(); pull()|
 |[purrr](https://purrr.tidyverse.org/)|map() |
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)| everything(); where()|
 
