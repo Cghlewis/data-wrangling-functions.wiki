@@ -74,6 +74,10 @@ After (tidy):
 
 * [Long format](https://cghlewis.github.io/data-wrangling-functions/restructure/restructure-long.html)
 
+## External restructure script
+
+* [Longitudinal restructure syntax shared on OSF](https://osf.io/xumg4)
+
 ***
 
 
