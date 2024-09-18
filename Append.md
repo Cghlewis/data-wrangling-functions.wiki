@@ -6,8 +6,6 @@ There are many use cases for appending/stacking data. Some examples include:
 
 <img src="https://cghlewis.com/blog/joins/img/fig11.PNG" width="500"/>
 
-<br>
-
 The examples in this page use `dplyr::bind_rows()`. Using this function, columns are matched by variable names. Therefore, it is imperative that variables are named and formatted identically across datasets (e.g., same variable types).
 
 ## Append data
