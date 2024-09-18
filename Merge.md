@@ -5,7 +5,7 @@ Joining data, also called merging, can be used in a variety of scenarios. A few 
 * Linking data across participants (a student assessment + a teacher survey)
 * Linking for de-identification purposes (a student survey with name + a student roster with study ID)
 
-There are several different types of horizontal joins you can perform. Here we review:
+There are several different types of joins you can perform. Here we review:
 * Left join
 * Right join
 * Full join
