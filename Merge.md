@@ -1,4 +1,4 @@
-Joining data horizontally, also called merging, can be used in a variety of scenarios. A few examples include:
+Joining data, also called merging, can be used in a variety of scenarios. A few examples include:
 
 * Linking data across instruments (a student survey + a student assessment)
 * Linking data across time (a student survey in the fall + a student survey in the spring)
