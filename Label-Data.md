@@ -68,7 +68,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/)|across(); mutate(); filter(); select()|
+|[dplyr](https://dplyr.tidyverse.org/)|across(); mutate(); filter(); select(); all_of()|
 |[snakecase](https://cran.r-project.org/web/packages/snakecase/snakecase.pdf)| to_sentence_case()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|starts_with(); everything()|
 |[knitr](https://cran.r-project.org/web/packages/kableExtra/vignettes/awesome_table_in_html.html)| kable()|   
