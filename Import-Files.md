@@ -57,3 +57,4 @@ Note: There are *many* other packages that can be used to import data. For most 
 * https://github.com/rstudio/cheatsheets/blob/master/data-import.pdf
 * https://dcl-prog.stanford.edu/purrr-extras.html
 * https://www.gerkelab.com/blog/2018/09/import-directory-csv-purrr-readr/
+* https://rstudio.github.io/cheatsheets/html/data-import.html
