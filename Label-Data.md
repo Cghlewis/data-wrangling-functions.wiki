@@ -65,7 +65,7 @@ There is another package `sjlabelled` that has similar label adding functions bu
 |Package|Functions|
 |-------|---------|
 |[haven](https://haven.tidyverse.org/)| read_sav(); write_sav()|
-|[labelled](http://larmarange.github.io/labelled/)|set_value_labels(); val_labels(); add_value_labels(); labelled(); set_na_values(); na_values; set_variable_labels(); var_label(); look_for(); copy_labels_from()|
+|[labelled](http://larmarange.github.io/labelled/)|set_value_labels(); val_labels(); add_value_labels(); labelled(); set_na_values(); na_values(); set_variable_labels(); var_label(); look_for(); copy_labels_from()|
 |[sjPlot](https://strengejacke.github.io/sjPlot/reference/view_df.html)| view_df()|
 |[rio](https://cran.r-project.org/web/packages/rio/vignettes/rio.html)| characterize()|
 
