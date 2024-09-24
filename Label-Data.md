@@ -2,7 +2,7 @@ These are functions for adding metadata, such as variable and value labels, to y
 
 1. It improves interpretation if you are importing/exporting to programs that allow for this kind of embedded metadata (SPSS, SAS, or Stata datasets). 
 2. It can also aid in interpretation of information while working in R. You can see variable labels when you view the data.  
-3. It improves readability of outputs such as graphs, tables, and codebooks. Check out Shannon Pileggi's [blog post](https://www.pipinghotdata.com/posts/2022-09-13-the-case-for-variable-labels-in-r/) and Posit Conf [slides](https://www.pipinghotdata.com/talks/2024-08-13-context-is-king/), as well as my R-Ladies NYC [presentation](https://cghlewis.github.io/rladies-nyc-codebook-comparison/#/title-slide) for examples of how labelled data is used in various outputs.
+3. It improves readability of outputs such as graphs, tables, and codebooks. Check out Shannon Pileggi's [blog post](https://www.pipinghotdata.com/posts/2022-09-13-the-case-for-variable-labels-in-r/) and Posit Conf [slides](https://www.pipinghotdata.com/talks/2024-08-13-context-is-king/), as well as my R-Ladies NYC [presentation](https://cghlewis.com/talk/rladies_nyc/) for examples of how labelled data is used in various outputs.
 
 Almost all functions I cover here come from the `haven` or `labelled` package (with a brief dip into the `rio` and `sjPlot` package). I use `labelled` mainly because it works best for my workflow, where I typically import/export data using the `haven` package and it works well with the `%>%` operator as well. 
 
