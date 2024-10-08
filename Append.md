@@ -24,3 +24,7 @@ The examples in this page use `dplyr::bind_rows()`. Using this function, columns
 |--------|---------| 
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|compare_df()|
 |[dplyr](https://dplyr.tidyverse.org/index.html)|mutate(); relocate()|
+
+**Resources**
+
+* https://stackoverflow.com/questions/42887217/difference-between-rbind-and-bind-rows-in-r
