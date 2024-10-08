@@ -58,3 +58,4 @@ Note: There are *many* other packages that can be used to import data. For most 
 * https://dcl-prog.stanford.edu/purrr-extras.html
 * https://www.gerkelab.com/blog/2018/09/import-directory-csv-purrr-readr/
 * https://rstudio.github.io/cheatsheets/html/data-import.html
+* https://purrr.tidyverse.org/reference/map_dfr.html
