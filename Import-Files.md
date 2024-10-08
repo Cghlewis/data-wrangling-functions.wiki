@@ -37,7 +37,7 @@ Note: There are *many* other packages that can be used to import data. For most 
 |[haven](https://haven.tidyverse.org/)| read_sav()|
 |[readxl](https://readxl.tidyverse.org/)| read_excel(); excel_sheets()|
 |[readr](https://readr.tidyverse.org/)|read_csv(); read_tsv()|
-|[purrr](https://purrr.tidyverse.org/)|map_dfr(); map()|
+|[purrr](https://purrr.tidyverse.org/)|map_dfr(); map(); list_rbind() |
 
 **Other functions used in examples**
 |Package|Functions|
