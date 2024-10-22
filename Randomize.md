@@ -30,7 +30,7 @@ There are many situations in education research where you may need to randomly s
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|tabyl() |
 |[tibble](https://tibble.tidyverse.org/) | tibble()|
 |[stringr](https://stringr.tidyverse.org/)|str_to_title()|
-|tidyr(https://tidyr.tidyverse.org/)|nest()
+|[tidyr](https://tidyr.tidyverse.org/)|nest()
 
 **Resources**
 
