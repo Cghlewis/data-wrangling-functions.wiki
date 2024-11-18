@@ -53,4 +53,5 @@ These are functions used for recoding values. Recoding often happens in situatio
 * https://www.rdocumentation.org/packages/dplyr/versions/0.7.8/topics/case_when
 * http://larmarange.github.io/labelled/reference/recode.haven_labelled.html
 * https://stackoverflow.com/questions/68984415/what-does-operator-mean-in-r
+* https://tim-tiefenbach.de/post/2023-recode-columns/
 
