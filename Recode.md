@@ -19,7 +19,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 
 ## Recode using a data dictionary
 * [Recode using a long formatted personal data dictionary](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values-dictionary.html)
-* [Recode using a wide formatted personal data dictionary]()
+* [Recode using a wide formatted personal data dictionary](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-values-dictionary-wide.html)
 * [Recode using a packaged dictionary](https://cghlewis.github.io/data-wrangling-functions/recode-values/recode-dictionary.html)
 
 ## Collapse categories
