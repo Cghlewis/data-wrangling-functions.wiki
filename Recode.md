@@ -40,7 +40,7 @@ These are functions used for recoding values. Recoding often happens in situatio
 **Other functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/recode.html)| mutate(); across(); if_any(); if_all(); rename_with(); tolower(); filter(); select()|  
+|[dplyr](https://dplyr.tidyverse.org/reference/recode.html)| mutate(); across(); if_any(); if_all(); rename_with(); tolower(); filter(); select(); pull()|  
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2) | as.numeric(); levels(); paste0(); table(); is.numeric()|
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html) | tabyl()|
 |[stringr](https://stringr.tidyverse.org/)|str_detect(); regex()|
