@@ -30,7 +30,8 @@ There is another package `sjlabelled` that has similar label adding functions bu
 ## Add value labels
 
 * [Add value labels](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels.html)
-* [Add value labels using a data dictionary](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels-dictionary.html)
+* [Add value labels using a wide formatted data dictionary](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels-dictionary-wide.html)
+* [Add value labels using a long formatted data dictionary](https://cghlewis.github.io/data-wrangling-functions/labelling-data/add-value-labels-dictionary.html)
 
 ## Assign missing values
 
