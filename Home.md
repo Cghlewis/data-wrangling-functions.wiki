@@ -1,7 +1,7 @@
 
 **This is a reference guide for commonly used functions in education research data wrangling.**
 
-** NOTE that at the bottom of the table of contents you can expand to see more pages.  
+**NOTE that at the bottom of the table of contents you can expand to see more pages.**
 
 How this wiki is organized:
 
