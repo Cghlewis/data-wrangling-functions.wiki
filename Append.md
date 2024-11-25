@@ -10,7 +10,7 @@ The examples in this page use `dplyr::bind_rows()`. Using this function, columns
 
 ## Append data
 
-*  [Append data](https://cghlewis.com/blog/joins/#vertical-joins)
+*  [Append data](https://cghlewis.com/blog/joins/#vertical-joins) (This link will take you to examples in an external blog post)
 
 ***
 
