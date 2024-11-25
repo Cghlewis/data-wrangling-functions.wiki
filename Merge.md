@@ -20,7 +20,7 @@ There are two important rules when merging data.
 
 ## Merging data
 
-*  [Merge](https://cghlewis.com/blog/joins/#horizontal-joins)
+*  [Merge](https://cghlewis.com/blog/joins/#horizontal-joins) (This link will take you to examples in an external blog post)
 
 ***
 
