@@ -116,7 +116,7 @@ Examples of functions that use data tidy selection include: `across()`, `relocat
 
 https://dplyr.tidyverse.org/articles/programming.html   
 https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html    
-https://rlang.r-lib.org/reference/topic-data-mask.html
+https://rlang.r-lib.org/reference/topic-data-mask.html  
 https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## Quotes
@@ -272,7 +272,7 @@ You can see here, that even though all of our `str_replace()` arguments are not 
 https://adv-r.hadley.nz/functions.html#fun-dot-dot-dot  
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
-https://rlang.r-lib.org/reference/topic-data-mask-programming.html
+https://rlang.r-lib.org/reference/topic-data-mask-programming.html  
 https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## across
@@ -310,7 +310,7 @@ There are 2 selection helpers: `any_of()` and `all_of()` from the `tidyselect` p
 `all_of` and `any_of` are considered selection helpers and are used in conjunction with `dplyr::select()` and are used when you are wanting to select an **external** character vector of names (outside of your data frame).
 
 https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
-https://tidyselect.r-lib.org/reference/all_of.html  
+https://tidyselect.r-lib.org/reference/all_of.html    
 https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## {{}}
@@ -320,7 +320,7 @@ The embrace operator is often used when writing functions to forward an argument
 https://rlang.r-lib.org/reference/topic-data-mask-programming.html  
 https://rlang.r-lib.org/reference/topic-data-mask.html  
 https://rlang.r-lib.org/reference/topic-inject.html  
-https://dplyr.tidyverse.org/articles/programming.html
+https://dplyr.tidyverse.org/articles/programming.html  
 https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## :=
