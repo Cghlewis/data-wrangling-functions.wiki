@@ -117,6 +117,7 @@ Examples of functions that use data tidy selection include: `across()`, `relocat
 https://dplyr.tidyverse.org/articles/programming.html   
 https://dplyr.tidyverse.org/reference/dplyr_tidy_select.html    
 https://rlang.r-lib.org/reference/topic-data-mask.html
+https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## Quotes
 
@@ -272,6 +273,7 @@ https://adv-r.hadley.nz/functions.html#fun-dot-dot-dot
 https://data-flair.training/blogs/r-arguments-introduction/  
 https://www.r-bloggers.com/2015/02/r-three-dots-ellipsis/
 https://rlang.r-lib.org/reference/topic-data-mask-programming.html
+https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## across
 
@@ -309,6 +311,7 @@ There are 2 selection helpers: `any_of()` and `all_of()` from the `tidyselect` p
 
 https://www.tidyverse.org/blog/2021/02/dplyr-1-0-4-if-any/  
 https://tidyselect.r-lib.org/reference/all_of.html  
+https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## {{}}
 
@@ -318,6 +321,7 @@ https://rlang.r-lib.org/reference/topic-data-mask-programming.html
 https://rlang.r-lib.org/reference/topic-data-mask.html  
 https://rlang.r-lib.org/reference/topic-inject.html  
 https://dplyr.tidyverse.org/articles/programming.html
+https://waterdata.usgs.gov/blog/rds-function-evaluation/
 
 ## :=
 
@@ -325,3 +329,4 @@ Assignment by reference, or the walrus operator, allows us to dynamically create
 You can see an example here: https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-indicator.html
 
 https://rdatatable.gitlab.io/data.table/reference/assign.html
+https://waterdata.usgs.gov/blog/rds-function-evaluation/
