@@ -67,3 +67,4 @@ We could programmatically do many of these steps including creating folders, cop
 * https://bash-intro.rsquaredacademy.com/
 * http://jenrichmond.rbind.io/post/how-to-use-the-here-package/  
 * https://www.anyamemensah.com/blog/check-for-file
+* https://rfortherestofus.com/2025/01/fs-file-management
