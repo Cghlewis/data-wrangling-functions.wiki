@@ -12,6 +12,10 @@ The most common function for creating new (and updating existing) variables in a
 
 * Add a random ID variable (See [Randomize](https://cghlewis.github.io/data-wrangling-functions/randomize/add-random-id-column.html)) 
 
+## Create a consecutive ID
+
+* [Add a consecutive ID based on groups](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-consecutive-id.html)
+
 ## Create a calculated column
 
 * [Calculate an age variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-calculated-variable.html) 
