@@ -39,7 +39,7 @@ The most common function for creating new (and updating existing) variables in a
 **Main functions used in examples**  
 |Package|Functions|
 |------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | mutate()|
+|[dplyr](https://dplyr.tidyverse.org/)  | mutate(); consecutive_id()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_wider()|
 |[tibble](https://tibble.tidyverse.org/)|add_column()|
 
