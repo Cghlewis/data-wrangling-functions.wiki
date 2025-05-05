@@ -7,7 +7,7 @@ Reordering can refer to reordering columns in a data frame (say for example to m
 
 ## Reorder values
 
-* [Reorder factors](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-factor.html)
+* [Reorder factors](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-factors.html)
 * [Reorder values](https://cghlewis.github.io/data-wrangling-functions/reorder/reorder-values.html)
 
 ## Sort rows
