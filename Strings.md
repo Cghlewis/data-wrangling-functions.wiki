@@ -17,6 +17,7 @@ Here is a helpful regular expression editor: https://rubular.com/
 
 * [Remove spaces from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-spaces.html)
 * [Remove values from strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-values.html)
+* [Remove non-numeric values](https://cghlewis.github.io/data-wrangling-functions/strings/remove-non-numeric.html)
 
 ## Replace values in strings
 
