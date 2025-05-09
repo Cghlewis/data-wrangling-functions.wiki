@@ -22,7 +22,7 @@ And common data types include:
 ## Convert variable class
 
 * [Convert variable class to numeric](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-numeric.html)  
-* [Remove non-numeric characters and convert to numeric](https://cghlewis.github.io/data-wrangling-functions/strings/remove-non-numeric.html)
+* [Remove non-numeric characters and convert to numeric](See [Strings](https://cghlewis.github.io/data-wrangling-functions/strings/remove-non-numeric.html))
 * [Convert variable class to character](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-character.html)  
 * [Convert variable class to factor](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-factor.html)   
 * [Convert variable class to date](https://cghlewis.github.io/data-wrangling-functions/data-type/convert-variable-class-date.html)
