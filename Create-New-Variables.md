@@ -29,6 +29,7 @@ The most common function for creating new (and updating existing) variables in a
 * [Create a preassigned treatment variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-treatment.html)
 * [Create an at-risk indicator variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-indicator.html)
 * [Create a completion indicator variable]([See Select Variables](https://cghlewis.github.io/data-wrangling-functions/select-vars/filter-columns-operation.html))
+* [Create a single variable from multiple dummy coded variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode-race.html) 
 
 ## Create a constant value column
 
