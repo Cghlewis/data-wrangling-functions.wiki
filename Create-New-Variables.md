@@ -29,7 +29,7 @@ The most common function for creating new (and updating existing) variables in a
 * [Create a preassigned treatment variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-treatment.html)
 * [Create an at-risk indicator variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-indicator.html)
 * [Create a completion indicator variable]([See Select Variables](https://cghlewis.github.io/data-wrangling-functions/select-vars/filter-columns-operation.html))
-* [Create a single variable from multiple dummy coded variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-recode-race.html) 
+* [Create a single variable from multiple dummy coded variable](https://cghlewis.github.io/data-wrangling-functions/create-variables/add-new-column-race.html) 
 
 ## Create a constant value column
 
@@ -47,7 +47,7 @@ The most common function for creating new (and updating existing) variables in a
 **Other functions used in examples**
 |Package|Functions|
 |------|---------|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select(); if_else()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)  | case_when(); across(); select(); if_else(); if_all()|
 |[stringr](https://stringr.tidyverse.org/) | str_count(); str_detect()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)|contains()|  
 |[janitor](https://cran.r-project.org/web/packages/janitor/vignettes/janitor.html)|clean_names()|  
