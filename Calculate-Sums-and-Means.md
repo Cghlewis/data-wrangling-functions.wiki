@@ -1,4 +1,4 @@
-### Row Sums and Means
+**Row Sums and Means**
 
 In education, we often create sum scores or means scores for different measures. And when your data is structured in a wide format (one row per participant), you will want those scores to be calculated row-wise for every individual in your data. 
 
@@ -30,7 +30,7 @@ There has been some debate around which function is more efficient. Some people 
 
 I also want to note, that as someone who works with a lot of .sav files and users who use SPSS, **I have also included an example of how to calculate row values when your variables contain labelled NA values** (as used often in SPSS). R does not recognize labelled NA (like -999 as user-defined missing value) as an NA value in rowwise calculations. Therefore I have included an example, in [Calculate row sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs.html), of how you may want to work with these types of variables.
 
-### Column Sums and Means
+**Column Sums and Means**
 
 We may also need to calculate sums and means for columns (i.e., mean test score for the sample, sum of students across all classrooms, and so forth). Examples of those types of calculations are also provided.
 
