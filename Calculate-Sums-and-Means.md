@@ -64,7 +64,7 @@ We may also need to calculate sums and means for columns (i.e., mean test score 
 |-------|---------|
 |[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| mutate(); across(); c_across(); select(); case_when(); summarise(); group_by(); if_all()|
 |[tidyselect](https://tidyselect.r-lib.org/reference/select_helpers.html)| starts_with(); contains()|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();mean(); round(); ifelse(); diff()|
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum(); mean(); round(); ifelse(); diff()|
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 |[stringr](https://stringr.tidyverse.org/)|str_detect()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_longer()|
