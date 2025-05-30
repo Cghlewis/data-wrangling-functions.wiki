@@ -35,13 +35,17 @@ I also want to note, that as someone who works with a lot of .sav files and user
 * [Calculate row sums of NA values](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-na.html)
 * [Calculate percent agreement per pair](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/row-calcs-percent-reliable.html)
 
+## Calculate column values
+
+* [Calculate percent adherence](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs-percent-adhere.html)
+
 ***
 
 **Main functions used in examples**  
 |Package|Functions|
 |-------|---------|
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| rowSums(); rowMeans()|
-|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise()|
+|[dplyr](https://dplyr.tidyverse.org/reference/rowwise.html)| rowwise(); summarise()|
 |[janitor](https://rdrr.io/cran/janitor/man/adorn_totals.html)|adorn_totals() |
 
 **Other functions used in examples**
@@ -52,6 +56,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 |[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)| sum();mean(); round(); ifelse(); diff()|
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 |[stringr](https://stringr.tidyverse.org/)|str_detect()|
+|[tidyr](https://tidyr.tidyverse.org/)|pivot_longer()|
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
