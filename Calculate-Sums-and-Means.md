@@ -34,9 +34,16 @@ I also want to note, that as someone who works with a lot of .sav files and user
 
 We may also need to calculate sums and means for columns (i.e., mean test score for the sample, sum of students across all classrooms, and so forth). Examples of those types of calculations are also provided.
 
+|stu_id | math1  | math2  | math3  |math_score|
+|-------|--------|--------|--------|---------|
+| 234   |  4     |   3    | 2      | 9       |
+| 255   |  3     | 5      | 2      | 10      |
+| 276   |  1     | 2      | 4      | 7       |
+
+mean_math_score  
+8.67
 
 ***
-
 
 ## Calculate row values
 
@@ -47,8 +54,8 @@ We may also need to calculate sums and means for columns (i.e., mean test score 
 
 ## Calculate column values
 
-* [Calculate percent adherence](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs-percent-adhere.html)
 * [Calculate column sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs.html)
+* [Calculate percent adherence](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs-percent-adhere.html)
 
 ***
 
