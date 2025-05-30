@@ -38,6 +38,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 ## Calculate column values
 
 * [Calculate percent adherence](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs-percent-adhere.html)
+* [Calculate column sums or means](https://cghlewis.github.io/data-wrangling-functions/calculate-row-values/col-calcs.html)
 
 ***
 
