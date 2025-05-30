@@ -58,6 +58,7 @@ I also want to note, that as someone who works with a lot of .sav files and user
 |[labelled](https://cran.r-project.org/web/packages/labelled/vignettes/intro_labelled.html)| na_values() |
 |[stringr](https://stringr.tidyverse.org/)|str_detect()|
 |[tidyr](https://tidyr.tidyverse.org/)|pivot_longer()|
+|[haven](https://haven.tidyverse.org/)|zap_labels()|
 
 **Resources**
 * https://twitter.com/Cghlewis/status/1428710074869030916
