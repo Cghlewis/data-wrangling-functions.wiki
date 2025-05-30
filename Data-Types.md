@@ -47,10 +47,11 @@ And common data types include:
 **Other functions used in examples**
 |Package|Functions|
 |-------|--------|
-|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels() |
+|[base](https://www.rdocumentation.org/packages/base/versions/3.6.2)|attributes(); levels(); paste0()|
 |[dplyr](https://dplyr.tidyverse.org/)| mutate(); across(); all_of(); pull()|
 |[purrr](https://purrr.tidyverse.org/)|map() |
 |[tidyselect](https://tidyselect.r-lib.org/reference/language.html)| everything(); where()|
+|[lubridate](https://lubridate.tidyverse.org/)|month(); day()|
 
 **Resources**
 * https://tibble.tidyverse.org/articles/types.html
