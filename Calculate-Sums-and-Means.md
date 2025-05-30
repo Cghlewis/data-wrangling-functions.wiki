@@ -1,6 +1,10 @@
 **Row Sums and Means**
 
-In education, we often create sum scores or means scores for different measures. And when your data is structured in a wide format (one row per participant), you will want those scores to be calculated row-wise for every individual in your data. 
+When calculating row sums or means, we are often creating a new variable (containing a new value for each row) to be added to our existing data set.
+
+In education, there are many reasons why we may want to calculate row sums or means.
+
+One example is that we often create sum scores or means scores for different measures, and when your data is structured in a wide format (one row per participant), you will want those scores to be calculated row-wise for every individual in your data. 
 
 |stu_id | item1  | item2  | item3  |sum_score|
 |-------|--------|--------|--------|---------|
@@ -32,7 +36,9 @@ I also want to note, that as someone who works with a lot of .sav files and user
 
 **Column Sums and Means**
 
-We may also need to calculate sums and means for columns (i.e., mean test score for the sample, sum of students across all classrooms, and so forth). Examples of those types of calculations are also provided.
+We may also need to calculate sums and means for columns (i.e., mean test score for the sample, sum of students across all classrooms, and so forth). Here we are usually summarizing our data, rather than adding new columns to our existing data sets.
+
+Here is an example where we want to calculate a mean math score across all students in our sample.
 
 |stu_id | math1  | math2  | math3  |math_score|
 |-------|--------|--------|--------|---------|
