@@ -44,7 +44,7 @@ Or you can split Toppings into rows (long data)
 **Main functions used in examples**
 |Package|Functions|
 |-------|---------|
-|[tidyr](https://tidyr.tidyverse.org/)   | separate(); separate_rows()|
+|[tidyr](https://tidyr.tidyverse.org/)   | separate(); separate_rows(); separate_wider_delim()|
 
 **Other functions used in examples**
 |Package|Functions|
