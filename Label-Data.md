@@ -97,4 +97,5 @@ There is another package `sjlabelled` that has similar label adding functions bu
 * https://raw.githubusercontent.com/rstudio/cheatsheets/main/labelled.pdf  
 * https://wlm.userweb.mwn.de/SPSS/wlmsmiss.htm 
 * https://stackoverflow.com/questions/43529972/set-missing-values-for-multiple-labelled-variables
-* https://www.kylehusmann.com/posts/2024/why-scientists-prefer-proprietary/
+* https://www.kylehusmann.com/posts/2024/why-scientists-prefer-proprietary
+* https://interlacer.kylehusmann.com/
