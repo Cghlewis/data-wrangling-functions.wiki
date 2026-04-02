@@ -38,6 +38,10 @@ Or you can split Toppings into rows (long data)
 
 * [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows.html)
 
+## Separate into rows and columns
+
+* [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows-and-cols.html)
+
 
 ***
 
