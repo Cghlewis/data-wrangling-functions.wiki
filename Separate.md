@@ -40,7 +40,7 @@ Or you can split Toppings into rows (long data)
 
 ## Separate into rows and columns
 
-* [Separate rows](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows-and-cols.html)
+* [Separate rows and columns](https://cghlewis.github.io/data-wrangling-functions/separate/split-rows-and-cols.html)
 
 
 ***
