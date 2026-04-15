@@ -1,4 +1,4 @@
-These are functions for adding metadata, such as variable and value labels, to your data. There are several reasons you may want to work with labelled data. 
+These are functions for adding metadata, such as variable and value labels, to your data in R. There are several reasons you may want to work with labelled data. 
 
 1. It improves interpretation if you are importing/exporting to programs that allow for this kind of embedded metadata (SPSS, SAS, or Stata datasets). 
 2. It can also aid in interpretation of information while working in R. You can see variable labels when you view the data.  
